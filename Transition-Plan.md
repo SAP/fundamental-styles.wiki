@@ -37,4 +37,5 @@
 
 bring over work that has been completed in fiori fundamentals after we created this repo
 - [ ] https://github.com/SAP/fundamental/pull/1464
+- [ ] https://github.com/SAP/fundamental/pull/1458
 - [ ] point the fundamentals libraries to this repo, and update their readmes.
