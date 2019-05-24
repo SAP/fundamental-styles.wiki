@@ -1,7 +1,7 @@
 
 ## Private
-- [ ] renumber version to "0" - package.json
-- [ ] remove CHANGELOG
+- [x] renumber version to "0" - package.json
+- [x] remove CHANGELOG
 - [ ] update README info
 - [ ] update the documentation site landing page (invert the background color) or remove landing page to be consistent with other fundamental-* repos
 - [ ] clean up build process by reducing file renames
