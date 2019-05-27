@@ -11,6 +11,5 @@
 
 ## Consumer Resources
 * [Reporting an Issue](https://github.com/SAP/fundamental-styles/wiki/Reporting-an-Issue)
-* [Advanced Customization](https://github.com/SAP/fundamental-styles/wiki/Advanced-Customization)
 * [SASS and CSS Custom Properties](https://github.com/SAP/fundamental-styles/wiki/SASS-and-CSS-Custom-Properties)
 * [LESS compatible Fiori Fundamentals](https://github.com/SAP/fundamental-styles/wiki/LESS-compatible-Fiori-Fundamentals)
