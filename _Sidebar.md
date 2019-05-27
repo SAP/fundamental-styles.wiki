@@ -1,5 +1,5 @@
 ## Home
-* [Home](https://github.com/SAP/fundamental/wiki)
+* [Home](https://github.com/SAP/fundamental-styles/wiki)
 
 ## Developer Resources
 * [Contribution Guidelines](https://github.com/SAP/fundamental/wiki/Contribution-Guidelines)
