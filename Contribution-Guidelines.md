@@ -67,4 +67,3 @@ A PR can only be merged into master by a maintainer if has passed all required s
 * [How to Fork Fundamentals](https://help.github.com/articles/fork-a-repo)
 * [Make a pull request](https://help.github.com/articles/creating-a-pull-request)
 * [git rebasing](http://git-scm.com/book/en/Git-Branching-Rebasing)
-* [interactive rebase](https://help.github.com/articles/interactive-rebase)
