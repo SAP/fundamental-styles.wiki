@@ -3,7 +3,7 @@
 - [x] renumber version to "0" - package.json
 - [x] remove CHANGELOG
 - [x] update README info
-- [ ] update the documentation site landing page (invert the background color) or remove landing page to be consistent with other fundamental-* repos
+- [x] update the documentation site landing page (invert the background color) or remove landing page to be consistent with other fundamental-* repos
 - [ ] clean up build process by reducing file renames
     * remove `npm run style:rename`, rename those files at the `scss` directory level (ie: `all.scss` -> `fundamental-styles.scss`)
 - [ ] Remove all references to fiori-fundamentals
