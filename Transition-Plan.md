@@ -7,7 +7,7 @@
 - [ ] clean up build process by reducing file renames
     * remove `npm run style:rename`, rename those files at the `scss` directory level (ie: `all.scss` -> `fundamental-styles.scss`)
 - [ ] Remove all references to fiori-fundamentals
-    - [-] documentation site
+    - [ ] documentation site
     - [ ] postcss config banner step
     - [ ] testing suite
     - [ ] wiki pages
