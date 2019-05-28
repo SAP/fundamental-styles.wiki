@@ -8,7 +8,7 @@
     * remove `npm run style:rename`, rename those files at the `scss` directory level (ie: `all.scss` -> `fundamental-styles.scss`)
 - [ ] Remove all references to fiori-fundamentals
     - [x] documentation site
-    - [ ] postcss config banner step
+    - [x] postcss config banner step
     - [ ] testing suite
     - [x] wiki pages
 - [ ] cleanup wiki in general - remove icon wiki page and any other irrelevant information
