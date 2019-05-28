@@ -9,7 +9,7 @@
 - [ ] Remove all references to fiori-fundamentals
     - [x] documentation site
     - [x] postcss config banner step
-    - [ ] testing suite
+    - [x] testing suite
     - [x] wiki pages
 - [ ] cleanup wiki in general - remove icon wiki page and any other irrelevant information
 - [ ] Mirror branch protection configuration from Fundamental repo 
