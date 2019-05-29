@@ -13,8 +13,14 @@
     - [x] wiki pages
 - [x] cleanup wiki in general - remove icon wiki page and any other irrelevant information
 - [ ] Mirror branch protection configuration from Fundamental repo 
-
-
+- [x] search for SAP/fundamental
+- [x] search for fiori-fundamentals
+- [x] all.scss
+- [x] all-ie11.scss
+- docs site
+- [x] remove status-containers
+- [x] remove component alert dialog
+- [x] remove next session office hours
 ## Public
 - [ ] Travis
   * Environmental variables needed from Deno: `AUTH_TOKEN` - npm, `GH_TOKEN`, `NPM_EMAIL`, `NPM_PASSWORD`, `NPM_USERNAME` 
