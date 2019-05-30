@@ -36,7 +36,7 @@
     * follow config for other fundamental-repo
     * enable PR comments with build previews
 - [ ] update the badges in readme - links
-- [ ] Github slack hooks
+- [x] Github slack hooks
     * bot already installed in workspace, use `/github subscribe [repo name] [config]`
 
 ## Followup
