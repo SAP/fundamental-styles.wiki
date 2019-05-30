@@ -22,7 +22,7 @@
 - [x] remove component alert dialog
 - [x] remove next session office hours
 ## Public
-- [ ] Travis
+- [x] Travis
   * Environmental variables needed from Deno: `AUTH_TOKEN` - npm, `GH_TOKEN`, `NPM_EMAIL`, `NPM_PASSWORD`, `NPM_USERNAME` 
   * Limit concurrent jobs to 2
   * AutoCancel branch builds for repeat builds
