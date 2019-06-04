@@ -27,12 +27,12 @@
   * Limit concurrent jobs to 2
   * AutoCancel branch builds for repeat builds
   * update travis config to send updates to correct slack room
-- [ ] publish to github pages
+- [x] publish to github pages
   * create gh-pages branch
   * manually push first build
   * add branch protections
 - [ ] publish to npm
-- [ ] Netlify
+- [x] Netlify
     * follow config for other fundamental-repo
     * enable PR comments with build previews
 - [ ] update the badges in readme - links
