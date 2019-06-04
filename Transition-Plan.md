@@ -12,7 +12,7 @@
     - [x] testing suite
     - [x] wiki pages
 - [x] cleanup wiki in general - remove icon wiki page and any other irrelevant information
-- [ ] Mirror branch protection configuration from Fundamental repo 
+- [x] Mirror branch protection configuration from Fundamental repo 
 - [x] search for SAP/fundamental
 - [x] search for fiori-fundamentals
 - [x] all.scss
