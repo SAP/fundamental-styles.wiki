@@ -31,17 +31,17 @@
   * create gh-pages branch
   * manually push first build
   * add branch protections
-- [ ] publish to npm
+- [x] publish to npm
 - [x] Netlify
     * follow config for other fundamental-repo
     * enable PR comments with build previews
-- [ ] update the badges in readme - links
+- [x] update the badges in readme - links
 - [x] Github slack hooks
     * bot already installed in workspace, use `/github subscribe [repo name] [config]`
 
 ## Followup
 
 bring over work that has been completed in fiori fundamentals after we created this repo
-- [ ] https://github.com/SAP/fundamental/pull/1464
-- [ ] https://github.com/SAP/fundamental/pull/1458
+- [ ] https://github.com/SAP/fundamental/pull/1458 ---> to present
 - [ ] point the fundamentals libraries to this repo, and update their readmes.
+- [ ] update fundamental-* to move to travis-ci.com from .org 
