@@ -42,6 +42,6 @@
 ## Followup
 
 bring over work that has been completed in fiori fundamentals after we created this repo
-- [ ] https://github.com/SAP/fundamental/pull/1458 ---> to present
+- [x] https://github.com/SAP/fundamental/pull/1458 ---> to present
 - [ ] point the fundamentals libraries to this repo, and update their readmes.
 - [ ] update fundamental-* to move to travis-ci.com from .org 
