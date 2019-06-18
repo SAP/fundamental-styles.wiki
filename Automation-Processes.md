@@ -1,5 +1,3 @@
-# Automation Processes 
-
 ### Semantic Versioning and Why we use it 
  - **Major.Minor.Patch**
  - e.g. 1.11.2 
