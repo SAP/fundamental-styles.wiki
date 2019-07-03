@@ -12,4 +12,3 @@
 ## Consumer Resources
 * [Reporting an Issue](https://github.com/SAP/fundamental-styles/wiki/Reporting-an-Issue)
 * [SASS and CSS Custom Properties](https://github.com/SAP/fundamental-styles/wiki/SASS-and-CSS-Custom-Properties)
-* [LESS compatible Fundamental Styles](https://github.com/SAP/fundamental-styles/wiki/LESS-compatible-Fundamental-Styles)
