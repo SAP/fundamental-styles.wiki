@@ -5,6 +5,10 @@
 | - | -| 
 | `fd-button--action-bar`||
 | `fd-button--main`||
+| `fd-button--toolbar` | https://github.com/SAP/fundamental-styles/pull/78 |
+| `fd-mega-menu` | https://github.com/SAP/fundamental-styles/pull/59 |
+| `fd-global-nav` | https://github.com/SAP/fundamental-styles/pull/59 |
+| `fd-tag` | https://github.com/SAP/fundamental-styles/pull/57 |
 | `tile-grid`||
 | `panel-grid` ||
 | `fd-form__item--check`| https://github.com/SAP/fundamental-styles/pull/290 |
@@ -38,4 +42,6 @@
 | `fd-table` now requires the following child classes: `fd-table__header`, `class="fd-table__body`, `fd-table__row`, `fd-table__cell`| https://github.com/SAP/fundamental-styles/pull/278 |
 | `fd-time` has been simplified to be added directly to the `<input>`, no longer needs wrapping `<div>` | https://github.com/SAP/fundamental-styles/pull/269 |
 | `fd-toggle` now requires child `<input>` to have class `fd-toggle__input` | https://github.com/SAP/fundamental-styles/pull/227 |
-| `fd-tile` now requires child to have class `fd-tile__text` | https://github.com/SAP/fundamental-styles/pull/206 |
+| `fd-tile` now requires child `<p>` to have class `fd-tile__text` | https://github.com/SAP/fundamental-styles/pull/206 |
+| `fd-spinner` now requires child `<div>` to have class `fd-spinner__body` | https://github.com/SAP/fundamental-styles/pull/130 UPDATE DOCS SITE |
+| `fd-alert` now requires child `<p>` to have class `fd-alert__text` | https://github.com/SAP/fundamental-styles/pull/123 UPDATE DOCS SITE |
