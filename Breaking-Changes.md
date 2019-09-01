@@ -3,16 +3,16 @@
 ### Removed
 | Class and/or Component | PR |
 | - | -| 
-| `fd-button--action-bar`||
-| `fd-button--main`||
+| `fd-button--action-bar`| https://github.com/SAP/fundamental-styles/pull/298  |
+| `fd-button--main`| https://github.com/SAP/fundamental-styles/pull/298 |
 | `fd-button--toolbar` | https://github.com/SAP/fundamental-styles/pull/78 |
 | `fd-mega-menu` | https://github.com/SAP/fundamental-styles/pull/59 |
 | `fd-global-nav` | https://github.com/SAP/fundamental-styles/pull/59 |
 | `fd-tag` | https://github.com/SAP/fundamental-styles/pull/57 |
-| `tile-grid`||
-| `panel-grid` ||
+| `tile-grid`| https://github.com/SAP/fundamental-styles/pull/295 |
+| `panel-grid` | https://github.com/SAP/fundamental-styles/pull/295 |
 | `fd-form__item--check`| https://github.com/SAP/fundamental-styles/pull/290 |
-| `fd-product-switcher | https://github.com/SAP/fundamental-styles/pull/286 |
+| `fd-product-switcher` | https://github.com/SAP/fundamental-styles/pull/286 |
 | `fd-timepicker` | https://github.com/SAP/fundamental-styles/pull/285 |
 | `fd-localization-editor__button` | https://github.com/SAP/fundamental-styles/pull/276 |
 | `fd-product-menu` | https://github.com/SAP/fundamental-styles/pull/267 |
