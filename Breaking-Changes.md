@@ -24,8 +24,7 @@
 ### Class Name Changes
 | Previous | New | PR |
 |-|-|-|
-| `fd-button--secondary` | `fd-button--light` | https://github.com/SAP/fundamental-styles/pull/206 
-|
+| `fd-button--secondary` | `fd-button--light` | https://github.com/SAP/fundamental-styles/pull/206 |
 | `fd-form__label`| `fd-form-label` | https://github.com/SAP/fundamental-styles/pull/290 |
 | `fd-form__item` |`fd-form-item(--inline)` | https://github.com/SAP/fundamental-styles/pull/290 |
 | `fd-form__control`|`fd-input`, `fd-radio`, `fd-checkbox`, `fd-textarea`, `fd-form-select` | https://github.com/SAP/fundamental-styles/pull/290 |
