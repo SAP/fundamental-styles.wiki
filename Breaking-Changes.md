@@ -1,2 +1,34 @@
 ## 0.2.0
 
+### Removed
+| Class and/or Component | PR |
+| - | -| 
+| `fd-button--action-bar`||
+| `fd-button--main`||
+| `tile-grid`||
+| `panel-grid` ||
+| `fd-form__item--check`| https://github.com/SAP/fundamental-styles/pull/290 |
+| `fd-product-switcher | https://github.com/SAP/fundamental-styles/pull/286 |
+| `fd-timepicker` | https://github.com/SAP/fundamental-styles/pull/285 |
+| `fd-localization-editor__button` | https://github.com/SAP/fundamental-styles/pull/276 |
+| `fd-product-menu` | https://github.com/SAP/fundamental-styles/pull/267 |
+| `fd-datepicker` | https://github.com/SAP/fundamental-styles/pull/260 | 
+### Class Name Changes
+| Previous | New | PR |
+|-|-|-|
+| `fd-button--secondary` | `fd-button--light` ||
+| `fd-form__label`| `fd-form-label` | https://github.com/SAP/fundamental-styles/pull/290 |
+| `fd-form__item` |`fd-form-item(--inline)` | https://github.com/SAP/fundamental-styles/pull/290 |
+| `fd-form__control`|`fd-input`, `fd-radio`, `fd-checkbox`, `fd-textarea`, `fd-form-select` | https://github.com/SAP/fundamental-styles/pull/290 |
+| `fd-form__group` |`fd-form-group` | https://github.com/SAP/fundamental-styles/pull/290 |
+| `fd-form__message` |`fd-form-message( --warning,--error,--help) ` | https://github.com/SAP/fundamental-styles/pull/290 |
+| `fd-form__set` |`fd-fieldset(--legend)` | https://github.com/SAP/fundamental-styles/pull/290 | 
+| `fd-form__set` |`fd-fieldset(--legend)` | https://github.com/SAP/fundamental-styles/pull/290 | 
+| `fd-localization-editor__list` on `<ul>` | `fd-localization-editor__language` on `<li>` | https://github.com/SAP/fundamental-styles/pull/276 |
+
+## Other
+| Notes | PR |
+|-|-|
+| `fd-overlay` now packaged with `fd-modal` and `fd-alert`, not available as own component ||
+| `fd-table` now requires the following child classes: `fd-table__header`, `class="fd-table__body`, `fd-table__row`, `fd-table__cell`| https://github.com/SAP/fundamental-styles/pull/278 |
+| `fd-time` has been simplified to be added directly to the `<input>`, no longer needs wrapping `<div>` | https://github.com/SAP/fundamental-styles/pull/269 |
