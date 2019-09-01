@@ -13,10 +13,15 @@
 | `fd-localization-editor__button` | https://github.com/SAP/fundamental-styles/pull/276 |
 | `fd-product-menu` | https://github.com/SAP/fundamental-styles/pull/267 |
 | `fd-datepicker` | https://github.com/SAP/fundamental-styles/pull/260 | 
+| `fd-contextual-menu` | https://github.com/SAP/fundamental-styles/pull/259 |
+| `fd-combobox-input` | https://github.com/SAP/fundamental-styles/pull/257 |
+| `fd-user-menu` | https://github.com/SAP/fundamental-styles/pull/252 | 
+
 ### Class Name Changes
 | Previous | New | PR |
 |-|-|-|
-| `fd-button--secondary` | `fd-button--light` ||
+| `fd-button--secondary` | `fd-button--light` | https://github.com/SAP/fundamental-styles/pull/206 
+|
 | `fd-form__label`| `fd-form-label` | https://github.com/SAP/fundamental-styles/pull/290 |
 | `fd-form__item` |`fd-form-item(--inline)` | https://github.com/SAP/fundamental-styles/pull/290 |
 | `fd-form__control`|`fd-input`, `fd-radio`, `fd-checkbox`, `fd-textarea`, `fd-form-select` | https://github.com/SAP/fundamental-styles/pull/290 |
@@ -32,3 +37,5 @@
 | `fd-overlay` now packaged with `fd-modal` and `fd-alert`, not available as own component ||
 | `fd-table` now requires the following child classes: `fd-table__header`, `class="fd-table__body`, `fd-table__row`, `fd-table__cell`| https://github.com/SAP/fundamental-styles/pull/278 |
 | `fd-time` has been simplified to be added directly to the `<input>`, no longer needs wrapping `<div>` | https://github.com/SAP/fundamental-styles/pull/269 |
+| `fd-toggle` now requires child `<input>` to have class `fd-toggle__input` | https://github.com/SAP/fundamental-styles/pull/227 |
+| `fd-tile` now requires child to have class `fd-tile__text` | https://github.com/SAP/fundamental-styles/pull/206 |
