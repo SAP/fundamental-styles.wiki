@@ -6,21 +6,24 @@
 | `fd-button--action-bar`| https://github.com/SAP/fundamental-styles/pull/298  |
 | `fd-button--main`| https://github.com/SAP/fundamental-styles/pull/298 |
 | `fd-button--toolbar` | https://github.com/SAP/fundamental-styles/pull/78 |
+| `fd-button--shell` | https://github.com/SAP/fundamental-styles/pull/305 |
 | `fd-mega-menu` | https://github.com/SAP/fundamental-styles/pull/59 |
 | `fd-global-nav` | https://github.com/SAP/fundamental-styles/pull/59 |
 | `fd-tag` | https://github.com/SAP/fundamental-styles/pull/57 |
 | `tile-grid`| https://github.com/SAP/fundamental-styles/pull/295 |
 | `panel-grid` | https://github.com/SAP/fundamental-styles/pull/295 |
 | `fd-form__item--check`| https://github.com/SAP/fundamental-styles/pull/290 |
-| `fd-product-switcher` | https://github.com/SAP/fundamental-styles/pull/286 |
+| `fd-product-switcher` (now packaged inside `fd-shellbar`) | https://github.com/SAP/fundamental-styles/pull/286, https://github.com/SAP/fundamental-styles/pull/305 |
 | `fd-timepicker` | https://github.com/SAP/fundamental-styles/pull/285 |
 | `fd-localization-editor__button` | https://github.com/SAP/fundamental-styles/pull/276 |
-| `fd-product-menu` | https://github.com/SAP/fundamental-styles/pull/267 |
+| `fd-product-menu` (now packaged inside `fd-shellbar`) | https://github.com/SAP/fundamental-styles/pull/267, https://github.com/SAP/fundamental-styles/pull/305 |
 | `fd-datepicker` | https://github.com/SAP/fundamental-styles/pull/260 | 
 | `fd-contextual-menu` | https://github.com/SAP/fundamental-styles/pull/259 |
 | `fd-combobox-input` | https://github.com/SAP/fundamental-styles/pull/257 |
 | `fd-user-menu` | https://github.com/SAP/fundamental-styles/pull/252 | 
-
+| `fd-input-group--no-border`, fd-input-group--compact`, `fd-input-group__button`, `fd-input-group__button--step-up`, `fd-input-group__button--step-down`, `fd-input-group__button--clear`, `fd-input-group--before`, `fd-input-group--after `, `fd-input-group__addon--before`, `fd-input-group__addon--after` | https://github.com/SAP/fundamental-styles/pull/307 |
+| `.fd-search-input` (now packaged inside `fd-shellbar`) | https://github.com/SAP/fundamental-styles/pull/305 |  
+| `fd-shellbar__product`, `fd-shellbar__actions`, `fd-shellbar__copilot` | https://github.com/SAP/fundamental-styles/pull/305 | 
 ### Class Name Changes
 | Previous | New | PR |
 |-|-|-|
@@ -44,3 +47,9 @@
 | `fd-tile` now requires child `<p>` to have class `fd-tile__text` | https://github.com/SAP/fundamental-styles/pull/206 |
 | `fd-spinner` now requires child `<div>` to have class `fd-spinner__body` | https://github.com/SAP/fundamental-styles/pull/130 UPDATE DOCS SITE |
 | `fd-alert` now requires child `<p>` to have class `fd-alert__text` | https://github.com/SAP/fundamental-styles/pull/123 UPDATE DOCS SITE |
+
+
+## Additional notes
+* do not rely on `aria` selectors for style changes. Use `is-disabled`, `is-hidden`, etc.
+* we are no longer using element selectors, if you want style on an element, it must have a fundamental-styles class name. 
+* no longer supporting selecting inputs by type - must use class name.
