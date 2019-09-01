@@ -21,7 +21,7 @@
 | `fd-contextual-menu` | https://github.com/SAP/fundamental-styles/pull/259 |
 | `fd-combobox-input` | https://github.com/SAP/fundamental-styles/pull/257 |
 | `fd-user-menu` | https://github.com/SAP/fundamental-styles/pull/252 | 
-| `fd-input-group--no-border`, fd-input-group--compact`, `fd-input-group__button`, `fd-input-group__button--step-up`, `fd-input-group__button--step-down`, `fd-input-group__button--clear`, `fd-input-group--before`, `fd-input-group--after `, `fd-input-group__addon--before`, `fd-input-group__addon--after` | https://github.com/SAP/fundamental-styles/pull/307 |
+| `fd-input-group--no-border`, `fd-input-group--compact`, `fd-input-group__button`, `fd-input-group__button--step-up`, `fd-input-group__button--step-down`, `fd-input-group__button--clear`, `fd-input-group--before`, `fd-input-group--after `, `fd-input-group__addon--before`, `fd-input-group__addon--after` | https://github.com/SAP/fundamental-styles/pull/307 |
 | `.fd-search-input` (now packaged inside `fd-shellbar`) | https://github.com/SAP/fundamental-styles/pull/305 |  
 | `fd-shellbar__product`, `fd-shellbar__actions`, `fd-shellbar__copilot` | https://github.com/SAP/fundamental-styles/pull/305 | 
 ### Class Name Changes
