@@ -34,7 +34,7 @@
 | `fd-form__group` |`fd-form-group` | https://github.com/SAP/fundamental-styles/pull/290 |
 | `fd-form__message` |`fd-form-message( --warning,--error,--help) ` | https://github.com/SAP/fundamental-styles/pull/290 |
 | `fd-form__set` |`fd-fieldset(--legend)` | https://github.com/SAP/fundamental-styles/pull/290 | 
-| `fd-form__set` |`fd-fieldset(--legend)` | https://github.com/SAP/fundamental-styles/pull/290 | 
+| `fd-form__set` |`fd-form-group` | https://github.com/SAP/fundamental-styles/pull/290 | 
 | `fd-localization-editor__list` on `<ul>` | `fd-localization-editor__language` on `<li>` | https://github.com/SAP/fundamental-styles/pull/276 |
 
 ## Other
