@@ -41,7 +41,7 @@
 | Notes | PR |
 |-|-|
 | `fd-overlay` now packaged with `fd-modal` and `fd-alert`, not available as own component ||
-| `fd-modal__close` no longer includes icon styles; it can be implemented with a separate `.sap-icon--*` class on the button | https://github.com/SAP/fundamental-styles/pull/256 |
+| `fd-modal__close` no longer includes icon styles, now requires an additional `.sap-icon--*` class on the button | https://github.com/SAP/fundamental-styles/pull/256 |
 | `fd-table` now requires the following child classes: `fd-table__header`, `class="fd-table__body`, `fd-table__row`, `fd-table__cell`| https://github.com/SAP/fundamental-styles/pull/278 |
 | `fd-time` has been simplified to be added directly to the `<input>`, no longer needs wrapping `<div>` | https://github.com/SAP/fundamental-styles/pull/269 |
 | `fd-toggle` now requires child `<input>` to have class `fd-toggle__input` | https://github.com/SAP/fundamental-styles/pull/227 |
