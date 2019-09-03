@@ -23,7 +23,7 @@
 | `fd-user-menu` | https://github.com/SAP/fundamental-styles/pull/252 | 
 | `fd-input-group--no-border`, `fd-input-group--compact`, `fd-input-group__button`, `fd-input-group__button--step-up`, `fd-input-group__button--step-down`, `fd-input-group__button--clear`, `fd-input-group--before`, `fd-input-group--after `, `fd-input-group__addon--before`, `fd-input-group__addon--after` | https://github.com/SAP/fundamental-styles/pull/307 |
 | `.fd-search-input` (now packaged inside `fd-shellbar`) | https://github.com/SAP/fundamental-styles/pull/305 |  
-| `fd-shellbar__product`, `fd-shellbar__actions`, `fd-shellbar__copilot` | https://github.com/SAP/fundamental-styles/pull/305 | 
+| `fd-shellbar__product`, `fd-shellbar__actions`, `fd-shellbar__copilot`, `fd-shellbar__action--show-always`, `fd-product-menu__title` | https://github.com/SAP/fundamental-styles/pull/305 | 
 ### Class Name Changes
 | Previous | New | PR |
 |-|-|-|
@@ -36,6 +36,11 @@
 | `fd-form__set` |`fd-fieldset(--legend)` | https://github.com/SAP/fundamental-styles/pull/290 |  
 | `fd-localization-editor__list` on `<ul>` | `fd-localization-editor__language` on `<li>` | https://github.com/SAP/fundamental-styles/pull/276 |
 |`fd-table__fixed-col` | `fd-table__fixed-cell` | https://github.com/SAP/fundamental-styles/pull/278 |
+|`fd-shellbar__group--start` | `fd-shellbar__group--product` | https://github.com/SAP/fundamental-styles/pull/305 |
+|`fd-shellbar__group--middle` | `fd-shellbar__group--copilot` | https://github.com/SAP/fundamental-styles/pull/305 |
+|`fd-shellbar__group--end` | `fd-shellbar__group--actions` | https://github.com/SAP/fundamental-styles/pull/305 |
+|`fd-shellbar__action--collapse` | `fd-shellbar__action--mobile` | https://github.com/SAP/fundamental-styles/pull/305 |
+|`fd-shellbar__action--collapsible` | `fd-shellbar__action--desktop` | https://github.com/SAP/fundamental-styles/pull/305 |
 
 ## Other
 | Notes | PR |
