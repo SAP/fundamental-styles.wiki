@@ -1,8 +1,10 @@
-## Updated Component Style Examples
+## Getting Started
 
-![Screen Shot 2019-08-14 at 9 18 54 AM](https://user-images.githubusercontent.com/3812133/63038159-6c5d0f80-be75-11e9-961d-becf7e7dd38b.png)
-
-
+1. generate a diff by running `npm run test`. 
+    - After the window for backstop opens, take screenshots of any changes in the failed section (see examples below).
+    - If no diff is created, investigate if you need to add an example to the playground showing your situation.
+1. If you're happy with the updated tests, `npm run test:update`. Make sure to follow this up with `git status` to ensure you're not checking in any tests you _did not_ mean to alter. Simply check out the originals from master if you've inadvertently changed ones you didn't mean to.
+1. If the change is _purely_ for the documentation website (this is rare), be sure to include screenshots **with the url visible**.
  
 ## Updated Visual Test Examples 
 
