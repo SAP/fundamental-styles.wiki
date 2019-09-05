@@ -1,6 +1,3 @@
-# Contributing components
-Each component requires several files.
-
 ## Assuming "foo" is the component:
 
 ### SCSS
@@ -23,7 +20,7 @@ Each component requires several files.
 
 ### Documentation
 
-1. add component page to `docs/pages/components`
-  - be sure to include relevant examples and information about different states.
-1. add component to `docs/_data/components.yml` for it to show in the component list
-1. add component to `docs/_data/sidebars/left-navigation-sidebar.yml` for it to show in the sidebar
+1. `docs/pages/components/foo.md`
+     - be sure to include relevant examples and information about different states.
+1. add `foo` to `docs/_data/components.yml` for it to show in the component list
+1. add `foo` to `docs/_data/sidebars/left-navigation-sidebar.yml` for it to show in the sidebar
