@@ -3,10 +3,6 @@
 ### Coding standards
 
 *Every CSS rule should contain a single selector, with only a few exceptions*
-- Core styles should be a single element (specificity 0-0-1)
-```
-body { }
-```
 - Layout and component styles should be a single class (specificity 0-1-0)
 ```
 .foo { }
@@ -21,8 +17,7 @@ body { }
 *Attribute selectors can be used with element and class selectors for specific uses*
 - Single form elements may be styled to indicate state or type based on attributes (specificity 0-1-1)
 ```
-fieldset[disabled] { }
-input[type=password] { }
+.fd-fieldset[disabled] { }
 ```
 
 - Single classes may be styled for to indicate accessibility state based on attributes (specificity 0-2-0)
