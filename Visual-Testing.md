@@ -16,9 +16,14 @@ The index file should minimally contain the following template:
 
 ```
 {% extends "layout.njk" %}
+{% from "./../format.njk" import format %}
+
 {% block content %}
 
-    //HTML goes here
+  {% set example %}
+     //HTML or reference to macro goes here 
+   {% endset %}
+  {{ format(example) }}
 
 {% endblock %}
 ```
