@@ -1,8 +1,7 @@
 ## 0.2.0
 
 ### Infrastructure
-* We are not publishing scss directory. Although, fonts, icons and images will be copied into dist folder until another solution is created.
-* `src` directory is now the ONLY published folder
+* `src` directory is now the ONLY published folder and will contain compiled ie11 compatible css for each component. We are not publishing `scss` directory. Although, fonts, icons and images will be copied into `dist` folder until another solution is created.
 
 ### Removed
 | Class and/or Component | PR |
