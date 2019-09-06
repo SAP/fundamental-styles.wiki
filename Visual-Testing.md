@@ -1,5 +1,5 @@
 ## Components
-The component test framework loads only `core.scss` and individual component `.scss` files. **The HTML created here will be used on the documentation site.**
+The component test framework loads only `core.scss` and individual component `.scss` files.
 
 - Run `npm run start:playground`
 - Go to `localhost:3030`
