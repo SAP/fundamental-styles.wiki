@@ -1,7 +1,8 @@
 ## 0.2.0
 
 ### Infrastructure
-* components renamed to src (this will now be the ONLY published folder). We are not publishing scss directory. Although, fonts, icons and images will be copied into dist folder until another solution is created.
+* We are not publishing scss directory. Although, fonts, icons and images will be copied into dist folder until another solution is created.
+* `src` directory is now the ONLY published folder
 
 ### Removed
 | Class and/or Component | PR |
