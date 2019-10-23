@@ -1,4 +1,13 @@
+## 0.3.0
+
+### Removed
+| Class and/or Component | PR |
+| - | -| 
+| `fd-button--medium`| https://github.com/SAP/fundamental-styles/pull/386  |
+| `fd-active-pressed-selected`| https://github.com/SAP/fundamental-styles/pull/379  |
+
 ## 0.2.0
+
 
 ### Infrastructure
 * `src` directory is now the ONLY published folder and will contain compiled ie11 compatible css for each component. We are not publishing `scss` directory. Although, fonts, icons and images will be copied into `dist` folder until another solution is created.
