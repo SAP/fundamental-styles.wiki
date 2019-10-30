@@ -3,6 +3,14 @@
 ### Removed
 | Class and/or Component | PR |
 | - | -| 
+| `fd-side-nav__list`, `fd-side-nav__item`, `fd-side-nav__link`, `fd-side-nav__group`, `fd-side-nav__title`, `fd-side-nav__sublist`, `fd-side-nav__subitem`, `fd-side-nav__sublink`, `fd-side-nav__icon`, `fd-side-nav--icons`| https://github.com/SAP/fundamental-styles/pull/380 |
+
+
+## 0.3.0
+
+### Removed
+| Class and/or Component | PR |
+| - | -| 
 | `fd-button--medium`| https://github.com/SAP/fundamental-styles/pull/386  |
 | `fd-active-pressed-selected`| https://github.com/SAP/fundamental-styles/pull/379  |
 
