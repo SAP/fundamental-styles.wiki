@@ -1,3 +1,5 @@
+> NOTE: Each new component must match the official Fiori3 specification from SAP design team. No custom components.
+
 ## Assuming "foo" is the component:
 
 ### SCSS
