@@ -1,3 +1,9 @@
+## 0.4.0
+
+### Removed
+| Class and/or Component | PR |
+| - | -| 
+| `fd-input--compact`| https://github.com/SAP/fundamental-styles/pull/442  |
 
 ## 0.3.0
 
