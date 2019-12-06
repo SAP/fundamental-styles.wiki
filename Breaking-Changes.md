@@ -3,7 +3,7 @@
 ### Removed
 | Class and/or Component | PR |
 | - | -| 
-| |  |
+|`input-item--inline` | https://github.com/SAP/fundamental-styles/pull/451 |
 
 ## 0.3.0
 
