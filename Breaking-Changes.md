@@ -4,15 +4,49 @@
 | Class and/or Component | PR |
 | - | -| 
 |`input-item--inline` | https://github.com/SAP/fundamental-styles/pull/451 |
-
-## 0.3.0
-
-### Removed
-| Class and/or Component | PR |
-| - | -| 
 | `fd-button--medium`| https://github.com/SAP/fundamental-styles/pull/386  |
 | `fd-active-pressed-selected`| https://github.com/SAP/fundamental-styles/pull/379  |
 | `fd-side-nav__list`, `fd-side-nav__item`, `fd-side-nav__link`, `fd-side-nav__group`, `fd-side-nav__title`, `fd-side-nav__sublist`, `fd-side-nav__subitem`, `fd-side-nav__sublink`, `fd-side-nav__icon`, `fd-side-nav--icons`| https://github.com/SAP/fundamental-styles/pull/380 |
+
+### InputGroup: added `fd-input-group__button` https://github.com/SAP/fundamental-styles/pull/350
+* `button` elements inside InputGroup components need `fd-input-group__button` class added
+
+### Menu: https://github.com/SAP/fundamental-styles/pull/364 
+* `<div class="fd-menu__addon-before"></div>` above `<a class="fd-menu-item">` for icons, replaced with `<span class="fd-menu__addon-before"></span>` inside of `<a class="fd-menu-item">`
+
+### Product Switcher --> Product Switch: https://github.com/SAP/fundamental-styles/pull/373 
+* outer `div`: `fd-product-switcher` -> `fd-product-switch`
+* popover control `button`: 
+    * `fd-shellbar__button` -> `fd-product-switch__control`
+    * add `aria-label` (already should have `aria-controls`, `aria-haspopup="true"`, `aria-expanded`)
+* `div` inside popover: `fd-product-switcher__body` -> `fd-product-switch__body`
+* `nav` removed
+* `ul`: `fd-product-switcher__body--list` -> `fd-product-switch__list`
+* `li`: `fd-product-switcher__body--list-item` -> `fd-prduct-switch__item` (this is where `selected` is added
+* `div` inside `li`: 
+    * if icon, `span` `fd-product-switcher__product-icon` -> `div` `fd-product-switch__icon`
+    * if text, `fd-product-switch__text`
+* `div` inside `div` inside `li`: 
+    * title: `span` `fd-product-switcher__product-title` -> `div` `fd-product-switch__title`
+    * subtitle: did not exist -> `fd-product-switch__subtitle` 
+
+### Calendar: underlying HTML changes https://github.com/SAP/fundamental-styles/pull/410
+* Converts the month and year selection from a `ul` to a `table` with `role="grid"`
+```
+<table class="fd-calendar__table" role="grid">
+    <tbody class="fd-calendar__group">
+	<tr class="fd-calendar__row">
+	    <td class="fd-calendar__item fd-calendar__item--current">
+		<span class="fd-calendar__text" role="button">Jan.</span>
+	...
+```
+* Adds `role="button"` to each selectable calendar item
+* Adds `aria-selected` attribute to the currently-selected calendar item.
+* removed `fd-calendar__list`
+
+### SideNav: https://github.com/SAP/fundamental-styles/pull/380 
+
+## 0.3.0 (skipped)
 
 ## 0.2.0
 
