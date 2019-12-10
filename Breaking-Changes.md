@@ -47,6 +47,9 @@
 
 ### SideNav: [#380](https://github.com/SAP/fundamental-styles/pull/380)
 
+### ProductSwitch: [#396](https://github.com/SAP/fundamental-styles/pull/396)
+* add `tabIndex="0"` to `<li class="fd-product-switch__item"`
+
 ## 0.3.0 (skipped)
 
 ## 0.2.0
