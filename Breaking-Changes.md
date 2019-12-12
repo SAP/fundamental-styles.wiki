@@ -1,3 +1,5 @@
+
+***
 ## 0.4.0
 
 ### Removed
@@ -7,6 +9,17 @@
 | `fd-button--medium`| [#386](https://github.com/SAP/fundamental-styles/pull/386)  |
 | `fd-active-pressed-selected`| [#379](https://github.com/SAP/fundamental-styles/pull/379)  |
 | `fd-side-nav__list`, `fd-side-nav__item`, `fd-side-nav__link`, `fd-side-nav__group`, `fd-side-nav__title`, `fd-side-nav__sublist`, `fd-side-nav__subitem`, `fd-side-nav__sublink`, `fd-side-nav__icon`, `fd-side-nav--icons`| [#380](https://github.com/SAP/fundamental-styles/pull/380) |
+
+## BusyIndicator: [#411](https://github.com/SAP/fundamental-styles/issues/411)
+* There is completely new `busy-indicator`
+* example: 
+```html
+<div class="fd-busy-indicator--l" aria-hidden="false" aria-label="Loading">
+    <div class="fd-busy-indicator--circle-0"></div>
+    <div class="fd-busy-indicator--circle-1"></div>
+    <div class="fd-busy-indicator--circle-2"></div>
+</div>
+```
 
 ### InputGroup: [#350](https://github.com/SAP/fundamental-styles/pull/350)
 * `button` elements inside InputGroup components need `fd-input-group__button` class added
