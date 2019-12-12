@@ -24,6 +24,8 @@
 ### Forms [#419]
 * To mark field required, it's needed to put `fd-form-label--required` class to `fd-form-label`
 * There are 4 new states, which can be added to form elements (`is-invalid`, `is-valid`, `is-information`, `is-warning`
+* There is new class `fd-form-item--horizontal`, that allows to put label and input element in same line.
+* Added `fd-form-label--inline-help` for forms item with inline help.
 * Messages can have own states also like above. To add state it's needed to pass class name with modifier ex. `fd-form-message--information`
 
 
