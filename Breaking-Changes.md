@@ -4,8 +4,9 @@
 
 ### Removed
 | Class and/or Component | PR |
-| - | -| 
+| - | -|
 |`input-item--inline` | [#451](https://github.com/SAP/fundamental-styles/pull/451) |
+| `fd-form-message--help` | [#419](https://github.com/SAP/fundamental-styles/pull/419) |
 | `fd-button--medium`| [#386](https://github.com/SAP/fundamental-styles/pull/386)  |
 | `fd-active-pressed-selected`| [#379](https://github.com/SAP/fundamental-styles/pull/379)  |
 | `fd-side-nav__list`, `fd-side-nav__item`, `fd-side-nav__link`, `fd-side-nav__group`, `fd-side-nav__title`, `fd-side-nav__sublist`, `fd-side-nav__subitem`, `fd-side-nav__sublink`, `fd-side-nav__icon`, `fd-side-nav--icons`| [#380](https://github.com/SAP/fundamental-styles/pull/380) |
@@ -20,9 +21,17 @@
     <div class="fd-busy-indicator--circle-2"></div>
 </div>
 ```
+### Forms [#419]
+* To mark field required, it's needed to put `fd-form-label--required` class to `fd-form-label`
+* There are 4 new states, which can be added to form elements (`is-invalid`, `is-valid`, `is-information`, `is-warning`
+* Messages can have own states also like above. To add state it's needed to pass class name with modifier ex. `fd-form-message--information`
+
 
 ### InputGroup: [#350](https://github.com/SAP/fundamental-styles/pull/350)
 * `button` elements inside InputGroup components need `fd-input-group__button` class added
+
+### Toggle: [#419](https://github.com/SAP/fundamental-styles/pull/419)
+* Now it requires to add `fd-form-label--toggle` to `label`, containing `fd-toggle`
 
 ### Menu: [#364](https://github.com/SAP/fundamental-styles/pull/364)
 * `<div class="fd-menu__addon-before"></div>` above `<a class="fd-menu-item">` for icons, replaced with `<span class="fd-menu__addon-before"></span>` inside of `<a class="fd-menu-item">`
