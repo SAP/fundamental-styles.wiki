@@ -12,6 +12,17 @@
 | `fd-active-pressed-selected`| [#379](https://github.com/SAP/fundamental-styles/pull/379)  |
 | `fd-side-nav__list`, `fd-side-nav__item`, `fd-side-nav__link`, `fd-side-nav__group`, `fd-side-nav__title`, `fd-side-nav__sublist`, `fd-side-nav__subitem`, `fd-side-nav__sublink`, `fd-side-nav__icon`, `fd-side-nav--icons`| [#380](https://github.com/SAP/fundamental-styles/pull/380) |
 
+## Alert:
+* `fd-alert__close` button now requires to be used along with standard `fd-button`, `fd-button--light` and `fd-button--compact` classes. 
+Previous:   
+```html 
+<button class="fd-alert__close"></button>
+```
+Now:
+```html
+<button class="fd-button fd-button--light fd-button--compact fd-alert__close"></button>
+``` 
+
 ## BusyIndicator: [#411](https://github.com/SAP/fundamental-styles/issues/411)
 * There is completely new `busy-indicator`
 * example: 
