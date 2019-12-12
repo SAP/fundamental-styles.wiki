@@ -5,7 +5,8 @@
 ### Removed
 | Class and/or Component | PR |
 | - | -|
-|`input-item--inline` | [#451](https://github.com/SAP/fundamental-styles/pull/451) |
+| `fd-input-group--compact` | [#489](https://github.com/SAP/fundamental-styles/pull/489) |
+| `fd-input-item--inline` | [#451](https://github.com/SAP/fundamental-styles/pull/451) |
 | `fd-form-message--help` | [#419](https://github.com/SAP/fundamental-styles/pull/419) |
 | `fd-button--medium`| [#386](https://github.com/SAP/fundamental-styles/pull/386)  |
 | `fd-active-pressed-selected`| [#379](https://github.com/SAP/fundamental-styles/pull/379)  |
@@ -31,6 +32,11 @@
 
 ### InputGroup: [#350](https://github.com/SAP/fundamental-styles/pull/350)
 * `button` elements inside InputGroup components need `fd-input-group__button` class added
+
+### InputGroup: [#442](https://github.com/SAP/fundamental-styles/pull/442)
+* There is way to add state to input group element, by adding class  (`is-invalid`, `is-valid`, `is-information`, `is-warning`)
+* Disabled mode can be achieved by adding `is-disabled`, to `input-group` component.
+* [#489](https://github.com/SAP/fundamental-styles/pull/489) - compact mode (old) `fd-input-group--compact` now should be added to `input` and `addons`  
 
 ### Toggle: [#419](https://github.com/SAP/fundamental-styles/pull/419)
 * Now it requires to add `fd-form-label--toggle` to `label`, containing `fd-toggle`
