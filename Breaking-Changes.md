@@ -39,7 +39,28 @@ Now:
 * There is new class `fd-form-item--horizontal`, that allows to put label and input element in same line.
 * Added `fd-form-label--inline-help` for forms item with inline help.
 * Messages can have own states also like above. To add state it's needed to pass class name with modifier ex. `fd-form-message--information`
-
+* Messages should be used with `fd-popover`. The message is not supposed to be all the time visible.
+Example:
+Before:
+```html
+<div class="fd-form-item">
+    <label class="fd-form-label" for="input-2">
+        Valid Input:
+    </label>
+    <input class="fd-input is-valid" type="text" id="input-2">
+    <span class="fd-form-message fd-form-message--success">Success message</span>
+</div>
+```
+Now: 
+```html
+<div class="fd-form-item fd-has-margin-none fd-popover">
+    <label class="fd-form-label" for="input-1">Valid input:</label>
+    <div class="fd-form-input-message-group">
+        <input class="fd-input is-valid fd-popover__control" type="text" id="input-1" placeholder="Field placeholder text" aria-label="Image label" aria-controls="popoverB2" aria-expanded="false" aria-haspopup="true">
+        <span class="fd-popover__body fd-popover__body--no-arrow fd-form-message fd-form-message--success" aria-hidden="true" id="popoverB2">Success message</span>
+    </div>
+</div>
+```
 
 ### InputGroup: [#350](https://github.com/SAP/fundamental-styles/pull/350)
 * `button` elements inside InputGroup components need `fd-input-group__button` class added
