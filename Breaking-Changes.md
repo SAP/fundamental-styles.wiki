@@ -39,7 +39,7 @@ Now:
 * There is new class `fd-form-item--horizontal`, that allows to put label and input element in same line.
 * Added `fd-form-label--inline-help` for forms item with inline help.
 * Messages can have own states also like above. To add state it's needed to pass class name with modifier ex. `fd-form-message--information`
-* Messages should be used with `fd-popover`. The message is not supposed to be all the time visible.
+* [#472](https://github.com/SAP/fundamental-styles/pull/472) Messages should be used with `fd-popover`. The message is not supposed to be all the time visible.
 Example:
 Before:
 ```html
