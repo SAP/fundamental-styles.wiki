@@ -109,6 +109,23 @@ Now:
 
 ### SideNav: [#380](https://github.com/SAP/fundamental-styles/pull/380)
 
+### RadioButtons and Checkboxes:
+* Right now the pseudo element (:before) is created for `label` element (fd-checkbox__label / fd-radio__label)
+* The structure of these components are completely different
+Before
+```html
+<label class="fd-form-label fd-form-label--radio" for="pDidh761">
+    <input type="radio" class="fd-radio" id="pDidh761" name="radio">Field label
+</label>
+```
+Now:
+```html
+<input type="radio" class="fd-radio" id="pDidh761" name="radio">
+<label class="fd-radio__label" for="pDidh761">
+    Field label
+</label>
+```
+
 ### ProductSwitch: [#396](https://github.com/SAP/fundamental-styles/pull/396)
 * add `tabIndex="0"` to `<li class="fd-product-switch__item"`
 
