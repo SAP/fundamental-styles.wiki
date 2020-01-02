@@ -13,34 +13,36 @@
 * Message popover
 * Message box
 
-
-# Styles : in process
+# Done
 Inputs
 Forms
 Input Group
+Busy Indicator
+
+# Styles : in process
+Button
 Modal (duplicate as dialog)
-Status indicator = info label
-Calendar *
 Token, Tokenizer
 Toggle = switch
-Link and breadcrumb
+Link 
+Breadcrumb
 Tabs = icon tab bar
 Popover
 
 # Styles: Backlog
 1)
-* Side Navigation
+* Side Navigation (Overflow menu)
 * Shell bar
 2)
-* Button
-* Alert = message strip
+* Alert = message strip (renaming)
+* Storybook adoption
 3)
 * List
 * Menu
 * Select
 4)
 * Multi input 
-* Busy indicator
+* Calendar [calendar-fiori3](https://github.com/SAP/fundamental-styles/tree/calendar-fiori3)
 5)
 * Notification 
 6)
@@ -52,3 +54,14 @@ Popover
 * Asset upload = File Upload
 * Icon = icon control
 * Image = avatar
+
+9) 
+* Action bar
+* Status indicator = info label
+
+10)
+* Table
+* Tree
+
+## Nice to have:
+* Product Switch improvements
