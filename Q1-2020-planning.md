@@ -16,6 +16,7 @@
 * Product Switch improvements
 * Breadcrumb
 * Link
+* Tabs
 
 # Styles: Backlog
 1) (Sprint 30)
@@ -35,7 +36,6 @@
 * Notification 
 6) (Sprint 35)
 * Tile
-* Tabs
 7) (Sprint 36)
 * Time
 8) (Sprint 37)
