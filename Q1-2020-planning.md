@@ -1,21 +1,21 @@
 
 # Stable Components
-*Alert
-*Busy indicator
-*Forms (except Form select)
-*Input group
-*Product Switch
-*Side Navigation
+* Alert
+* Busy indicator
+* Forms (except Form select)
+* Input group
+* Product Switch
+* Side Navigation
 
 # Styles : in process
-*Buttons
-*Modal
-*Token and Tokenizer
-*Toggle
-*Popover
-*Product Switch improvements
-*Breadcrumb
-*Link
+* Buttons
+* Modal
+* Token and Tokenizer
+* Toggle
+* Popover
+* Product Switch improvements
+* Breadcrumb
+* Link
 
 # Styles: Backlog
 1)
