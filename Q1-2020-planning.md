@@ -19,11 +19,11 @@
 
 # Styles: Backlog
 1) (Sprint 30)
-* Side Navigation (Overflow menu)
-* Shell bar
+* Side Navigation (Overflow menu) - Inna
+* Shell bar - Mike
 2) (Sprint 31)
-* Alert = message strip (renaming)
-* Storybook adoption
+* Alert = message strip (renaming) - Deno
+* Storybook adoption - Gracian
 3) (Sprint 32)
 * List
 * Menu
