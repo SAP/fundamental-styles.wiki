@@ -1,19 +1,21 @@
 
-# Done
-Inputs
-Forms
-Input Group
-Busy Indicator
+# Stable Components
+*Alert
+*Busy indicator
+*Forms (except Form select)
+*Input group
+*Product Switch
+*Side Navigation
 
 # Styles : in process
-Button
-Modal (duplicate as dialog)
-Token, Tokenizer
-Toggle = switch
-Link 
-Breadcrumb
-Tabs = icon tab bar
-Popover
+*Buttons
+*Modal
+*Token and Tokenizer
+*Toggle
+*Popover
+*Product Switch improvements
+*Breadcrumb
+*Link
 
 # Styles: Backlog
 1)
