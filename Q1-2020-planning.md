@@ -1,17 +1,3 @@
-# New components
-* Cards
-* Table tree
-* Image
-* Wizard
-* Toolbar footer
-* Panel
-* Object Header
-* Layouts (dynamic page, flexible)
-* Multi-combo box
-* Overview toolbar
-* Rating indicator
-* Message popover
-* Message box
 
 # Done
 Inputs
@@ -65,3 +51,18 @@ Popover
 
 ## Nice to have:
 * Product Switch improvements
+
+# New components requests
+* Cards
+* Table tree
+* Image
+* Wizard
+* Toolbar footer
+* Panel
+* Object Header
+* Layouts (dynamic page, flexible)
+* Multi-combo box
+* Overview toolbar
+* Rating indicator
+* Message popover
+* Message box
