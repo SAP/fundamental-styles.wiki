@@ -18,36 +18,36 @@
 * Link
 
 # Styles: Backlog
-1)
+1) (Sprint 30)
 * Side Navigation (Overflow menu)
 * Shell bar
-2)
+2) (Sprint 31)
 * Alert = message strip (renaming)
 * Storybook adoption
-3)
+3) (Sprint 32)
 * List
 * Menu
 * Select
-4)
+4) (Sprint 33)
 * Multi input 
 * Calendar [calendar-fiori3](https://github.com/SAP/fundamental-styles/tree/calendar-fiori3)
-5)
+5) (Sprint 34)
 * Notification 
-6)
+6) (Sprint 35)
 * Tile
 * Tabs
-7)
+7) (Sprint 36)
 * Time
-8)
+8) (Sprint 37)
 * Asset upload = File Upload
 * Icon = icon control
 * Image = avatar
 
-9) 
+9) (Sprint 38)
 * Action bar
 * Status indicator = info label
 
-10)
+10) (Sprint 39)
 * Table
 * Tree
 
