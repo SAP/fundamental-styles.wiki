@@ -14,7 +14,7 @@ Fiori 3 refactoring related issues have `Fiori 3 refactoring` label. Don't forge
 
 - CSS variables in the project coming from @sap-theming: `node_modules/@sap-theming/theming-base-content/content/Base/baseLib/sap_fiori_3/css_variables.css`
 
-- “darken” and “lighten” functions do not work with css variables!!! Use the base color and create an issue for each case so we contact the team maintain the @sap-theming lib
+- “darken” and “lighten” functions do not work with css variables!!! Use the base color and create an issue
 
 - Running the project [Playground](https://github.com/SAP/fundamental-styles/wiki/Contribution-Guidelines#run-the-test-frameworkplayground)
  You need Docker installed and running!
@@ -23,6 +23,7 @@ Fiori 3 refactoring related issues have `Fiori 3 refactoring` label. Don't forge
 For theming you might want to add colors to the “test/resources/theme-ugly.css” file
 
 - [Visual testing](https://github.com/SAP/fundamental-styles/wiki/Visual-Testing)
+
 - [Runing the tests](https://github.com/SAP/fundamental-styles/wiki/Visual-Testing)
 
 - [Updating the tests](https://github.com/SAP/fundamental-styles/wiki/Visual-Testing#updating-automated-tests)
