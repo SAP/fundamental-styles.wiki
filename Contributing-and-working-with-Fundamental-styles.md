@@ -8,10 +8,6 @@ Fiori 3 refactoring related issues have `Fiori 3 refactoring` label. Don't forge
 
 - Running the documentation - [link](https://github.com/SAP/fundamental-styles/wiki/Contribution-Guidelines#run-the-documentation-site)
 
-- UI5 Controls (Fiori 3) - [link](https://wiki.wdf.sap.corp/wiki/pages/viewpage.action?pageId=2020615073)
-
-- Color mapping - [link](https://wiki.wdf.sap.corp/wiki/pages/viewpage.action?pageId=2017196009)
-
 - CSS variables in the project coming from @sap-theming: `node_modules/@sap-theming/theming-base-content/content/Base/baseLib/sap_fiori_3/css_variables.css`
 
 - “darken” and “lighten” functions do not work with css variables!!! Use the base color and create an issue
