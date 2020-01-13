@@ -21,6 +21,7 @@ Fiori 3 refactoring related issues have `Fiori 3 refactoring` label. Don't forge
  You need Docker installed and running!
 
 - Test the theme, normalize, un-normalize, and RTL in the playground
+
 For theming you might want to add colors to the “test/resources/theme-ugly.css” file
 
 - [Visual testing](https://github.com/SAP/fundamental-styles/wiki/Visual-Testing)
@@ -28,11 +29,13 @@ For theming you might want to add colors to the “test/resources/theme-ugly.css
 - [Runing the tests](https://github.com/SAP/fundamental-styles/wiki/Visual-Testing)
 
 - [Updating the tests](https://github.com/SAP/fundamental-styles/wiki/Visual-Testing#updating-automated-tests)
+
 !!!!! npm run update may update more tests than necessary. Commit only the tests that concern your changes !!!!!
 
 - Update the [Breaking Changes](https://github.com/SAP/fundamental-styles/wiki/Breaking-Changes)
 
 - Open [Pull Request](https://github.com/SAP/fundamental-styles/pulls)
+
 Follow the template, provide Before and After screenshots, reference to the relevant issue number using “closes #issueNumber”
 
 - Add the fundamental-team as reviewers: InnaAtanasova, mikerodonnell89, JKMarkowski, jbadan, stefanoScalzo
