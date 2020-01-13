@@ -1,7 +1,8 @@
 - Download, Installation and Project Dependencies - [link](https://github.com/SAP/fundamental-styles#working-with-the-project)
 
 - Fundamental-styles GitHub issues - [link](https://github.com/SAP/fundamental-styles/issues)
-  Fiori 3 refactoring related issues have `Fiori 3 refactoring` label. Don't forget to assign the issue to yourself once you start working on it to avoid multiple people working on the same issue.
+  
+Fiori 3 refactoring related issues have `Fiori 3 refactoring` label. Don't forget to assign the issue to yourself once you start working on it to avoid multiple people working on the same issue.
 
 - Naming of the branches and the PRs - [link](https://github.com/SAP/fundamental-styles/wiki/Contribution-Guidelines#make-a-pull-request)
 
