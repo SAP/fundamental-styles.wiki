@@ -17,6 +17,7 @@ Fiori 3 refactoring related issues have `Fiori 3 refactoring` label. Don't forge
 - “darken” and “lighten” functions do not work with css variables!!! Use the base color and create an issue
 
 - Running the project [Playground](https://github.com/SAP/fundamental-styles/wiki/Contribution-Guidelines#run-the-test-frameworkplayground)
+
  You need Docker installed and running!
 
 - Test the theme, normalize, un-normalize, and RTL in the playground
