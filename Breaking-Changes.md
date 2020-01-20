@@ -4,6 +4,27 @@
 ### Removed
 | Class and/or Component | PR |
 | - | -|
+| `fd-toggle` renamed to `fd-switch` | https://github.com/SAP/fundamental-styles/pull/492 |
+| `fd-toggle(--xs, --s, --m, --l, --xl)` | https://github.com/SAP/fundamental-styles/pull/492 |
+
+
+## Breadcrumb
+* New overflow popover usage
+
+## Switch/Toggle
+* `fd-toggle` became `fd-switch`
+* Completely new structure of toggle in every mode. Added classes:
+* `fd-switch__text` - To put some text (max 3 chars) inside toggle. `fd-switch__wrapper`, `fd-switch__track`, `fd-switch__handle`.
+* Removed size classes (--xs, --s, --m, --l, --xl)
+
+
+## Tabs:
+* No more disabled state for tabs (if it's disabled, it shouldn't be visible)
+* Compact mode is added to tabs fd-tabs--compact
+* Semantic mode added to tabs fd-tabs__item-- + success / warning / information / error / neutral
+* Filter / Process / Icon Only modes added to tabs.
+* Completely new structure of `fd-tab` component
+
 
 
 ***
