@@ -1,3 +1,8 @@
+***
+## 0.5.0
+| Class and/or Component | PR |
+| - | -|
+
 
 ***
 ## 0.4.0
