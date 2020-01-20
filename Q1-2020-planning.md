@@ -21,21 +21,22 @@
 
 # Styles: Backlog
 1) (Sprint 29)
-* Storybook adoption - *Gracian*
-* Buttons - *Gracian*
+* Storybook adoption - *Gracjan*
+* Buttons - *Gracjan*
 * Modal - *Michal*
 * Product Switch improvements - *Michal*
 * Shell bar - *Mike*
+* Multi input 
+* Select
+* Combobox
 
 2) (Sprint 31)
 * List
 * Menu
-* Select
 3) (Sprint 32)
 * Side Navigation (Overflow menu)
 * Start Calendar [calendar-fiori3](https://github.com/SAP/fundamental-styles/tree/calendar-fiori3)
 4) (Sprint 33)
-* Multi input 
 * Calendar [calendar-fiori3](https://github.com/SAP/fundamental-styles/tree/calendar-fiori3)
 5) (Sprint 34)
 * Notification 
