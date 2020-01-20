@@ -25,7 +25,15 @@
 * Filter / Process / Icon Only modes added to tabs.
 * Completely new structure of `fd-tab` component
 
+## Token
 
+* Right now the close icon is not pseudo element. It is used as a normal button with class `fd-token__close`
+```html
+    <button class="fd-token__close"></button>
+```
+
+
+* The text should be wrapped in element with `fd-token__text` class.
 
 ***
 ## 0.4.0
