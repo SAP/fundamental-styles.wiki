@@ -1,5 +1,7 @@
 ***
 ## 0.5.0
+
+### Removed
 | Class and/or Component | PR |
 | - | -|
 
