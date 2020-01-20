@@ -20,7 +20,7 @@
 * Shell bar
 
 # Styles: Backlog
-1) (Sprint 30)
+1) (Sprint 29)
 * Storybook adoption - *Gracian*
 * Buttons - *Gracian*
 * Modal - *Michal*
