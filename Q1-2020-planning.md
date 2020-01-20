@@ -22,10 +22,10 @@
 # Styles: Backlog
 1) (Sprint 30)
 * Storybook adoption - *Gracian*
-* Buttons
-* Modal
-* Product Switch improvements
-* Shell bar
+* Buttons - *Gracian*
+* Modal - *Michal*
+* Product Switch improvements - *Michal*
+* Shell bar - *Mike*
 
 2) (Sprint 31)
 * List
