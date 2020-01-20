@@ -6,29 +6,34 @@
 * Input group
 * Product Switch
 * Side Navigation
-
-# Styles : in process
-* Buttons
-* Modal
 * Token and Tokenizer
 * Toggle
 * Popover
-* Product Switch improvements
 * Breadcrumb
 * Link
 * Tabs
 
+# Styles : in process
+* Buttons
+* Modal
+* Product Switch improvements
+* Shell bar
+
 # Styles: Backlog
 1) (Sprint 30)
-* Side Navigation (Overflow menu) - *Inna*
-* Shell bar - *Mike*
-2) (Sprint 31)
-* Alert = message strip (renaming) - *Deno*
 * Storybook adoption - *Gracian*
-3) (Sprint 32)
+* Buttons
+* Modal
+* Product Switch improvements
+* Shell bar
+
+2) (Sprint 31)
 * List
 * Menu
 * Select
+3) (Sprint 32)
+* Side Navigation (Overflow menu)
+* Start Calendar [calendar-fiori3](https://github.com/SAP/fundamental-styles/tree/calendar-fiori3)
 4) (Sprint 33)
 * Multi input 
 * Calendar [calendar-fiori3](https://github.com/SAP/fundamental-styles/tree/calendar-fiori3)
