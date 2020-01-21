@@ -20,7 +20,7 @@
 * Shell bar
 
 # Styles: Backlog
-1) (Sprint 29)
+1) (Sprint 29) ends on February 3rd 
 * Buttons - *Gracjan*
 * Modal - *Michal*
 * Shell bar - *Mike*
@@ -29,28 +29,33 @@
 * Combobox *Jedrzej*
 * Start Calendar [calendar-fiori3](https://github.com/SAP/fundamental-styles/tree/calendar-fiori3)
 
-2) (Sprint 30)
+2) (Sprint 30) projected to end on February 17th
 * Storybook adoption - *Gracjan*
 * List
 * Menu
 * Product Switch improvements - *Michal*
 
-3) (Sprint 31)
+3) (Sprint 31) projected to end on March 2nd
 * Side Navigation (Overflow menu)
-4) (Sprint 33)
+
+4) (Sprint 32) projected to end on March 16th
 * Calendar [calendar-fiori3](https://github.com/SAP/fundamental-styles/tree/calendar-fiori3)
-5) (Sprint 34)
+
+5) (Sprint 33) projected to end on March 30th
 * Notification 
-6) (Sprint 35)
+
+6) (Sprint 34)
 * Tile
-7) (Sprint 36)
+
+7) (Sprint 35)
 * Time
-8) (Sprint 37)
+
+8) (Sprint 36)
 * Asset upload = File Upload
 * Icon = icon control
 * Image = avatar
 
-9) (Sprint 38)
+9) (Sprint 37)
 * Action bar
 * Status indicator = info label
 
