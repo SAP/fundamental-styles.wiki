@@ -1,7 +1,18 @@
 ***
 ## 0.6.0
 
-Add Breaking Changes for 0.6.0 here...
+### Shellbar
+* Shellbar buttons must have new class `fd-shellbar__button`
+* User menu control `div` must have classes `fd-button fd-shellbar__button fd-user-menu__control`
+* User menu popover body must have classes `fd-popover__body--no-arrow fd-popover__body--right`
+* Product menu control button must have classes `fd-button--light fd-button--menu fd-shellbar__button--menu` and no longer has class `fd-product-menu__control`
+* Product menu popover body must have class `fd-popover__body--no-arrow"` and no longer has class `fd-popover__body--right`
+* Shellbar search input no longer has `<div class="fd-search-input">`
+* Shellbar search input group div must have new class `fd-shellbar__input-group`
+* Shellbar search input group input must have new class `fd-shellbar__input-group__input`
+* Shellbar search input group addon must have new class `fd-shellbar__input-group__addon`
+* Shellbar search input group button must have new class `fd-shellbar__button`
+* Shellbar action button counter notifications must have new class `fd-shellbar__counter--notification`
 
 
 
