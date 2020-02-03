@@ -1,6 +1,14 @@
 ***
 ## 0.6.0
 
+### Message Strip
+* Message Strip component is introduces as Alert component successor
+* Message Strip component support same features as Alert component
+
+### Alert
+* Alert is deprecated and replaced by Message Strip component
+* Alert is temporarily supported and is going to be completely removed with next release
+
 ### Shellbar
 * Shellbar buttons must have new class `fd-shellbar__button`
 * User menu control `div` must have classes `fd-button fd-shellbar__button fd-user-menu__control`
