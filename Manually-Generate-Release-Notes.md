@@ -9,4 +9,7 @@ Steps:
 So for `0.5.0` it will look like that: 
 `npm run release:create -- --repo sap/fundamental-styles --tag v0.5.0 --branch master`
 5. Script is trying to fetch(GET) and transform the release notes and push(POST) it to repo. After fetching and transforming, prepared message is shown on console
-example: 
+example[TODO]: 
+
+6. When POST method throws error, the only way to add release notes is to copy it and paste it manually to  [release](https://github.com/SAP/fundamental-styles/releases),
+for 0.5.0, it will be [0.5.0](https://github.com/SAP/fundamental-styles/releases/edit/0.5.0)
