@@ -22,7 +22,7 @@
 * Shellbar search input group button must have new class `fd-shellbar__button`
 * Shellbar action button counter notifications must have new class `fd-shellbar__counter--notification`
 
-### Shellbar
+### Page
 * Removed class `fd-page__header`. Bar component is now used for Page/Container header.
 
 ***
