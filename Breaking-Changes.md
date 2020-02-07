@@ -25,6 +25,11 @@
 ### Page
 * Removed class `fd-page__header`. Bar component is now used for Page/Container header.
 
+### Popover
+* Removed class `fd-popover__body-header--with-subheader`. For both cases (header with or without subheader use `fd-popover__body-header`). The Bar element is handling the case when Header is followed by a Subheader. 
+* Removed class `fd-popover__body-subheader`. 
+* Removed all `--compact` modifier classes: `fd-popover__body-header--compact`, `fd-popover__body-subheader--compact`, `fd-popover__body-footer--compact`. 
+
 ***
 ## 0.5.0
 
