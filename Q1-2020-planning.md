@@ -83,3 +83,4 @@
 * Object status(InfoLabel covers only partial use cases from ngx's Status Indicator. Status Indicator to be bifurcated into InfoLabel and ObjectStatus to be in sync with Fiori3)
 * Carousel
 * Process flow
+* Upload collection
