@@ -9,4 +9,4 @@ Steps:
 
 
 6. When the POST method throws an error, the only way to add the release notes is to copy and paste them manually to the [releases page](https://github.com/SAP/fundamental-styles/releases).
-See the release notes for the [0.5.0](https://github.com/SAP/fundamental-styles/releases/edit/0.5.0)version for more details.
+See the release notes for the [0.5.0](https://github.com/SAP/fundamental-styles/releases/edit/0.5.0) version for more details.
