@@ -30,6 +30,9 @@
 * Removed class `fd-popover__body-subheader`. 
 * Removed all `--compact` modifier classes: `fd-popover__body-header--compact`, `fd-popover__body-subheader--compact`, `fd-popover__body-footer--compact`. 
 
+### Switch
+* Removed `fd-switch--no-text` modifier class. A switch with no labels on sides is achieved with no modifier class.
+
 ***
 ## 0.5.0
 
