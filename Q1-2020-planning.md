@@ -17,6 +17,7 @@
 * Select
 * Multi input
 * Bar
+* Message Strip
 
 # Styles : in process
 * Buttons
