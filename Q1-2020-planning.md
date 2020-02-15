@@ -12,12 +12,15 @@
 * Breadcrumb
 * Link
 * Tabs
+* Shell bar
+* Combobox
+* Select
+* Multi input
 
 # Styles : in process
 * Buttons
 * Modal
 * Product Switch improvements
-* Shell bar
 
 # Styles: Backlog
 1) (Sprint 29) ends on February 3rd 
@@ -30,13 +33,23 @@
 * Start Calendar [calendar-fiori3](https://github.com/SAP/fundamental-styles/tree/calendar-fiori3)
 
 2) (Sprint 30) projected to end on February 17th
-* Storybook adoption - *Gracjan*
-* List
-* Menu
-* Product Switch improvements - *Michal*
+* Buttons - *Gracjan*
+* Modal - *Michal*
+* Shell bar - *Mike*
+* Multi input *Jedrzej*
+* Select *Jedrzej*
+* Combobox *Jedrzej*
+* Calendar [calendar-fiori3](https://github.com/SAP/fundamental-styles/tree/calendar-fiori3)
 
 3) (Sprint 31) projected to end on March 2nd
 * Side Navigation (Overflow menu)
+* Buttons - *Gracjan*
+* Storybook adoption - *Gracjan*
+* Calendar [calendar-fiori3](https://github.com/SAP/fundamental-styles/tree/calendar-fiori3)
+* List
+* Menu
+* Product Switch improvements - *Michal*
+* Switch improvements
 
 4) (Sprint 32) projected to end on March 16th
 * Calendar [calendar-fiori3](https://github.com/SAP/fundamental-styles/tree/calendar-fiori3)
