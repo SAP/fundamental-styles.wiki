@@ -16,6 +16,7 @@
 * Combobox
 * Select
 * Multi input
+* Bar
 
 # Styles : in process
 * Buttons
@@ -42,35 +43,37 @@
 * Calendar [calendar-fiori3](https://github.com/SAP/fundamental-styles/tree/calendar-fiori3)
 
 3) (Sprint 31) projected to end on March 2nd
-* Side Navigation (Overflow menu)
 * Buttons - *Gracjan*
-* Storybook adoption - *Gracjan*
-* Calendar [calendar-fiori3](https://github.com/SAP/fundamental-styles/tree/calendar-fiori3)
-* List
-* Menu
-* Product Switch improvements - *Michal*
 * Switch improvements
+* Storybook adoption
+* Calendar [calendar-fiori3](https://github.com/SAP/fundamental-styles/tree/calendar-fiori3)
+* Product Switch improvements - *Michal*
 
 4) (Sprint 32) projected to end on March 16th
-* Calendar [calendar-fiori3](https://github.com/SAP/fundamental-styles/tree/calendar-fiori3)
+* Side Navigation (Overflow menu)
+* List
+* Menu
 
 5) (Sprint 33) projected to end on March 30th
 * Notification 
-
-6) (Sprint 34)
 * Tile
-
-7) (Sprint 35)
 * Time
 
-8) (Sprint 36)
+6) (Sprint 34)
+* Time
+
+7) (Sprint 35)
 * Asset upload = File Upload
 * Icon = icon control
 * Image = avatar
 
-9) (Sprint 37)
+8) (Sprint 36)
 * Action bar
 * Status indicator = info label
+
+9) (Sprint 37)
+* Table
+* Tree
 
 10) (Sprint 39)
 * Table
