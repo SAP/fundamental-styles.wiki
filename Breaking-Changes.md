@@ -1,6 +1,12 @@
 ***
 ## 0.6.0
 
+### Removed
+| Class and/or Component | PR |
+| - | -|
+| `fd-dropdown` | https://github.com/SAP/fundamental-styles/pull/609 |
+| `fd-multi-input` | https://github.com/SAP/fundamental-styles/pull/609 |
+
 ### Message Strip
 * Message Strip component is introduces as Alert component successor
 * Message Strip component support same features as Alert component
@@ -8,6 +14,17 @@
 ### Alert
 * Alert is deprecated and replaced by Message Strip component
 * Alert is temporarily supported and is going to be completely removed with next release
+
+### Combobox
+* Combobox now uses `fd-list--dropdown` class for list wrapper
+
+### Multi Input
+* Multi Input now uses `fd-list--dropdown` class for list wrapper
+* `fd-list__input`, `fd-list__label` and `fd-list__title` should be used to build `multi-input` component.
+
+### Select
+* Select Input now uses `fd-list--dropdown` class for list wrapper
+* Select got new class fd-select__button. Before it was pseudo element, but we should get rid of pseudo elements unnecessary usage.
 
 ### Shellbar
 * Shellbar buttons must have new class `fd-shellbar__button`
@@ -33,6 +50,8 @@
 ### Switch
 * Removed `fd-switch--no-text` modifier class. A switch with no labels on sides is achieved with no modifier class.
 
+
+
 ***
 ## 0.5.0
 
@@ -41,6 +60,8 @@
 | - | -|
 | `fd-toggle` renamed to `fd-switch` | https://github.com/SAP/fundamental-styles/pull/492 |
 | `fd-toggle(--xs, --s, --m, --l, --xl)` | https://github.com/SAP/fundamental-styles/pull/492 |
+| `fd-dropdown` | https://github.com/SAP/fundamental-styles/pull/609 |
+| `fd-multi-input` | https://github.com/SAP/fundamental-styles/pull/609 |
 
 
 ## Breadcrumb
