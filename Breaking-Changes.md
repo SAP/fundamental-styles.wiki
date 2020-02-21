@@ -1,4 +1,11 @@
 ***
+## 0.7.0
+### Modal/Dialog
+* Removed Modal component from Fundamental Styles
+* Introduce Dialog as successor of Modal. Dialog supports Fiori3 specification.
+* Remove Overlay component support for Modal component. Dialog has its own integrated overlay.
+
+***
 ## 0.6.0
 
 ### Removed
