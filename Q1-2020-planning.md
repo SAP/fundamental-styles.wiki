@@ -48,14 +48,20 @@
 * Side Navigation (Overflow menu)
 * List
 * Menu
+* Message Box
+* Message Page
+* Layouts (start)
 
 5) (Sprint 33) projected to end on March 30th
-* Notification 
 * Tile
 * Time
+* Message Toast
+* Message Popover
+* Layouts 
 
 6) (Sprint 34) projected to end on April 14th (Tuesday)
 * Time
+* Notification
 
 7) (Sprint 35) projected to end on April 27th
 * Asset upload = File Upload
@@ -63,14 +69,18 @@
 * Image = avatar
 
 8) (Sprint 36) projected to end on May 11th
+* Card (start)
+* Panel
 
 9) (Sprint 37)
-* Table
-* Tree
+* Card
+* Table (start)
+* Tree (start)
 
 10) (Sprint 39)
 * Table
 * Tree
+* Wizard
 
 ## Nice to have:
 * Product Switch improvements
