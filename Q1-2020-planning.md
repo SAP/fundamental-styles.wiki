@@ -7,7 +7,7 @@
 * Product Switch
 * Side Navigation
 * Token and Tokenizer
-* Toggle
+* Switch(Toggle)
 * Popover
 * Breadcrumb
 * Link
