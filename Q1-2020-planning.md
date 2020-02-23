@@ -18,6 +18,7 @@
 * Multi input
 * Bar
 * Message Strip
+* Dialog (Modal)
 
 # Styles : in process
 * Buttons
