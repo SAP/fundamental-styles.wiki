@@ -96,10 +96,10 @@
 * Step input
 
 ## Releases
-### Version '0.7.0' - projected release date: 
+### Version `0.7.0` - projected release date: 
 
-### Version '0.8.0' - projected release date: 
-### Version '0.9.0' - projected release date: 
-### Version '0.10.0' - projected release date: 
-### Version '0.11.0' - projected release date: 
-### Version '0.12.0' - projected release date: 
+### Version `0.8.0` - projected release date: 
+### Version `0.9.0` - projected release date: 
+### Version `0.10.0` - projected release date: 
+### Version `0.11.0` - projected release date: 
+### Version `0.12.0` - projected release date: 
