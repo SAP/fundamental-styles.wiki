@@ -21,20 +21,11 @@
 
 # Styles : in process
 * Buttons
-* Modal
+* Dialog/Modal
 * Product Switch improvements
-* calendar/datepicker
+* Calendar/Date Picker
 
-2) (Sprint 30) projected to end on February 17th
-* Buttons - *Gracjan*
-* Dialog/Modal - *Michal*
-* Shell bar - *Mike*
-* Multi input *Jedrzej*
-* Select *Jedrzej*
-* Combobox *Jedrzej*
-* Calendar [calendar-fiori3](https://github.com/SAP/fundamental-styles/tree/calendar-fiori3)
-
-3) (Sprint 31) projected to end on March 2nd
+1. (Sprint 31) projected to end on March 2nd
 * Buttons - *Gracjan*
 * Switch improvements
 * Dialog/Modal - *Michal*
@@ -44,7 +35,7 @@
 * Action bar - Manu
 * Status indicator = info label - Lokanathan
 
-4) (Sprint 32) projected to end on March 16th
+2) (Sprint 32) projected to end on March 16th
 * Side Navigation (Overflow menu)
 * List
 * Menu
@@ -52,32 +43,32 @@
 * Message Page
 * Layouts (start)
 
-5) (Sprint 33) projected to end on March 30th
+3) (Sprint 33) projected to end on March 30th
 * Tile
 * Time
 * Message Toast
 * Message Popover
 * Layouts 
 
-6) (Sprint 34) projected to end on April 14th (Tuesday)
+4) (Sprint 34) projected to end on April 14th (Tuesday)
 * Time
 * Notification
 
-7) (Sprint 35) projected to end on April 27th
+5) (Sprint 35) projected to end on April 27th
 * Asset upload = File Upload
 * Icon = icon control
 * Image = avatar
 
-8) (Sprint 36) projected to end on May 11th
+6) (Sprint 36) projected to end on May 11th
 * Card (start)
 * Panel
 
-9) (Sprint 37)
+7) (Sprint 37)
 * Card
 * Table (start)
 * Tree (start)
 
-10) (Sprint 39)
+8) (Sprint 39)
 * Table
 * Tree
 * Wizard
