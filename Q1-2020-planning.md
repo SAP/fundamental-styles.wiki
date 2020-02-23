@@ -22,8 +22,6 @@
 
 # Styles : in process
 * Buttons
-* Dialog/Modal
-* Product Switch improvements
 * Calendar/Date Picker
 
 1. (Sprint 31) projected to end on March 2nd
