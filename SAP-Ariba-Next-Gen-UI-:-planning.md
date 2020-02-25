@@ -1,7 +1,7 @@
 # Component Priority
 
 * Priority 1 components:
-1. Action bar (Manu -  work in progress) 
+1. Action bar (Manu -  work in progress)
 2. Button (Sushma. Waiting for styles to be published)
 3. Link (Deepak - nothing in styles. Wrapped it up as component in platform)
 4. Menu (Kavya - styles in progress)
