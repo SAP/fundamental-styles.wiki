@@ -1,11 +1,11 @@
 # Component Priority
 
 * Priority 1 components:
-1. Action bar (Manu) 
-2. Button (Sushma)
-3. Link (Deepak)
-4. Menu (Kavya)
-5. Menu button (Deepak)
+1. Action bar (Manu -  work in progress) 
+2. Button (Sushma. Waiting for styles to be published)
+3. Link (Deepak - nothing in styles. Wrapped it up as component in platform)
+4. Menu (Kavya - styles in progress)
+5. Menu button (Deepak - work in progress)
 6. Split menu button (Deepak)
 7. Message strip
 8. Popover
@@ -30,8 +30,8 @@
 27. Form layout
 * Priority2 components:
 28. Dialog
-29. Info label (Lokanathan)
-30. Object status (Lokanathan)
+29. Info label (Lokanathan-work in progress)
+30. Object status (Lokanathan-work in progress)
 31. Avatar
 32. Breadcrumbs
 33. Panel
