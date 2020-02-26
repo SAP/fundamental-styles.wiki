@@ -1,5 +1,12 @@
 ***
 ## 0.7.0
+
+### Validation States [#704](https://github.com/SAP/fundamental-styles/pull/704)
+* `is-invalid` renamed to `is-error`
+* `is-vaild` renamed to `is-success`
+* `fd-table__row--valid` renamed to `fd-table__row--success`
+
+
 ### Modal/Dialog
 * Removed Modal component from Fundamental Styles
 * Introduce Dialog as successor of Modal. Dialog supports Fiori3 specification.
