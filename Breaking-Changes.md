@@ -12,6 +12,12 @@
 * Introduce Dialog as successor of Modal. Dialog supports Fiori3 specification.
 * Remove Overlay component support for Modal component. Dialog has its own integrated overlay.
 
+### Button
+* `fd-button-group` renamed to `fd-segmented-button`
+* according to BEM methodology, button must start with `fd-button` 
+class (class="fd-button fd-button--compact ...")
+* variable`$fd-animation--speed` renamed to `$fd-animation-speed`
+
 ***
 ## 0.6.0
 
