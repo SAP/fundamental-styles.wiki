@@ -19,9 +19,9 @@
 * Bar
 * Message Strip
 * Dialog (Modal)
+* Buttons
 
 # Styles : in process
-* Buttons
 * Calendar/Date Picker
 
 1. (Sprint 31) projected to end on March 2nd
