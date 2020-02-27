@@ -37,7 +37,7 @@
 2) (Sprint 32) projected to end on March 16th
 * Side Navigation (Overflow menu)
 * List
-* Menu
+* Menu - Kavya
 * Message Box
 * Message Page
 * Layouts (start)
