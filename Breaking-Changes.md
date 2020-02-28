@@ -12,8 +12,9 @@
 * Introduce Dialog as successor of Modal. Dialog supports Fiori3 specification.
 * Remove Overlay component support for Modal component. Dialog has its own integrated overlay.
 
-### Button [#699](https://github.com/SAP/fundamental-styles/pull/699)
+### Button [#699](https://github.com/SAP/fundamental-styles/pull/699) [#708](https://github.com/SAP/fundamental-styles/pull/708)
 * `fd-button-group` renamed to `fd-segmented-button`
+* `fd-button--light` renamed to `fd-button--transparent`
 * According to BEM methodology, button must start with `fd-button` 
 class ```<button class="fd-button fd-button--positive fd-button--compact">Button</button>```
 * Variable`$fd-animation--speed` renamed to `$fd-animation-speed`
