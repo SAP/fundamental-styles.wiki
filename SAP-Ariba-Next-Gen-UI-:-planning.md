@@ -1,49 +1,53 @@
+# Completed:
+1. Link (Deepak. Nothing in styles. Wrapped it up as component in platform).
+
+
 # Component Priority
 
 * Priority 1 components:
+sprint(3)
 1. Action bar (Manu -  work in progress)
 2. Button (Sushma. Waiting for styles to be published)
-3. Link (Deepak - nothing in styles. Wrapped it up as component in platform)
-4. Menu (Kavya - styles in progress)
-5. Menu button (Deepak - work in progress)
-6. Split menu button (Deepak)
-7. Message strip
-8. Popover
-9. Busy indicator
-10. Radio button group
-11. Radio button
-12. Table
-13. Input field
-14. Step input
-15. Text area
-16. Checkbox group
-17. Checkbox
-18. Select
-19. Combobox
-20. Token
-21. Multi combobox
-22. Date picker
-23. Icon tabs
-24. List
-25. File uploader
-26. Inline help
-27. Form layout
+3. Menu (Kavya - styles in progress)
+4. Menu button (Deepak - work in progress)
+5. Split menu button (Deepak)
+6. Message strip (Kevin)
+7. Popover (Lokanathan)
+8. Busy indicator(Kevin)
+9. Radio button group(Deepak)
+10. Radio button
+11. Table
+12. Input field(Lokanathan)
+13. Step input(Manu)
+14. Text area(kavya)
+15. Checkbox group(Deepak)
+16. Checkbox
+17. Select(Lokanathan)
+18. Combobox(Lokanathan)
+19. Token(Lokanathan)
+20. Multi combobox(Lokanathan)
+21. Date picker(Deepak)
+22. Icon tabs(Manu)
+23. List(Sushma)
+24. File uploader(Manu)
+25. Inline help((Deepak)
+26. Form layout(Kavya)
 * Priority2 components:
-28. Dialog
-29. Info label (Lokanathan-work in progress)
-30. Object status (Lokanathan-work in progress)
-31. Avatar
-32. Breadcrumbs
-33. Panel
-34. Search field
+27. Dialog(Manu)
+28. Info label (Lokanathan-work in progress)
+29. Object status (Lokanathan-work in progress)
+30. Avatar(Deepak)
+31. Breadcrumbs(Deepak)
+32. Panel(Sushma)
+33. Search field(Kevin)
 * Priority3 components:
-35. On behalf of bar
-36. Card
-37. Carousel
-38. Process flow
-39. Pagination
+34. On behalf of bar(Ariba-pi component, Sushma)
+35. Card(Kavya)
+36. Carousel(Sushma)
+37. Process flow(Manu)
+38. Pagination(Deepak)
 * Low priority components:
-40. Footer
-41. Shell bar
-42. Upload collection
-43. Input group
+39. Footer(Deepak)
+40. Shell bar(Kevin)
+41. Upload collection(Manu)
+42. Input group(Manu)
