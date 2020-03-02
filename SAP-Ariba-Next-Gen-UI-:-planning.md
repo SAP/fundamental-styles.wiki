@@ -1,20 +1,30 @@
-# Completed:
+# Completed
 1. Link (Deepak. Nothing in styles. Wrapped it up as component in platform).
+
+
+#sprint3(March-2 to March-13)
+* Action bar(Manu, adapt Fiori3 styles in core, platform)
+* Button (Sushma, adapt Fiori3 styes in core, platform)
+* Menu (Kavya, define Fiori3 styles)
+* Radio button group(deepak)
+* List(Sushma, technical spec)
+* Info label, Object status (Lokanathan, changes in core to adapt Fiori3 styles)
+* Step input(Manu, define Fiori3 styles)
+
 
 
 # Component Priority
 
 * Priority 1 components:
-sprint(3)
-1. Action bar (Manu -  work in progress)
-2. Button (Sushma. Waiting for styles to be published)
-3. Menu (Kavya - styles in progress)
-4. Menu button (Deepak - work in progress)
-5. Split menu button (Deepak)
+1. Action bar (Manu)
+2. Button (Sushma)
+3. Menu (Kavya)
+4. Menu button (Deepak)
+5. Radio button group(Deepak)
 6. Message strip (Kevin)
 7. Popover (Lokanathan)
 8. Busy indicator(Kevin)
-9. Radio button group(Deepak)
+9. Split menu button (Deepak)
 10. Radio button
 11. Table
 12. Input field(Lokanathan)
@@ -34,8 +44,8 @@ sprint(3)
 26. Form layout(Kavya)
 * Priority2 components:
 27. Dialog(Manu)
-28. Info label (Lokanathan-work in progress)
-29. Object status (Lokanathan-work in progress)
+28. Info label (Lokanathan)
+29. Object status (Lokanathan)
 30. Avatar(Deepak)
 31. Breadcrumbs(Deepak)
 32. Panel(Sushma)
