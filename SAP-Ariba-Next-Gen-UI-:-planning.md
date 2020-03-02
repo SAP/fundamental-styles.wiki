@@ -2,7 +2,7 @@
 1. Link (Deepak. Nothing in styles. Wrapped it up as component in platform).
 
 -----------------------------------------------------------------------------
-#sprint3(March-2 to March-13)
+#sprint4(March-2 to March-13)
 * Action bar(Manu, adapt Fiori3 styles in core, platform)
 * Button (Sushma, adapt Fiori3 styes in core, platform)
 * Menu (Kavya, define Fiori3 styles)
@@ -10,9 +10,10 @@
 * List(Sushma, technical spec)
 * Info label, Object status (Lokanathan, changes in core to adapt Fiori3 styles)
 * Step input(Manu, define Fiori3 styles)
+* Combo box(Lokanathan, define Fiori3 styles)
 
 
-#sprint4(March-16 to March-27)
+#sprint5(March-16 to March-27)
 * List
 * Step input
 * Input field
@@ -20,6 +21,7 @@
 * Checkbox group
 * Text area
 * Date picker
+* Combobox
 
 # Component Priority
 
