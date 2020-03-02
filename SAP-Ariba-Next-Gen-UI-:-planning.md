@@ -19,6 +19,7 @@
 * Radio button group
 * Checkbox group
 * Text area
+* Date picker
 
 # Component Priority
 
