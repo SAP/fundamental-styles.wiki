@@ -1,4 +1,11 @@
 ***
+## 0.8.0
+
+### Font removal [#683](https://github.com/SAP/fundamental-styles/pull/683)
+* Removed fonts (include icon font) from the distribution package. New instructions posted for consumers to include fonts: https://fundamental-styles.netlify.com/getting-started.html#project-configuration
+* [@sap-theming/theming-base-content](https://github.com/SAP/theming-base-content) moved from dependency to peerDependency. Consuming libraries need to include this npm package in their own project.
+
+***
 ## 0.7.0
 
 ### Validation States [#704](https://github.com/SAP/fundamental-styles/pull/704)
