@@ -1,6 +1,10 @@
 ***
 ## 0.8.0
 
+### ActionBar [#745](https://github.com/SAP/fundamental-styles/pull/745)
+* `<p class="fd-action-bar__description--with-backBtn">` changed to `<p class="fd-action-bar__description fd-action-bar__description--back">`
+
+
 ### Font removal [#683](https://github.com/SAP/fundamental-styles/pull/683)
 * Removed fonts (include icon font) from the distribution package. New instructions posted for consumers to include fonts: https://fundamental-styles.netlify.com/getting-started.html#project-configuration
 * [@sap-theming/theming-base-content](https://github.com/SAP/theming-base-content) moved from dependency to peerDependency. Consuming libraries need to include this npm package in their own project.
