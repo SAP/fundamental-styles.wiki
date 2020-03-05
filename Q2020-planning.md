@@ -1,13 +1,14 @@
 
 # Stable Components
-* Alert
+* Alert (to be replaced by Message Strip)
 * Busy indicator
-* Forms (except Form select)
-* Input group
+* Forms (except Form select) - Input, TextArea, Radio Button, Checkbox, ...
+* Input groups
 * Product Switch
 * Side Navigation
-* Token and Tokenizer
-* Switch(Toggle)
+* Token
+* Tokenizer
+* Switch
 * Popover
 * Breadcrumb
 * Link
@@ -18,56 +19,49 @@
 * Multi input
 * Bar
 * Message Strip
-* Dialog (Modal)
+* Dialog
 * Buttons
+* Calendar and DatePicker
+* Action Bar
+* Info Label
 
 # Styles : in process
 * Calendar/Date Picker
 
-1. (Sprint 31) projected to end on March 2nd
-* Buttons - *Gracjan*
-* Switch improvements
-* Dialog/Modal - *Michal*
-* Storybook adoption
-* Calendar [calendar-fiori3](https://github.com/SAP/fundamental-styles/tree/calendar-fiori3)
-* Product Switch improvements - *Michal*
-* Action bar - Manu
-* Status indicator = info label - Lokanathan
-
-2) (Sprint 32) projected to end on March 16th
+1) (Sprint 32) projected to end on March 16th
 * Side Navigation (Overflow menu)
 * List
-* Menu - Kavya
+* Menu
 * Message Box
 * Message Page
 * Layouts (start)
 
-3) (Sprint 33) projected to end on March 30th
+2) (Sprint 33) projected to end on March 30th
 * Tile
 * Time
 * Message Toast
 * Message Popover
 * Layouts 
 
-4) (Sprint 34) projected to end on April 14th (Tuesday)
+3) (Sprint 34) projected to end on April 14th (Tuesday)
 * Time
 * Notification
 
-5) (Sprint 35) projected to end on April 27th
+4) (Sprint 35) projected to end on April 27th
 * Asset upload = File Upload
 * Icon = icon control
 * Image = avatar
 
-6) (Sprint 36) projected to end on May 11th
+5) (Sprint 36) projected to end on May 11th
 * Card (start)
 * Panel
 
-7) (Sprint 37)
+6) (Sprint 37)
 * Card
 * Table (start)
 * Tree (start)
 
-8) (Sprint 39)
+7) (Sprint 39)
 * Table
 * Tree
 * Wizard
