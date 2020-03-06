@@ -4,6 +4,9 @@
 ### ActionBar [#745](https://github.com/SAP/fundamental-styles/pull/745)
 * `<p class="fd-action-bar__description--with-backBtn">` changed to `<p class="fd-action-bar__description fd-action-bar__description--back">`
 
+### Calendar [#760](https://github.com/SAP/fundamental-styles/pull/760)
+* Use new `fd-calendar__content--screen-reader-only` to denote screen reader-only content. Consumers should note the updated reference HTML to provide additional instructions when adding keyboard navigation.
+
 
 ### Font removal [#683](https://github.com/SAP/fundamental-styles/pull/683)
 * Removed fonts (include icon font) from the distribution package. New instructions posted for consumers to include fonts: https://fundamental-styles.netlify.com/getting-started.html#project-configuration
