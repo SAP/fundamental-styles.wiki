@@ -20,22 +20,40 @@
    - Chore 
      - e.g. update dependency 
 
-### Creating a pull request to work with versioning 
- - Why: 
-   - Communicates our changes clearly
-   - Automatically updates our CHANGELOGs
- - Make sure the title of your pull requests includes a prefix followed by a one-line summary of change:  
-   - **Major**: BREAKING CHANGE: deleted existing type prop from button component 
-   - **Minor**: feat: created inline help component
-   - **Patch**: fix: edited broken link for tile background image 
-
 ### What is RC 
   - _release candidate_ 
-  - Can plan on it working well - it is code that will be released unless there is a last minute bug found.
+  - Can plan on it working well - it is code that will be released unless there is a last minute bug found. Broken code or "work in progress" code should _not_ be merged as a "rc". 
 
 ### Zeroth version library 
   - Initial development 
   - Anything can change at any time without having to worry about breaking changes 
+  - `MAJOR.MINOR.PATCH` moves down one level:
+      - `MAJOR`: this stays at `0` until we decided to go to `1`
+      - `MINOR`: 
+          - Breaking change 
+          - Backwards incompatible: changes will not work with previous versions
+          - Minor and patch versions will be reset to 0 on major change 
+          - e.g. change markup for a component 
+     - `PATCH`: 
+          - Bug fixes: Internal change that corrects incorrect behavior  e.g. fix the focus on an input box 
+          - Chore: e.g. update dependency, documentation changes, script edits
+
+### Creating a pull request to work with versioning 
+ - Why: 
+   - Communicates our changes clearly
+   - Automatically updates our CHANGELOGs
+ - Make sure the title of your pull requests includes a prefix followed by a one-line summary of change:
+   - Non-zeroith library:   
+       - **Major**: BREAKING CHANGE: deleted existing type prop from button component 
+       - **Minor**: feat: created inline help component
+       - **Patch**: fix: edited broken link for tile background image 
+   - Non-zeroith library:   
+       - **Major**: Do not use
+       - **Minor**: feat: deleted existing type prop from button component
+       - **Patch**: fix: edited broken link for tile background image
+                    - fix: new component
+                    - chore: update dependency
+                    - docs: update documentation site logo
 
 ### When you want to run a release: 
  - Contact team on github to make sure everyone is okay with a new release 
