@@ -8,6 +8,7 @@
 * [Visual Testing - Simple and Automated](https://github.com/SAP/fundamental-styles/wiki/Visual-Testing)
 * [Creating New Components](https://github.com/SAP/fundamental-styles/wiki/Creating-a-New-Component)
 * [Versioning and Publishing](https://github.com/SAP/fundamental-styles/wiki/Automation-Processes---Versioning-and-Publishing)
+* [Self Contained Styles](https://github.com/SAP/fundamental-styles/wiki/Self-Contained-Styles)
 
 ## Consumer Resources
 * [Reporting an Issue](https://github.com/SAP/fundamental-styles/wiki/Reporting-an-Issue)
