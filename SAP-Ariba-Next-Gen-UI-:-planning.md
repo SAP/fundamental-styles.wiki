@@ -16,7 +16,7 @@
 
 #sprint5(March-16 to March-27)
 * List
-* Step input
+* Step input(manu)
 * Input field
 * Radio button group
 * Checkbox group
@@ -36,7 +36,7 @@
 7. Popover (Lokanathan)
 8. Busy indicator(Kevin)
 9. Split menu button (Deepak)
-10. Radio button
+10. Radio button group(Deepak)
 11. Table
 12. Input field(Lokanathan)
 13. Step input(Manu)
