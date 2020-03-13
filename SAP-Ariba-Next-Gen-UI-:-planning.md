@@ -10,7 +10,7 @@
 * List(Sushma, technical spec)
 * Info label, Object status (Lokanathan, changes in core to adapt Fiori3 styles)
 * Step input(Manu, define Fiori3 styles)
-* Combo box(Lokanathan, define Fiori3 styles)
+* Combo box(Lokanathan, define Fiori3 styles. Frank, merge to platform chagnes that has form support and other enhancements)
 * Select Field(Kevin, define Fiori3 styles, rebase ngx core to Fiori3 styles, update platform)
 * Form layout(Frank, integrate form group layout to platform)
 
