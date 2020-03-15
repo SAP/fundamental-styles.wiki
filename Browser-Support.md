@@ -5,6 +5,7 @@ Fundamental Library Styles support many commonly used browsers:
 * Mozilla Firefox - latest version
 * Microsoft Edge Chromium - latest version
 * Microsoft Internet Explorer 11
+
 For browsers not listed above proper behaviour of the components may be good but is not guaranteed.
 Between now and end of 2020 we will fix IE11 issues if:
 - they block major functionality
