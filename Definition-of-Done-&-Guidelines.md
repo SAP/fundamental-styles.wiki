@@ -1,6 +1,6 @@
 ## High-Level DoD of a Component 
 
-- [ ] UX and Design inline with DDB workstreams 
+- [ ] UX and Design inline with Visual Design and Fiori Design Guidelines 
 - [ ] Code Complete 
 - [ ] Tested 
 - [ ] Documented 
@@ -8,20 +8,19 @@
 
 ### Code Complete DOD 
 - [ ] Data Model is Accurate
-- [ ] Acessibility Standards are met 
-- [ ] Works with Dark Theme (not yet avialable)
-- [ ] Works in Compact mode 
-- [ ] Localiation/Internationalization Support
+- [ ] Accessibility Standards are met 
+- [ ] Works in Compact/Cozy mode 
+- [ ] Localization/Internationalization Support
+- [ ] Cross-theme parameters are adopted from [Theming Base Content package](https://github.com/SAP/theming-base-content)
 
 
 ### Testing DoD
-- [ ] SCSS linted (nothing in place yet) 
-- [ ] Markup??? (nothing in place yet)
+- [ ] Self-contained test [wiki](https://github.com/SAP/fundamental-styles/wiki/Self-Contained-Styles)
 - [ ] Visual regression tests passed (BackStop JS POC) 
 
 
 ### Documentation DoD 
-- [ ] Docs page follows DDB controls workstream structure 
+- [ ] Docs page follows Fiori Design Guidelines 
 - [ ] Free of typos 
 - [ ] Does not have any broken links 
 
@@ -32,11 +31,9 @@
 ### Component UX/Visual
 
 #### UX
-* Align and reuse the concepts from the applicable workstream specifications if applicable
-* Ensure requirements are aligned with all known stakeholders
+* Align and reuse the concepts from the applicable specifications if applicable
 * Ensure that is an existing component can be used as a part of the new component, it is referenced and used as part of that component/group (i.e. toolbar)
 * One option does not fit all applications. Offer options that accommodate both simple and complex situations (i.e. a lot of data versus a small amount of data, long forms v short forms)
-* Wireframes will include states (where applicable)
 * Include complete documentation based on specifications. These include: 
    * Intro
    * Usage
@@ -50,7 +47,6 @@
 
 * Support for responsive / adaptive visuals 
 * Visual designs created for components and added to the Github Design Issue
-* Designs added to Zeplin
 
 ### Handoff
 
