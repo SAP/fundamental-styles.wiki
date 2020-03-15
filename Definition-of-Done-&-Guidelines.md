@@ -7,7 +7,6 @@
 - [ ] Released 
 
 ### Code Complete DOD 
-- [ ] Data Model is Accurate
 - [ ] Accessibility Standards are met 
 - [ ] Works in Compact/Cozy mode 
 - [ ] Localization/Internationalization Support
@@ -41,31 +40,15 @@
    * Structure
    * Behavior & Interactions
    * Responsive & Adaptive
-* Support for responsive / adaptive wireframes
+* Support for responsive
 
 ### Visual
 
 * Support for responsive / adaptive visuals 
-* Visual designs created for components and added to the Github Design Issue
-
-### Handoff
-
-* Documentation issue created in Github (UX)
-* Handover to Sketch library (Gerry Keane in Global Design - gerard.keane@sap.com)
-* Handover to Axure library (Dublin team?)
 
 ## Component Development Guidelines 
 
-* Data Model - Each component should have a complete and accurate data model in [data.json](https://github.com/SAP/fundamental/blob/develop/test/templates/badge/data.json) file with the following properties 
-   * Version 
-   * Name
-   * Properties 
-   * Modifiers 
-   * States 
-   * Aria 
-
 * SCSS
-  * Use of the toolkit features(fd-colors, fd-space, etc)
   * Use of BEM Methodology 
   * Use/Create SCSS mixins and functions as appropriate 
   * Variables for theme access
@@ -77,12 +60,7 @@
   * Color contrast
   * ARIA attributes 
   
-* Theme support
-  * Default 
-  * Light
-  * Dark 
-  * Compact 
-  * Cozy 
+* Theme support - more information [theming package](https://github.com/SAP/theming-base-content)
 
 * Internationalization
   * RTL Support 
