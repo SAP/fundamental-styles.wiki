@@ -15,14 +15,29 @@
 * Form layout(Frank, integrate form group layout to platform)
 
 #sprint5(March-16 to March-27)
-* List
-* Step input(manu)
-* Input field
-* Radio button group
-* Checkbox group
-* Text area
+List - complete tech specs covering new variants identified(standard list item, display list item, object list item, grid list item, action list item, input list item)- (Sushma) 
+Forms Layout-Styles(sushma)
+Menu - styles, core changes(Kavya)
+Step input (new component)- Styles, core(Manu)
+Radio button group - platform changes(Deepak)
+Checkbox - core changes for styles, platform changes(Deepak)
+Text input - platform changes(Lokanathan)
+Combo box - platform documentation(Lokanathan)
+Select - resolve two functional bugs(Lokanathan)
+Search component - core and platform changes(Kevin)
+
+
+#sprint6(March-30 to April-10)
+* Action bar(to raise PR once v0.7 styles is published) - Manu
+* Info label (to raise PR once v0.7 styles is published) - Lokanathan
+* Object status (to raise PR once v0.7 styles is published) - Lokanathan
+* Forms layout
+* Menu (Kavya)
+* Step input(Manu)
+* Text area 
 * Date picker
-* Combobox
+* Object display components (Lokanathan)
+
 
 # Component Priority
 
