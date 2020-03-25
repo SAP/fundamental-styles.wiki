@@ -102,6 +102,7 @@
 ### Version `0.12.0` - projected release week: 
 
 Q1 migrate most of the existing Fundamental Library components to the latest Fiori 3 visual and interaction specifications
+
 Q2 
 * complete migration of the Fundamental Library components to Fiori 3. Introduce new components such as Timeline, Cards, Responsive Table, Layouts; 
 * Fundamental Library for Angular Platform components implementation (similar to Fiori Elements)
