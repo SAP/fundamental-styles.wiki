@@ -74,6 +74,11 @@ In progress
 * Tree
 * Wizard
 
+8) (Sprint 39)
+* Table
+* Tree
+* Wizard
+
 ## Nice to have:
 * Product Switch improvements
 
