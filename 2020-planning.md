@@ -95,7 +95,7 @@
 
 ## Releases
 ### Version `0.7.0` - beginning of March 
-- button, dialog, status indicator,
+- button, dialog, status indicator, action
 ### Version `0.8.0` - second half of March 
 ### Version `0.9.0` - beginning of April 
 ### Version `0.10.0` - second half of April 
@@ -106,4 +106,4 @@ Q1 migrate most of the existing Fundamental Library components to the latest Fio
 
 Q2 
 * complete migration of the Fundamental Library components to Fiori 3. Introduce new components such as Timeline, Cards, Responsive Table, Layouts; 
-* Fundamental Library for Angular Platform (similar to Fiori Elements)
+* Fundamental Library for Angular Platform (similar to Fiori Elements) - https://fundamental-ngx.netlify.com/#/platform/home
