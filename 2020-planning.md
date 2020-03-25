@@ -94,12 +94,12 @@
 * Step input
 
 ## Releases
-### Version `0.7.0` - projected release week: 
-### Version `0.8.0` - projected release week: 
-### Version `0.9.0` - projected release week: 
-### Version `0.10.0` - projected release week: 
-### Version `0.11.0` - projected release week: 
-### Version `0.12.0` - projected release week: 
+### Version `0.7.0` - beginning of March 
+### Version `0.8.0` - second half of March 
+### Version `0.9.0` - beginning of April 
+### Version `0.10.0` - second half of April 
+### Version `0.11.0` - beginning of May 
+### Version `0.12.0` - second half May 
 
 Q1 migrate most of the existing Fundamental Library components to the latest Fiori 3 visual and interaction specifications
 
