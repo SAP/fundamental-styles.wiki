@@ -106,4 +106,4 @@ Q1 migrate most of the existing Fundamental Library components to the latest Fio
 
 Q2 
 * complete migration of the Fundamental Library components to Fiori 3. Introduce new components such as Timeline, Cards, Responsive Table, Layouts; 
-* Fundamental Library for Angular Platform (similar to Fiori Elements) - https://fundamental-ngx.netlify.com/#/platform/home
+* Fundamental Library for Angular Platform (similar to Fiori Elements) - https://fundamental-ngx.netlify.com/#/platform/home - higher abstraction for the components by hiding most of the internal implementation details which boosts developer productivity.
