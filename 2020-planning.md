@@ -7,6 +7,8 @@
   * TextArea
   * Radio Button 
   * Checkbox
+  * Input States
+  * Form Select
 * Input groups
 * Product Switch
 * Side Navigation
@@ -28,8 +30,6 @@
 * Calendar and DatePicker
 * Action Bar
 * Info Label
-
-# Styles : in process
 * Calendar/Date Picker
 
 1) (Sprint 32) projected to end on March 16th
@@ -95,9 +95,13 @@
 
 ## Releases
 ### Version `0.7.0` - projected release week: 
-
 ### Version `0.8.0` - projected release week: 
 ### Version `0.9.0` - projected release week: 
 ### Version `0.10.0` - projected release week: 
 ### Version `0.11.0` - projected release week: 
 ### Version `0.12.0` - projected release week: 
+
+Q1 migrate most of the existing Fundamental Library components to the latest Fiori 3 visual and interaction specifications
+Q2 
+* complete migration of the Fundamental Library components to Fiori 3. Introduce new components such as Timeline, Cards, Responsive Table, Layouts; 
+* Fundamental Library for Angular Platform components implementation (similar to Fiori Elements)
