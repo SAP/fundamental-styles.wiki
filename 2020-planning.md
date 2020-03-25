@@ -68,7 +68,7 @@ In progress
 * Table (start)
 * Tree (start)
 
-7) (Sprint 39)
+7) (Sprint 38)
 * Card
 * Table
 * Tree
