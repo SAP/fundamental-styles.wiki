@@ -31,41 +31,45 @@
 * Action Bar
 * Info Label
 * Calendar/Date Picker
-
-1) (Sprint 32) projected to end on March 16th
-* Side Navigation (Overflow menu)
 * List
-* Menu
-* Message Box
-* Message Page
-* Layouts (start)
 
-2) (Sprint 33) projected to end on March 30th
-* Tile
+Q2 2020 Planning
+In progress
+* Menu
+* Time/Time Picker
+
+1) (Sprint 33) projected to end on March 30th
+* Menu
 * Time
+* Message Box
+
+2) (Sprint 34) projected to end on April 14th (Tuesday)
+* Layouts (start)
+* Tile
+* Time (finish)
 * Message Toast
 * Message Popover
-* Layouts 
-
-3) (Sprint 34) projected to end on April 14th (Tuesday)
-* Time
-* Notification
+* Panel
 
 4) (Sprint 35) projected to end on April 27th
+* Layouts 
+* Notification
+* Side Navigation (Overflow menu)
+* Message Page
+
+5) (Sprint 36) projected to end on May 11th
+* Layouts 
 * Asset upload = File Upload
 * Icon = icon control
 * Image = avatar
 
-5) (Sprint 36) projected to end on May 11th
-* Card (start)
-* Panel
-
 6) (Sprint 37)
-* Card
+* Card (start)
 * Table (start)
 * Tree (start)
 
 7) (Sprint 39)
+* Card
 * Table
 * Tree
 * Wizard
