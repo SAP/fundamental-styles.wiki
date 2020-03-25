@@ -1,8 +1,12 @@
+## Components migrated in Q1/2020
 
-# Stable Components
 * Alert (to be replaced by Message Strip)
 * Busy indicator
-* Forms (except Form select) - Input, TextArea, Radio Button, Checkbox, ...
+* Forms (except Form select)
+* * Input
+* * TextArea
+* * Radio Button 
+* * Checkbox
 * Input groups
 * Product Switch
 * Side Navigation
