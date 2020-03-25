@@ -6,7 +6,7 @@
   * Input
   * TextArea
   * Radio Button 
-* * Checkbox
+  * Checkbox
 * Input groups
 * Product Switch
 * Side Navigation
