@@ -3,9 +3,9 @@
 * Alert (to be replaced by Message Strip)
 * Busy indicator
 * Forms (except Form select)
-* * Input
-* * TextArea
-* * Radio Button 
+  * Input
+  * TextArea
+  * Radio Button 
 * * Checkbox
 * Input groups
 * Product Switch
