@@ -10,6 +10,7 @@
 * [Versioning and Publishing](https://github.com/SAP/fundamental-styles/wiki/Automation-Processes---Versioning-and-Publishing)
 * [Self Contained Styles](https://github.com/SAP/fundamental-styles/wiki/Self-Contained-Styles)
 * [Fonts and Icons FAQ](https://github.com/SAP/fundamental-styles/wiki/Fonts-and-Icons:-FAQs)
+* [Breaking Changes](https://github.com/SAP/fundamental-styles/wiki/A-note-on-breaking-changes)
 
 ## Consumer Resources
 * [Reporting an Issue](https://github.com/SAP/fundamental-styles/wiki/Reporting-an-Issue)
