@@ -28,15 +28,20 @@
 
 
 #sprint6(March-30 to April-10)
-* Action bar(to raise PR once v0.7 styles is published) - Manu
-* Info label (to raise PR once v0.7 styles is published) - Lokanathan
-* Object status (to raise PR once v0.7 styles is published) - Lokanathan
-* Forms layout
-* Menu (Kavya)
-* Step input(Manu)
-* Text area 
-* Date picker
-* Object display components (Lokanathan)
+* Action bar(to raise PR once v0.9 styles is published) - Manu
+* Info label (to raise PR once v0.8 styles is published) - Lokanathan
+* Object status (to raise PR once v0.8 styles is published) - Lokanathan
+* List - (Sushma) - styles definition for action list item and display list items.
+* Form layout (Kevin) - working on Grid layout, to understand StefeanoScalzo's solution and implement it.
+* Menu (Kavya), styles definition, core changes
+* Step input(Manu)- styles definition, implement component in core
+* Text area(Kavya) - styles adaption in core 
+* Combo box(Lokanathan) - platform enhancements
+* Text input(Lokanathan) - styles adaption in core
+* Menu button (Deepak) - platform enhancements
+* Radio button group (Deepak) - platform enhancements
+* Checkbox (Deepak) - styles, cope - defining couple of missing styles and also adaption of styles in core.
+* Search field (kevin) - platform enhancements
 
 
 # Component Priority
