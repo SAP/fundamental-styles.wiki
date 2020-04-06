@@ -41,7 +41,18 @@
 * Menu button (Deepak) - platform enhancements
 * Radio button group (Deepak) - platform enhancements
 * Checkbox (Deepak) - styles, cope - defining couple of missing styles and also adaption of styles in core.
-* Search field (kevin) - platform enhancements
+* Token (kevin) - styles adaption in core
+
+
+#sprint7(April-13 to April-24)
+* List - (Sushma) - styles definition for action list, standard list feed list, input list.
+* Form layout (Kevin) - working on Grid layout, to understand StefeanoScalzo's solution and implement it.
+* Menu (Kavya), styles definition, core changes
+* Step input(Manu)- implement component in core and/or in platform
+* Select(Lokanathan) - fix functional bugs
+* Multi combobox(Lokanathan) - styles definition
+* Inline help (Deepak) - styles definition
+
 
 
 # Component Priority
