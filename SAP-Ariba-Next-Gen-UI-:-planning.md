@@ -40,14 +40,27 @@
 * Text input(Lokanathan) - styles adaption in core
 * Menu button (Deepak) - platform enhancements
 * Radio button group (Deepak) - platform enhancements
-* Checkbox (Deepak) - styles, cope - defining couple of missing styles and also adaption of styles in core.
+* Checkbox (Deepak) - styles, core - defining couple of missing styles and also adaption of styles in core.
 * Token (kevin) - styles adaption in core
 
 
 #sprint7(April-13 to April-24)
-* List - (Sushma) - styles definition for action list, standard list feed list, input list.
+* List - (Sushma) - styles definition for action list, standard list item, input list item.
 * Form layout (Kevin) - working on Grid layout, to understand StefeanoScalzo's solution and implement it.
-* Menu (Kavya), styles definition, core changes
+* Text area (Kavya) - core changes to adapt Fiori3 styles
+* Step input(Manu)- implement component in core and/or in platform
+* Combo box(Lokanathan) - core changes to adapt Fiori3 styles, platform enhancements
+* Split menu button(Deepak) - platform enhancements
+* Checkbox (Deepak) - styles, core - defining couple of missing styles and also adaption of styles in core.
+* Checkbox group(Deepak) - platform enhancements
+* Radio button group (Deepak) - platform enhancements
+* Token (Kevin) - adapt Fiori3 styles in core.
+
+
+#sprint8(April-27 to May-8)
+* List - (Sushma) - styles definition for input list,object list item.
+* Object marker, Object number, Object title (Sushma) - styles definition
+* Text area (Kavya) - core changes to adapt Fiori3 styles
 * Step input(Manu)- implement component in core and/or in platform
 * Select(Lokanathan) - fix functional bugs
 * Multi combobox(Lokanathan) - styles definition
