@@ -10,7 +10,7 @@ PR Review Checklist For Fundamental-Styles:
 - [ ] Responsiveness rules - the component has modifier classes for all breakpoints
 - [ ] Compact/Cosy design
 - [ ] Focus rules
-- [ ] A11y support
+- [ ] A11y support - keyboard support, screenreader support, proper ARIA attributes, etc.
 - [ ] RTL support
 - [ ] Playground - normalize, un-normalize, theming (Reset is applied for the elements)
 - [ ] Tests have been updated
