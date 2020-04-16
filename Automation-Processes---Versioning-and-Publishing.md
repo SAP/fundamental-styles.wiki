@@ -10,15 +10,22 @@
    - e.g. change markup for a component 
 2. Minor:
    - Feature
-   - Backwards compatible: chagnes will still work with previous versions 
+   - Backwards compatible: changes will still work with previous versions 
    - Patch version is reset to 0 when minor version is incremented. 
    - e.g. adding a new component 
+   - Pull request prefix: `feat:`
 3. Patch 
    - Bug fixes
      - Internal change that corrects incorrect behavior 
      - e.g. fix the focus on an input box 
+     - Pull request prefix: `fix:`
    - Chore 
      - e.g. update dependency 
+     - - Pull request prefix: `chore:`
+   - Docs
+     - e.g. change to the documentation 
+     - Pull request prefix: `docs:`
+     > NOTE: if the change involves _any_ changes in the html of a component, this is no longer a documentation change and is now a _BREAKING CHANGE_
 
 ### What is RC 
   - _release candidate_ 
@@ -26,17 +33,21 @@
 
 ### Zeroth version library 
   - Initial development 
-  - Anything can change at any time without having to worry about breaking changes 
+  - Anything can change at any time without having to worry about stacking breaking changes in a major release.
   - `MAJOR.MINOR.PATCH` moves down one level:
       - `MAJOR`: this stays at `0` until we decided to go to `1`
       - `MINOR`: 
           - Breaking change 
-          - Backwards incompatible: changes will not work with previous versions
+          - Backwards incompatible: changes **will not** work with previous versions - a consumer will have to make changes in their project to use this new version.
           - Minor and patch versions will be reset to 0 on major change 
           - e.g. change markup for a component 
+          - Pull request prefix: `feat:`
      - `PATCH`: 
+          - Backwards compatible: changes **will** work with previous versions
+          - Features that do not involve breaking changes: new components, new component features, etc.
           - Bug fixes: Internal change that corrects incorrect behavior  e.g. fix the focus on an input box 
           - Chore: e.g. update dependency, documentation changes, script edits
+          - Pull request prefix: `chore:`, `fix:`, `docs:`
 
 ### Creating a pull request to work with versioning 
  - Why: 
