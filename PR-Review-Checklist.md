@@ -8,7 +8,7 @@ PR Review Checklist For Fundamental-Styles:
 - [ ] Text elements follow the truncation rules
 - [ ] Check all states of the element - hover, active, selected, selected hover, pressed, etc.
 - [ ] Responsiveness rules - the component has modifier classes for all breakpoints
-- [ ] Compact/Cosy design
+- [ ] Compact/Cosy/Tablet design
 - [ ] Focus rules
 - [ ] A11y support - keyboard support, screenreader support, proper ARIA attributes, etc.
 - [ ] RTL support
@@ -16,3 +16,7 @@ PR Review Checklist For Fundamental-Styles:
 - [ ] Tests have been updated
 - [ ] Storybook has been created/updated
 - [ ] In case of composite component check if the update doesn't break the other components
+- [ ] Check if current components can be reused, instead of having new code.
+- [ ] Variables are used, if some value is used more than twice.
+- [ ] Check if some markups are redundant
+- [ ] IE11
