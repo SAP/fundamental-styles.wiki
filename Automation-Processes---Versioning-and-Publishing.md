@@ -39,7 +39,6 @@
       - `MINOR`: 
           - Breaking change 
           - Backwards incompatible: changes **will not** work with previous versions - a consumer will have to make changes in their project to use this new version.
-          - Minor and patch versions will be reset to 0 on major change 
           - e.g. change markup for a component 
           - Pull request prefix: `feat:`
      - `PATCH`: 
