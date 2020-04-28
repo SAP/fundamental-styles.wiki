@@ -55,7 +55,7 @@
 * Checkbox group(Deepak) - platform enhancements
 * Radio button group (Deepak) - platform enhancements
 * Token (Kevin) - adapt Fiori3 styles in core.
-
+* Note: Team has stopped working on Styles, as discussed.
 
 #sprint8(April-27 to May-8)
 * List - (Sushma) - styles definition for input list,object list item.
@@ -66,6 +66,15 @@
 * Multi combobox(Lokanathan) - styles definition
 * Inline help (Deepak) - styles definition
 
+
+#sprint9(May-11 to May-22)-TBD
+* List - (Sushma) - styles definition for input list,object list item.
+* Object marker, Object number, Object title (Sushma) - styles definition
+* Text area (Kavya) - core changes to adapt Fiori3 styles
+* Step input(Manu)- implement component in core and/or in platform
+* Select(Lokanathan) - fix functional bugs
+* Multi combobox(Lokanathan) - styles definition
+* Inline help (Deepak) - styles definition
 
 
 # Component Priority
