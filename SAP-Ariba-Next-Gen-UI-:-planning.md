@@ -58,23 +58,20 @@
 * Note: Team has stopped working on Styles, as discussed.
 
 #sprint8(April-27 to May-8)
-* List - (Sushma) - styles definition for input list,object list item.
-* Object marker, Object number, Object title (Sushma) - styles definition
+* Check if the styles already migrated are good enough to start work on core or platform
+* To create UML diagram for the following components to understand component dependency
+  * Dialog, card, table,multiinput,date picker,icon tabs,list, input groups,search, carousel,panel, multi combobox,file uploader,upload collection,inline help,popover,process flow, pagination, token, footer.
 * Text area (Kavya) - core changes to adapt Fiori3 styles
 * Step input(Manu)- implement component in core and/or in platform
-* Select(Lokanathan) - fix functional bugs
-* Multi combobox(Lokanathan) - styles definition
-* Inline help (Deepak) - styles definition
-
-
-#sprint9(May-11 to May-22)-TBD
-* List - (Sushma) - styles definition for input list,object list item.
-* Object marker, Object number, Object title (Sushma) - styles definition
+* Radio button group (Deepak) - platform enhancements
+* Split menu button(Deepak) - platform enhancements
+* Menu button(Deepak) - platform enhancements
+* Checkbox group(Deepak) - platform enhancements
 * Text area (Kavya) - core changes to adapt Fiori3 styles
-* Step input(Manu)- implement component in core and/or in platform
-* Select(Lokanathan) - fix functional bugs
-* Multi combobox(Lokanathan) - styles definition
-* Inline help (Deepak) - styles definition
+
+
+#sprint9(May-11 to May-22)
+* To work on core/platform changes based on outcome of styles analysis and UML diagrams
 
 
 # Component Priority
