@@ -1,4 +1,25 @@
 ***
+## 0.9.0
+
+### Menu [#855](https://github.com/SAP/fundamental-styles/pull/855)
+* Menu bu default has box shadow. Use `fd-menu__list--no-shadow` or `fd-menu__sublist--no-shadow` to use menu without box-shadow. Components that require removal of default box shadow:
+    * ActionBar
+    * Button - menu
+    * LocalizationEditor
+    * Popover
+    * Shellbar
+    * Table
+    * Tile
+    * Tree
+    * ContextualMenu
+    * MultiInput
+    * SearchInput
+
+
+
+
+
+***
 ## 0.8.0
 
 ### ActionBar [#745](https://github.com/SAP/fundamental-styles/pull/745)
