@@ -71,7 +71,7 @@
 
 
 #sprint9(May-11 to May-22)
-* To work on core/platform changes based on outcome of styles analysis and UML diagrams
+* To work on components for core/platform changes based on outcome of styles analysis and UML diagrams
 
 
 # Component Priority
