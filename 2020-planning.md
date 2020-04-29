@@ -101,6 +101,9 @@ In progress
 * Process flow
 * Upload collection
 * Step input
+* Object identifier
+* Object marker
+* object number 
 
 ## Releases
 ### Version `0.7.0` - beginning of March 
