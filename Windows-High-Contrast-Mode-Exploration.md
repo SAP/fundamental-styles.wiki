@@ -17,7 +17,7 @@ We tested the state of fundamental-styles (v0.8.1) components [found here](https
 ## macOS High Contrast Mode
 The high-contrast mode in macOS does not alter the style of webpages in any of the browsers, hence we have not tested this in macOS HCM. macOS has an 'inverted colors' mode which simply inverts the colors on the display hence below criteria is expected to be satisfied as is. Using Edge (Chromium-based) on macOS does not bring the native Windows HCM features with it. 
 
-## Accessibility best practices
+## Proposed criteria and accessibility best practices
 We checked for the following criteria for high contrast mode ([source](https://www.boia.org/blog/give-yourself-an-accessibility-test-turn-on-high-contrast)):
 - [ ] Minimum contrast requirements (AAA Compliance) for text are met
 - [ ] All elements are still visible, i.e. no loss of critical controls and information
