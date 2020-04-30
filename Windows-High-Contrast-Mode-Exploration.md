@@ -12,7 +12,7 @@ The above would be analogous to how apps support 'Dark Mode' and switch to 'Dark
 ## Windows High Contrast Mode
 We tested the state of fundamental-styles (v0.8.1) components [found here](https://sap.github.io/fundamental-styles/components/index.html), in Internet Explorer (v11.778.18362.0) with Windows High Contrast Mode (HCM) enabled (`Alt` + `Left Shift` + `Print Screen`). For consistency, we checked with the default `High Contrast Black` theme.
 
-![Screenshot of Windows High Contrast Mode Settings Screen](https://sap.sharepoint.com/:i:/r/sites/102791/ui-engineering/Shared%20Documents/CoreUI-UIA11y/Fundamental%20Style%20High%20Contrast%20audit/Windows%20HCM%20Settings.png?csf=1&web=1&e=qiYzU3)
+![Screenshot of Windows High Contrast Mode Settings Screen](https://sap.sharepoint.com/:i:/r/sites/102791/ui-engineering/Shared%20Documents/CoreUI-UIA11y/Fundamental%20Style%20High%20Contrast%20audit/Windows%20HCM%20Settings.png?csf=1&web=1&e=5YzFfn)
 
 ## macOS High Contrast Mode
 The high-contrast mode in macOS does not alter the style of webpages in any of the browsers, hence we have not tested this in macOS HCM. macOS has an 'inverted colors' mode which simply inverts the colors on the display hence below criteria is expected to be satisfied as is. Using Edge (Chromium-based) on macOS does not bring the native Windows HCM features with it. 
