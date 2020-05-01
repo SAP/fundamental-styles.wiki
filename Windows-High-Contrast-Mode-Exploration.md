@@ -132,7 +132,7 @@ Due to the reduced color palette in the HCM, it is not possible to visually dist
 
 **Focus state**
 
-We use a dotted line to indicate focus everywhere. However, the asset upload widget already has a dotted border in its un-focused state. It has a solid border in its focused state. This would be confusing and disorienting for some users, especially in the HCM where the dark blue border becomes loses color.  
+We use a dotted line to indicate focus everywhere. However, the asset upload widget already has a dotted border in its un-focused state. It has a solid border in its focused state. This would be confusing and disorienting for some users, especially in the HCM where the dark blue border loses color.  
 
 
 [Screenshot of Fundamental Styles asset upload focus state](https://sap.sharepoint.com/:i:/r/sites/102791/ui-engineering/Shared%20Documents/CoreUI-UIA11y/Fundamental%20Style%20High%20Contrast%20audit/Asset%20Upload%20Focus.png?csf=1&web=1&e=bfns5D)
