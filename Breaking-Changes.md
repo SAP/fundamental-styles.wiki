@@ -14,7 +14,8 @@
     * ContextualMenu
     * MultiInput
     * SearchInput
-### Pagination [#922](https://github.com/SAP/fundamental-styles/pull/922) The markup for `...` has changed and it doesn't require to have the class `fd-pagination__link`
+### Pagination [#922](https://github.com/SAP/fundamental-styles/pull/922)
+The markup for `...` has changed and it doesn't require to have the class `fd-pagination__link`
 
 
 
