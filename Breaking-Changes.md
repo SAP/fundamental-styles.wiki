@@ -2,7 +2,7 @@
 ## 0.9.0
 ### Search Input [#949](https://github.com/SAP/fundamental-styles/pull/949)
 * Search Input has been removed from "Patterns"
-* `fd-search-input` and associate classes are no longer supported
+* `fd-search-input` and associated classes are no longer supported
 
 ### Menu [#855](https://github.com/SAP/fundamental-styles/pull/855)
 * Menu bu default has box shadow. Use `fd-menu__list--no-shadow` or `fd-menu__sublist--no-shadow` to use menu without box-shadow. Components that require removal of default box shadow:
