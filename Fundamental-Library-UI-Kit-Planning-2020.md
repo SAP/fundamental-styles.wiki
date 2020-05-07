@@ -1,4 +1,4 @@
-# Components updated in Q1 2020
+# Components updated in Q1
 ### Fiori 3 components 
 * Bar
 * Breadcrumb
@@ -25,3 +25,4 @@
 ### Fundamental Components 
 * Action Bar
 * Input Group
+# Q2 Planning in progress
