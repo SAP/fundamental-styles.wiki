@@ -1,7 +1,7 @@
 ## 0.10.0 - Under development
 add fd-popover__wrapper to markfup for combobox, multi-input and breadcrumb's popover
 ### List Group has been removed. Its successor is List [#983](https://github.com/SAP/fundamental-styles/pull/983)
-### Badge, Label, Status Indicator have been removed. Their successors are Info Label and Object Status [#983](https://github.com/SAP/fundamental-styles/pull/983)
+### Badge, Label, Status Indicator have been removed. Their successors are Info Label and Object Status [#989](https://github.com/SAP/fundamental-styles/pull/989)
 
 ***
 ## 0.9.0
