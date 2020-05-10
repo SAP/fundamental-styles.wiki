@@ -5,6 +5,10 @@ add fd-popover__wrapper to markfup for combobox, multi-input and breadcrumb's po
 ### Badge, Label, Status Indicator 
 * Badge, Label, Status Indicator have been removed. Their successors are Info Label and Object Status [#989](https://github.com/SAP/fundamental-styles/pull/989)
 
+### Tile and Product Tile
+* Removed classes: `fd-tile__media`, `fd-tile__text`, `fd-tile__actions`, `fd-product-tile`, `fd-product-tile__media`, `fd-product-tile__content`, `fd-product-tile__title` and `fd-product-tile__text`
+*`fd-tile__title` is not  a child of `fd-tile__content`
+
 ***
 ## 0.9.0
 ### Search Input [#949](https://github.com/SAP/fundamental-styles/pull/949)
