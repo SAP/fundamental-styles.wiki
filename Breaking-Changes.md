@@ -1,5 +1,7 @@
-## 0.10.0
+## 0.10.0 - Under development
 add fd-popover__wrapper to markfup for combobox, multi-input and breadcrumb's popover
+### List Group has been removed. Its successor is List
+### Badge, Label, Status Indicator have been removed. Their successors are Info Label and Object Status
 
 ***
 ## 0.9.0
