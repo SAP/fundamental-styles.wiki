@@ -7,7 +7,7 @@ add fd-popover__wrapper to markfup for combobox, multi-input and breadcrumb's po
 
 ### Tile and Product Tile
 * Removed classes: `fd-tile__media`, `fd-tile__text`, `fd-tile__actions`, `fd-product-tile`, `fd-product-tile__media`, `fd-product-tile__content`, `fd-product-tile__title` and `fd-product-tile__text`
-*`fd-tile__title` is not  a child of `fd-tile__content`
+*`fd-tile__title` is not  a child of `fd-tile__content` (https://github.com/SAP/fundamental-styles/pull/990)
 
 ***
 ## 0.9.0
