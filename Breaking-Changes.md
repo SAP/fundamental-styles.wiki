@@ -33,7 +33,9 @@ add fd-popover__wrapper to markfup for combobox, multi-input and breadcrumb's po
 - The markup for `...` has changed and it doesn't require to have the class `fd-pagination__link`
 - the class `fd-pagination__link--more` has been renamed to `fd-pagination__more`
 
-
+### Time Component [#801](https://github.com/SAP/fundamental-styles/pull/801)
+- Completely New Markup for time component
+- New compact/tablet modes
 
 
 ***
