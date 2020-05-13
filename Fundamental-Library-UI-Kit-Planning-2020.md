@@ -30,3 +30,4 @@ New Component:
 * Tile
 * Toolbar
 * Side Navigation
+* Table (responsive table)
