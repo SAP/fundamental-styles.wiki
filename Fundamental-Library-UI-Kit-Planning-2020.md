@@ -31,3 +31,4 @@ New Component:
 * Toolbar
 * Side Navigation
 * Table (responsive table)
+(Figma user)
