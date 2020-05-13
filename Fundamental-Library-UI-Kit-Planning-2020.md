@@ -26,6 +26,7 @@
 * Action Bar
 * Input Group
 # Q2 Planning in progress
+New Component:
 * Tile
 * Toolbar
 * Side Navigation
