@@ -71,8 +71,22 @@
 
 
 #sprint9(May-11 to May-22)
-* To work on components for core/platform changes based on outcome of styles analysis and UML diagrams
+* Action bar(platform) - Manu
+* File uploader (platform) - Manu
+* List - accessibility (platform) - Sushma
+* Input (platform) - Lokanathan
+* Info Label (platform) - Lokanathan
+* Platform: Object status, object marker - Lokanathan
+* Platform: combo box - Lokanathan
+* Text area (core)-Kavya
+* i18n documentation in platform - Kavya
+* Platform: Split menu button, Menu button - Deepak
+* Platform: checkbox, check box group - Deepak
+* Date picker(platform) - Deepak
 
+
+#Sprint10(May26-to-Jun5 2020)
+TBD - priority is being revisited
 
 # Component Priority
 
