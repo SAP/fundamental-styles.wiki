@@ -137,3 +137,55 @@ TBD - priority is being revisited
 41. Upload collection(Manu)
 42. Input group(Manu)
 
+
+# Revised Priority
+
+1. Menu button 
+1. Split menu button
+1. Checkbox group
+1. Radiobutton group
+1. Combo box
+1. File uploader
+1. Input field
+1. Text area
+1. Object status
+1. Info label
+1. Object marker
+1. Object identifier
+1. Object number
+1. Object attribute
+1. Token, tokenizer
+1. Avatar
+1. Search
+1. Date picker
+1. List
+1. Input list item
+1. Multi combobox
+1. Standard list item
+1. Object list item
+1. Display list item
+1. Action list item
+1. Grid layout
+1. Segmented buttons
+1. Variant management bar
+1. Tool bar (title bar, infobar/overflow bar)
+1. Grid list
+1. Feed and notes
+1. Feed list item
+1. Icon tabs
+1. Dialog
+1. Panel
+1. Card
+1. Carousel
+1. Pagination
+1. Tree
+1. Table
+1. Bread crumbs
+1. Footer
+1. Input group
+1. Multi input
+1. Process flow
+1. Switch
+1. Upload collection
+
+
