@@ -86,7 +86,19 @@
 
 
 #Sprint10(May26-to-Jun5 2020)
-TBD - priority is being revisited
+* Action bar(platform) - Manu
+* File uploader (platform)(after closing action bar PRs) - Manu
+* List - generic container and Standard Item List (platform) - Sushma
+* Input (platform) - Lokanathan
+* Info Label (platform) - active PR - Lokanathan
+* Platform: Object status, Combobox (to resume one of the related PRs once Info Label PR is closed)
+* Object Marker (platform) - Lokanathan
+* Platform: checkbox, check box group - Deepak
+* Date picker(platform)(once checkbox PRs are closed) - Deepak
+* Accessibility requirements capturing for current sprint components and then as per revised priority list - Purushotham
+* Text area (platform) - Kavya
+* Token, tokenizer (platform)(once text area is closed)  - Kavya
+
 
 # Component Priority
 
@@ -106,17 +118,17 @@ TBD - priority is being revisited
 13. Step input(Manu)
 14. Text area(kavya)
 15. Checkbox group(Deepak)
-16. Checkbox
+16. Checkbox (Deepak)
 17. Select(Lokanathan)
 18. Combobox(Lokanathan)
-19. Token(Lokanathan)
+19. Token(Kavya)
 20. Multi combobox(Lokanathan)
 21. Date picker(Deepak)
 22. Icon tabs(Manu)
 23. List(Sushma)
 24. File uploader(Manu)
 25. Inline help((Deepak)
-26. Form layout(Kavya)
+26. Form layout(Sushma)
 * Priority2 components:
 27. Dialog(Manu)
 28. Info label (Lokanathan)
