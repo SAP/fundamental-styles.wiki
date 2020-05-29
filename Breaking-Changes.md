@@ -6,13 +6,13 @@
 ### Badge, Label, Status Indicator 
 * Badge, Label, Status Indicator have been removed. Their successors are Info Label and Object Status [#989](https://github.com/SAP/fundamental-styles/pull/989)
 
-### Panel
-Renaming of the classes:
-`.fd-panel` => `.fd-layout-panel`,
-`.fd-panel__header` => `.fd-layout-panel__header`,
-`.fd-panel__title` => `.fd-layout-panel__title`,
-`.fd-panel__actions` => `.fd-layout-panel__actions`,
-`.fd-panel__footer` => `.fd-layout-panel__footer`,
+### Panel  
+Renaming of the classes:  
+`.fd-panel` => `.fd-layout-panel`    
+`.fd-panel__header` => `.fd-layout-panel__header`    
+`.fd-panel__title` => `.fd-layout-panel__title`    
+`.fd-panel__actions` => `.fd-layout-panel__actions`   
+`.fd-panel__footer` => `.fd-layout-panel__footer`   
 
 ### Tile and Product Tile
 * Product Tile has been removed.
