@@ -12,7 +12,11 @@ Renaming of the classes:
 `.fd-panel__header` => `.fd-layout-panel__header`    
 `.fd-panel__title` => `.fd-layout-panel__title`    
 `.fd-panel__actions` => `.fd-layout-panel__actions`   
-`.fd-panel__footer` => `.fd-layout-panel__footer`   
+`.fd-panel__footer` => `.fd-layout-panel__footer`
+
+### Step Input [#986](https://github.com/SAP/fundamental-styles/pull/986)
+* Introduced new component Step Input, which is using fd-input and fd-button classes.
+
 
 ### Tile and Product Tile
 * Product Tile has been removed.
@@ -41,6 +45,7 @@ Renaming of the classes:
 ### Pagination [#922](https://github.com/SAP/fundamental-styles/pull/922)
 - The markup for `...` has changed and it doesn't require to have the class `fd-pagination__link`
 - the class `fd-pagination__link--more` has been renamed to `fd-pagination__more`
+
 
 ### Time Component [#801](https://github.com/SAP/fundamental-styles/pull/801)
 - Completely New Markup for time component
