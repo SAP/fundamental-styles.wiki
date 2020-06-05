@@ -1,4 +1,21 @@
-## 0.10.0 - Under development
+## 0.11.0
+
+### Select [#1066](https://github.com/SAP/fundamental-styles/pull/1066)
+
+Changes to `<ul class='fd-list'>`:
+1. added `aria-labeledby` to `fd-list ul` connect to `id` on `fd-form-label`, see https://www.w3.org/TR/wai-aria-practices/examples/listbox/listbox-collapsible.html
+1.  moved validation messages `div fd-list__message`  _outside_ of `fd-list ul` - `span` cannot be a descendent of `ul`
+1. added `tabIndex=“-1” to `fd-list ul`: https://www.w3.org/TR/wai-aria-practices/examples/listbox/listbox-collapsible.html
+
+Changes to disabled state:
+1. removed “disabled” attribute from `fd-popover__control` as this is a `div` and cannot have  a `disabled` attribute
+1. removed `disabled` attribute in favor of `aria-disabled=“true”`: When the action associated with a button is unavailable, the button has aria-disabled set to true. https://www.w3.org/TR/wai-aria-practices/#wai-aria-roles-states-and-properties-3
+
+Changes to read-only state:
+ 1. `aria-readonly` is not allowed on `role=“button”`, replaced with “is-readonly” class or readonly attribute https://www.w3.org/TR/2017/REC-wai-aria-1.1-20171214/#aria-readonly
+> Note: There will be additional breaking changes for the underlying html of the read-only state.
+
+## 0.10.0
 ### Combobox, Multi-input and Breadcrumb Popover
 * add `fd-popover__wrapper` to the markup of combobox, multi-input and breadcrumb's popover
 ### List Group 
