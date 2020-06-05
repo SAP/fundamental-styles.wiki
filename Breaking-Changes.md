@@ -15,6 +15,11 @@ Changes to read-only state:
  1. `aria-readonly` is not allowed on `role=“button”`, replaced with “is-readonly” class or readonly attribute https://www.w3.org/TR/2017/REC-wai-aria-1.1-20171214/#aria-readonly
 > Note: There will be additional breaking changes for the underlying html of the read-only state.
 
+
+### Shellbar [#1074](https://github.com/SAP/fundamental-styles/pull/1074)
+1. Menu button now uses `fd-shellbar__button--user-menu` class instead of `fd-user-menu__control` and element should be `<button>` not `<div>`
+
+
 ## 0.10.0
 ### Combobox, Multi-input and Breadcrumb Popover
 * add `fd-popover__wrapper` to the markup of combobox, multi-input and breadcrumb's popover
