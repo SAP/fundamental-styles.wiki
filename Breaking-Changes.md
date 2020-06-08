@@ -21,11 +21,11 @@ Changes to read-only state:
 
 ### Table [#1042](https://github.com/SAP/fundamental-styles/pull/1042)
 1. Removed Classes:
-**Elements:**
+- **Elements:**
 - fd-table__sort-column(--asc/--desc)
 - fd-table__context-menu
 - fd-table__context-menu-label
-**Modifiers:**
+- **Modifiers:**
 - fd-table__row(--success/--error/--warning/--information)
 
 ## 0.10.0
