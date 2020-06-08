@@ -19,6 +19,14 @@ Changes to read-only state:
 ### Shellbar [#1074](https://github.com/SAP/fundamental-styles/pull/1074)
 1. Menu button now uses `fd-shellbar__button--user-menu` class instead of `fd-user-menu__control` and element should be `<button>` not `<div>`
 
+### Table [#1042](https://github.com/SAP/fundamental-styles/pull/1042)
+1. Removed Classes:
+**Elements:**
+- fd-table__sort-column(--asc/--desc)
+- fd-table__context-menu
+- fd-table__context-menu-label
+**Modifiers:**
+- fd-table__row(--success/--error/--warning/--information)
 
 ## 0.10.0
 ### Combobox, Multi-input and Breadcrumb Popover
