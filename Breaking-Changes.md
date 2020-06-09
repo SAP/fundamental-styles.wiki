@@ -28,6 +28,18 @@ Changes to read-only state:
 - **Modifiers:**
 - fd-table__row(--success/--error/--warning/--information)
 
+### Avatar [#1129](https://github.com/SAP/fundamental-styles/pull/1129)
+`fd-has-background-color-accent-*` classes have been removed from Avatar markup
+
+Before:
+`<span class="fd-avatar fd-avatar--accent-color-1 fd-avatar--m sap-icon--money-bills" role="presentation"></span>
+<span class="fd-avatar fd-avatar--accent-color-2 fd-avatar--m sap-icon--money-bills" role="presentation"></span>`
+
+After:
+`<span class="fd-avatar fd-avatar--accent-color-1 fd-avatar--m sap-icon--money-bills" role="presentation"></span>
+<span class="fd-avatar fd-avatar--accent-color-2 fd-avatar--m sap-icon--money-bills" role="presentation"></span>`
+
+
 ## 0.10.0
 ### Combobox, Multi-input and Breadcrumb Popover
 * add `fd-popover__wrapper` to the markup of combobox, multi-input and breadcrumb's popover
