@@ -1,5 +1,9 @@
 ## 0.11.0
 
+### Pagination [#1147](https://github.com/SAP/fundamental-styles/pull/1147)
+* removed `aria-selected` for the selected page
+* added class `is-selected`
+
 ### Select [#1066](https://github.com/SAP/fundamental-styles/pull/1066)
 
 Changes to `<ul class='fd-list'>`:
