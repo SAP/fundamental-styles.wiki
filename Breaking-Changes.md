@@ -1,4 +1,7 @@
 ## 0.11.0
+### Tree component Fiori 3 refactoring  [#1151](https://github.com/SAP/fundamental-styles/pull/1151)
+* Removed classes: 
+`fd-tree--header`, `fd-tree__row`, `fd-tree__row--header`, `fd-tree__col`, `fd-tree__col--control`, `fd-tree__control`, `fd-tree__col--actions`, `fd-tree__group`, `fd-tree__group--sublevel-*`
 
 ### Popover with Input Message Group [#1148](https://github.com/SAP/fundamental-styles/pull/1148)
 * removed class `fd-form-input-message-group` from the `div` with class `fd-popover`
