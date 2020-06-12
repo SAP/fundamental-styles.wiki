@@ -1,5 +1,8 @@
 ## 0.11.0
 
+### Popover with Input Message Group [#1148](https://github.com/SAP/fundamental-styles/pull/1148)
+* removed class `fd-form-input-message-group` from the `div` with class `fd-popover`
+
 ### Pagination [#1147](https://github.com/SAP/fundamental-styles/pull/1147)
 * removed `aria-selected` for the selected page
 * added class `is-selected`
