@@ -1,4 +1,7 @@
 ## 0.11.0
+### Date Picker [#1169](https://github.com/SAP/fundamental-styles/pull/1169)
+* removed `aria-hidden="true"` from the calendar icon button
+* added `aria-label="button"` from the calendar icon button
 ### Tree component Fiori 3 refactoring  [#1151](https://github.com/SAP/fundamental-styles/pull/1151)
 * Removed classes: 
 `fd-tree--header`, `fd-tree__row`, `fd-tree__row--header`, `fd-tree__col`, `fd-tree__col--control`, `fd-tree__control`, `fd-tree__col--actions`, `fd-tree__group`, `fd-tree__group--sublevel-*`
