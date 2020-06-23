@@ -100,6 +100,19 @@
 * Token, tokenizer (platform)(once text area is closed)  - Kavya
 
 
+#Sprint12(Jun22-to-Jul03 2020)
+* File uploader (Styles, core, platform) - Manu
+* List(platform) - generic container and Standard Item List, action list item - Sushma
+* Input (platform) - Lokanathan
+* Object status(platform)- Lokanatha
+* Object Marker (styles, platform) - Lokanathan
+* Platform documentation: Link, Radio button group, Menu button, Checkbox group - Deepak
+* Datepicker(styles) - Deepak
+* Accessibility requirements capturing for current sprint components and then as per revised priority list - Purushotham
+* Text area (platform) - Kavya
+* Token, tokenizer (styles)  - Kavya
+
+
 # Component Priority
 
 * Priority 1 components:
