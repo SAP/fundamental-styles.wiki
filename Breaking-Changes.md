@@ -1,4 +1,7 @@
 ## 0.11.0
+
+### Overlay [#1184](https://github.com/SAP/fundamental-styles/pull/1184)
+* removed classes fd-overlay, fd-overlay--alert, and fd-overlay--message-strip
 ### Date Picker [#1169](https://github.com/SAP/fundamental-styles/pull/1169)
 * removed `aria-hidden="true"` from the calendar icon button
 * added `aria-label="button"` from the calendar icon button
