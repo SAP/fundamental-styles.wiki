@@ -1,5 +1,7 @@
 ## 0.11.0
 
+### Bar [#1186](https://github.com/SAP/fundamental-styles/pull/1186)
+* rename class `fd-bar--cosy` to `fd-bar--cozy`
 ### Overlay [#1184](https://github.com/SAP/fundamental-styles/pull/1184)
 * removed classes fd-overlay, fd-overlay--alert, and fd-overlay--message-strip
 ### Date Picker [#1169](https://github.com/SAP/fundamental-styles/pull/1169)
