@@ -1,7 +1,11 @@
 ## 0.11.0
 
+### Asset Upload [#1187](https://github.com/SAP/fundamental-styles/pull/1187)
+* removed classes `fd-asset-upload`, `fd-asset-upload__label`, `fd-asset-upload__text`, `fd-asset-upload__message`, `fd-asset-upload__input`, `fd-asset-upload__label`, `fd-asset-upload__text`, `fd-asset-upload--no-icon`
+### Product Menu [#1187](https://github.com/SAP/fundamental-styles/pull/1187)
+* removed classes `.fd-product-menu`, `fd-product-menu__control`
 ### Bar [#1186](https://github.com/SAP/fundamental-styles/pull/1186)
-* rename class `fd-bar--cosy` to `fd-bar--cozy`
+* renamed class `fd-bar--cosy` to `fd-bar--cozy`
 ### Overlay [#1184](https://github.com/SAP/fundamental-styles/pull/1184)
 * removed classes fd-overlay, fd-overlay--alert, and fd-overlay--message-strip
 ### Date Picker [#1169](https://github.com/SAP/fundamental-styles/pull/1169)
