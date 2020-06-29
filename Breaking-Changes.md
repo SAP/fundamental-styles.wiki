@@ -3,7 +3,7 @@
 ### Asset Upload [#1187](https://github.com/SAP/fundamental-styles/pull/1187)
 * removed classes `fd-asset-upload`, `fd-asset-upload__label`, `fd-asset-upload__text`, `fd-asset-upload__message`, `fd-asset-upload__input`, `fd-asset-upload__label`, `fd-asset-upload__text`, `fd-asset-upload--no-icon`
 ### Product Menu [#1187](https://github.com/SAP/fundamental-styles/pull/1187)
-* removed classes `.fd-product-menu`, `fd-product-menu__control`
+* removed classes `fd-shellbar__product-menu`, `.fd-product-menu`, `fd-product-menu__control`
 ### Bar [#1186](https://github.com/SAP/fundamental-styles/pull/1186)
 * renamed class `fd-bar--cosy` to `fd-bar--cozy`
 ### Overlay [#1184](https://github.com/SAP/fundamental-styles/pull/1184)
@@ -11,6 +11,7 @@
 ### Date Picker [#1169](https://github.com/SAP/fundamental-styles/pull/1169)
 * removed `aria-hidden="true"` from the calendar icon button
 * added `aria-label="button"` from the calendar icon button
+* replaced tag `header` with `div` and `footer` with `div`
 ### Tree component Fiori 3 refactoring  [#1151](https://github.com/SAP/fundamental-styles/pull/1151)
 * Removed classes: 
 `fd-tree--header`, `fd-tree__row`, `fd-tree__row--header`, `fd-tree__col`, `fd-tree__col--control`, `fd-tree__control`, `fd-tree__col--actions`, `fd-tree__group`, `fd-tree__group--sublevel-*`
