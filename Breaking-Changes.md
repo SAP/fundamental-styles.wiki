@@ -1,5 +1,7 @@
 ## 0.11.0
 
+### FD NAV [1211](https://github.com/SAP/fundamental-styles/pull/1211)
+* Removed classes: fd-nav, fd-nav--vertical, fd-nav__item, fd-nav__link
 ### Asset Upload [#1187](https://github.com/SAP/fundamental-styles/pull/1187)
 * removed classes `fd-asset-upload`, `fd-asset-upload__label`, `fd-asset-upload__text`, `fd-asset-upload__message`, `fd-asset-upload__input`, `fd-asset-upload__label`, `fd-asset-upload__text`, `fd-asset-upload--no-icon`
 ### Product Menu [#1187](https://github.com/SAP/fundamental-styles/pull/1187)
