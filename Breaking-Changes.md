@@ -1,7 +1,8 @@
 ## 0.11.0
 
-### FD NAV [1212](https://github.com/SAP/fundamental-styles/pull/1212)
-* Removed classes: `fd-nav`, `fd-nav--vertical`, `fd-nav__item`, `fd-nav__link`
+### Multiple Classes and CSS Variables [1212](https://github.com/SAP/fundamental-styles/pull/1212)
+* Removed classes: `fd-app`, `fd-ui`, `fd-ui--fixed`, `fd-ui__header`, `fd-ui__footer`, `fd-ui__app`, `fd-ui__main`, `fd-ui__overlay`, `fd-has-background-image`, `fd-has-background-fixed`, `fd-has-background-size-contain`, `fd-has-background-size-cover`, `fd-has-background-color-transparent`, `fd-has-background-color-none`, `fd-has-background-color-*`, `fd-has-border-radius-*`, `fd-has-border-*`, `fd-has-border-color-*`, `fd-has-box-shadow-none`, `fd-has-color-*`, `fd-display*`, `fd-has-text-transform-*`, `fd-has-font-weight-*`, `fd-has-font-style-*`, `fd-has-text-align-*`, `fd-has-float-*`, `fd-has-height-*`, `fd-has-margin-*`, `fd-has-padding-*`, `fd-has-type-*`, `fd-has-font-*`, `sap-icon--s`, `sap-icon--small`, `sap-icon--m`, `sap-icon--medium`, `sap-icon--l`, `sap-icon--large`, `sap-icon--xl`, `sap-icon--xlarge`, `sap-icon--animate-spin`, `sap-icon--animate-pulse`, `fd-nav+(--vertical)`, `fd-nav__item`, `.fd-nav__link`, `fd-product-tile`, `fd-product-tile__media`, `fd-product-tile__title`, `fd-product-tile__text`
+* Removed variables: `--fd-color-*`, `--fd-background-color*`, `--fd-forms-*`, `--fd-padding*`, `--fd-width-*`, `--fd-section-*`
 ### Asset Upload [#1187](https://github.com/SAP/fundamental-styles/pull/1187)
 * removed classes `fd-asset-upload`, `fd-asset-upload__label`, `fd-asset-upload__text`, `fd-asset-upload__message`, `fd-asset-upload__input`, `fd-asset-upload__label`, `fd-asset-upload__text`, `fd-asset-upload--no-icon`
 ### Product Menu [#1187](https://github.com/SAP/fundamental-styles/pull/1187)
