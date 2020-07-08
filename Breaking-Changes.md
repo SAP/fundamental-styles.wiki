@@ -1,6 +1,23 @@
 ## 0.11.0
+### Checkbox markup changes [#1220](https://github.com/SAP/fundamental-styles/pull/1220)
+* Introduced new `.fd-checkbox__text` class, which should be used inside `.fd-checkbx__label` to wrap label content.
 
-### Multiple Classes and CSS Variables [1212](https://github.com/SAP/fundamental-styles/pull/1212)
+Old Markup:
+```
+<input type="checkbox" class="fd-checkbox">
+<label class="fd-checkbox__label">
+    Apple
+</label>
+```
+New Markup:
+```
+<input type="checkbox" class="fd-checkbox">
+<label class="fd-checkbox__label">
+    <span class="fd-checkbox__text">Apple</span>
+</label>
+```
+
+### Multiple Classes and CSS Variables [#1212](https://github.com/SAP/fundamental-styles/pull/1212) 
 * Removed classes: `fd-app`, `fd-ui`, `fd-ui--fixed`, `fd-ui__header`, `fd-ui__footer`, `fd-ui__app`, `fd-ui__main`, `fd-ui__overlay`, `fd-has-background-image`, `fd-has-background-fixed`, `fd-has-background-size-contain`, `fd-has-background-size-cover`, `fd-has-background-color-transparent`, `fd-has-background-color-none`, `fd-has-background-color-*`, `fd-has-border-radius-*`, `fd-has-border-*`, `fd-has-border-color-*`, `fd-has-box-shadow-none`, `fd-has-color-*`, `fd-display*`, `fd-has-text-transform-*`, `fd-has-font-weight-*`, `fd-has-font-style-*`, `fd-has-text-align-*`, `fd-has-float-*`, `fd-has-height-*`, `fd-has-margin-*`, `fd-has-padding-*`, `fd-has-type-*`, `fd-has-font-*`, `sap-icon--s`, `sap-icon--small`, `sap-icon--m`, `sap-icon--medium`, `sap-icon--l`, `sap-icon--large`, `sap-icon--xl`, `sap-icon--xlarge`, `sap-icon--animate-spin`, `sap-icon--animate-pulse`, `fd-nav+(--vertical)`, `fd-nav__item`, `.fd-nav__link`, `fd-product-tile`, `fd-product-tile__media`, `fd-product-tile__title`, `fd-product-tile__text`
 * Removed variables: `--fd-color-*`, `--fd-background-color*`, `--fd-forms-*`, `--fd-padding*`, `--fd-width-*`, `--fd-section-*`
 ### Asset Upload [#1187](https://github.com/SAP/fundamental-styles/pull/1187)
