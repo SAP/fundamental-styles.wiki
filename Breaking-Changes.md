@@ -1,4 +1,8 @@
 ## 0.11.0
+### Time meridian markup changes
+![image](https://user-images.githubusercontent.com/10849982/87017424-3da80000-c1d0-11ea-8cf6-dbae69defd79.png)
+
+
 ### Checkbox markup changes [#1220](https://github.com/SAP/fundamental-styles/pull/1220)
 * Introduced new `.fd-checkbox__text` class, which should be used inside `.fd-checkbx__label` to wrap label content.
 
