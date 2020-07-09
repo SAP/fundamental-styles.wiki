@@ -1,5 +1,5 @@
 ## 0.11.0
-### Time meridian markup changes
+### Time meridian markup changes [#1226](https://github.com/SAP/fundamental-styles/pull/1226)
 ![image](https://user-images.githubusercontent.com/10849982/87017597-77790680-c1d0-11ea-9776-5860403f6733.png)
 
 
