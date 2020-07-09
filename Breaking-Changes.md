@@ -1,6 +1,6 @@
 ## 0.11.0
 ### Time meridian markup changes
-![image](https://user-images.githubusercontent.com/10849982/87017424-3da80000-c1d0-11ea-8cf6-dbae69defd79.png)
+![image](https://user-images.githubusercontent.com/10849982/87017597-77790680-c1d0-11ea-9776-5860403f6733.png)
 
 
 ### Checkbox markup changes [#1220](https://github.com/SAP/fundamental-styles/pull/1220)
