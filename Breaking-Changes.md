@@ -1,4 +1,17 @@
 ## 0.11.0
+### Info Label refactoring [#1253](https://github.com/SAP/fundamental-styles/pull/1253)
+* Removed `fd-info-label--only-icon` class. The existing `fd-info-label--icon` class can be used in both cases: Icon+Text and Icon Only
+
+Old Markup:
+```
+<span class="fd-info-label fd-info-label--accent-color-2 fd-info-label--only-icon sap-icon--upload-to-cloud"></span>
+```
+New Markup:
+```
+<span class="fd-info-label fd-info-label--accent-color-2 fd-info-label--icon sap-icon--upload-to-cloud"></span>
+```
+
+
 ### Time meridian markup changes [#1226](https://github.com/SAP/fundamental-styles/pull/1226)
 ![image](https://user-images.githubusercontent.com/10849982/87017857-cfb00880-c1d0-11ea-936d-ede85f02b446.png)
 
