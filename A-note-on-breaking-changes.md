@@ -1,5 +1,0 @@
-In the event that there are breaking changes made to the fundamental-styles library, we should make every effort possible to minimize the resulting headaches on the dependent JavaScript component libraries.  
-
-One example of a breaking change would be the refactoring of a component name.  When “fd-button-group” was renamed to “fd-segmented-button” on the styles library, but changes had not yet been made to the ngx library, the ngx library would throw errors when attempting to import the fd-button-group scss.  Moving forward, what we will do in this situation is leave the button-group.scss file in the styles library so that ngx has something to import.  An issue should be filed on the GitHub tracker for the fundamental-styles library explaining that button-group.scss should be removed when the new fundamental-ngx with the fd-segmented-button component is released.
-
-The same approach can be used when refactoring the names of properties within a class, etc.
