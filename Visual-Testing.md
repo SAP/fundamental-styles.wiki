@@ -1,51 +1,14 @@
 ## Components
-The component test framework loads only `core.scss` and individual component `.scss` files.
 
-- Run `npm run start:playground`
-- Go to `localhost:3030`
-
-To get started add a new directory matching the component block with an `index.njk` file inside.
-
-```
-templates/
-    card/
-        index.njk
-```
-
-The index file should minimally contain the following template:
-
-```
-{% extends "layout.njk" %}
-{% from "./../format.njk" import format %}
-
-{% block content %}
-
-  {% set example %}
-     //HTML or reference to macro goes here 
-   {% endset %}
-  {{ format(example) }}
-
-{% endblock %}
-```
-
-Then view component at `localhost:3030/BLOCK_NAME`, e.g., `localhost:3030/tile`.
-
-Additionally, create a macro and generate the HTML based on a data object.
-
-## Pages
-
-Full pages can be built in the `pages` directory, served by the file name key, e.g., `/pages/starter`.
-
-Start at `localhost:3030/pages`
-
-This area is to test compositions of components with layout and base UI elements.
+- Run `npm run storybook`
+- Go to `http://localhost:6600`
 
 ## Testing
 If you need to visually test a component, follow these simple steps.
 
 ### Testing a feature branch
-- Type `npm run start:playground`
-- Go to [localhost:3030](http://localhost:3030) to find the components you are testing
+- Type `npm run storybook`
+- Go to [localhost:6600](http://localhost:6600) to find the components you are testing
 
 
 ### Automated Visual Testing
@@ -68,8 +31,5 @@ If you have visually changed a component and are happy that the changes are as d
 #### Adding New Components to the Automation Framework
 
 To add new components, simply run `npm run test:update`. Reference images will automatically be added of any new examples added to the playground. 
-
-The automation is using `BackstopJS` as the test framework.  For details on how to add new tests please see [https://github.com/garris/BackstopJS](https://github.com/garris/BackstopJS).
-
 
 For more details see: [Development Guidelines](https://github.com/SAP/fundamental/wiki/Development-Guidelines)
