@@ -1,8 +1,11 @@
-## 0.11.0
+## 0.12.0
 
 ### Tree
 * Removed classes: 
 `fd-tree--header`, `fd-tree__row`, `fd-tree__row--header`, `fd-tree__col`, `fd-tree__col--control`, `fd-tree__control`, `fd-tree__col--actions`, `fd-tree__group`, `fd-tree__group--sublevel-*`
+
+
+## 0.11.0
 
 ### Info Label refactoring [#1253](https://github.com/SAP/fundamental-styles/pull/1253)
 * Removed `fd-info-label--only-icon` class. The existing `fd-info-label--icon` class can be used in both cases: Icon+Text and Icon Only
