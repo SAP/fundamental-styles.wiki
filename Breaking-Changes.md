@@ -1,5 +1,43 @@
 ## 0.12.0
 
+### Button
+
+The button's markup with icon has been changed. 
+
+Before:
+```html
+<button class="fd-button sap-icon--*"></button>
+```
+After:
+```html
+<button class="fd-button">
+    <i class=sap-icon--*></i>
+</button>
+```
+
+**Menu Button**
+- The icon is a separate `<i>` element
+- The text is wrapped in a `<span>` with class `fd-button__text`
+
+Before:
+```
+<button class="fd-button fd-button--menu">Action Button</button>
+
+<button class="fd-button fd-button--menu sap-icon--cart"></button>
+```
+
+After:
+```
+<button class="fd-button fd-button--menu">
+    <span class="fd-button__text">Action Button</span>
+    <i class="sap-icon--slim-arrow-down"></i>
+</button>
+
+<button aria-label="Add to cart" class="fd-button fd-button--menu">
+    <i class="sap-icon--cart"></i><i class="sap-icon--slim-arrow-down"></i>
+</button>
+```
+
 ### Tree
 * Removed classes: 
 `fd-tree--header`, `fd-tree__row`, `fd-tree__row--header`, `fd-tree__col`, `fd-tree__col--control`, `fd-tree__control`, `fd-tree__col--actions`, `fd-tree__group`, `fd-tree__group--sublevel-*`
