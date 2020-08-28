@@ -38,6 +38,23 @@ After:
 </button>
 ```
 
+### Panel - expand/collapse button
+Before:
+```
+<div class="fd-panel__expand">
+  <button class="fd-button fd-button--transparent fd-panel__button" aria-expanded="false" aria-haspopup="true" aria-controls="fghqwe321" ></button>
+</div>
+```
+
+After:
+```
+<div class="fd-panel__expand">
+  <button class="fd-button fd-button--transparent fd-panel__button" aria-expanded="false" aria-haspopup="true" aria-controls="fghqwe321" >
+    <i class="sap-icon--slim-arrow-right"></i>
+  </button>
+</div>
+```
+
 ### Tree
 * Removed classes: 
 `fd-tree--header`, `fd-tree__row`, `fd-tree__row--header`, `fd-tree__col`, `fd-tree__col--control`, `fd-tree__control`, `fd-tree__col--actions`, `fd-tree__group`, `fd-tree__group--sublevel-*`
