@@ -38,7 +38,7 @@ After:
 </button>
 ```
 
-### Panel - expand/collapse button
+### Panel - expand/collapse button [#1526](https://github.com/SAP/fundamental-styles/pull/1526)
 Before:
 ```
 <div class="fd-panel__expand">
