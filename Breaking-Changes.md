@@ -1,5 +1,18 @@
 ## 0.12.0
 
+### Calendar - dismiss button [#1533](https://github.com/SAP/fundamental-styles/pull/1533)
+Before:
+```
+<button type="button" class="fd-button fd-button--transparent fd-calendar__close-button fd-calendar__close-button--navigation" aria-label="Close"></button>
+```
+
+After:
+```
+<button type="button" class="fd-button fd-button--transparent fd-calendar__close-button--navigation" aria-label="Close">
+  <i class="sap-icon--decline"></i>
+</button>
+```
+
 ### Button
 
 The button's markup with icon has been changed. 
