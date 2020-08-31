@@ -1,5 +1,18 @@
 ## 0.12.0
 
+### Message Strip - dismiss button markup [#1534](https://github.com/SAP/fundamental-styles/pull/1534)
+Before:
+```
+<button class="fd-button fd-button--transparent fd-button--compact fd-message-strip__close" aria-controls="ZvPBg609" aria-label="Close"></button>
+```
+
+After:
+```
+<button class="fd-button fd-button--transparent fd-button--compact fd-message-strip__close" aria-controls="ZvPBg609" aria-label="Close">
+  <i class="sap-icon--decline"></i>
+</button>
+```
+
 ### Calendar/Date picker - dismiss button [#1533](https://github.com/SAP/fundamental-styles/pull/1533)
 
 remove class `fd-calendar__close-button` in calendar and datepicker
