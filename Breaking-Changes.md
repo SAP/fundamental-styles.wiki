@@ -1,5 +1,22 @@
 ## 0.12.0
 
+### Shellbar - mega menu [#1536](https://github.com/SAP/fundamental-styles/pull/1536)
+Update mega menu example - add `<i>` for the icon
+Before:
+```
+<button class="fd-button fd-button--transparent fd-button--menu fd-shellbar__button--menu" onclick="onPopoverClick('9GLB26941');" aria-controls="9GLB26941" aria-haspopup="true" aria-expanded="false">
+  <span class="fd-shellbar__title">Corporate Portal</span>
+</button>
+```
+
+After:
+```
+<button class="fd-button fd-button--transparent fd-button--menu fd-shellbar__button--menu" onclick="onPopoverClick('9GLB26941');" aria-controls="9GLB26941" aria-haspopup="true" aria-expanded="false">
+  <span class="fd-shellbar__title">Corporate Portal</span>
+  <i class="sap-icon--megamenu fd-shellbar__button--icon"></i>
+</button>
+```
+
 ### Message Strip - dismiss button markup [#1534](https://github.com/SAP/fundamental-styles/pull/1534)
 Before:
 ```
