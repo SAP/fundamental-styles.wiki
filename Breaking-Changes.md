@@ -2,6 +2,7 @@
 
 ### Table [#1563](https://github.com/SAP/fundamental-styles/pull/1563)
 Remove incorrect `scope` attribute on `td` for navigatable rows
+
 Before:
 ```
 <td class="fd-table__cell fd-table__cell--fit-content" scope="col">
@@ -22,6 +23,7 @@ After:
 
 ### Shellbar - mega menu [#1536](https://github.com/SAP/fundamental-styles/pull/1536)
 Update mega menu example - add `<i>` for the icon
+
 Before:
 ```
 <button class="fd-button fd-button--transparent fd-button--menu fd-shellbar__button--menu" onclick="onPopoverClick('9GLB26941');" aria-controls="9GLB26941" aria-haspopup="true" aria-expanded="false">
