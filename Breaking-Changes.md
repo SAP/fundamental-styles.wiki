@@ -1,5 +1,25 @@
 ## 0.12.0
 
+### Table [#1563](https://github.com/SAP/fundamental-styles/pull/1563)
+Remove incorrect `scope` attribute on `td` for navigatable rows
+Before:
+```
+<td class="fd-table__cell fd-table__cell--fit-content" scope="col">
+    <button aria-label="navigation" class="fd-button fd-button--transparent">
+        <i class="sap-icon--navigation-right-arrow"></i>
+    </button>
+</td>
+```
+
+After:
+```
+<td class="fd-table__cell fd-table__cell--fit-content">
+    <button aria-label="navigation" class="fd-button fd-button--transparent">
+        <i class="sap-icon--navigation-right-arrow"></i>
+    </button>
+</td>
+```
+
 ### Shellbar - mega menu [#1536](https://github.com/SAP/fundamental-styles/pull/1536)
 Update mega menu example - add `<i>` for the icon
 Before:
