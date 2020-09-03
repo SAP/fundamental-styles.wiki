@@ -5,12 +5,12 @@ Convert the title from `h5` to `h4`
 
 Before:
 ```
-<h5 class="fd-panel__title" id="asdASD123">Panel Header Collapsed</h5>
+<h5 class="fd-panel__title" id="asdASD123">Panel Header</h5>
 ```
 
 After:
 ```
-<h4 class="fd-panel__title" id="asdASD123">Panel Header Collapsed</h4>
+<h4 class="fd-panel__title" id="asdASD123">Panel Header</h4>
 ```
 
 ### Table [#1563](https://github.com/SAP/fundamental-styles/pull/1563)
