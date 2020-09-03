@@ -1,5 +1,18 @@
 ## 0.12.0
 
+### Panel [1576](https://github.com/SAP/fundamental-styles/pull/1576)
+Convert the title from `h5` to `h4`
+
+Before:
+```
+<h5 class="fd-panel__title" id="asdASD123">Panel Header Collapsed</h5>
+```
+
+After:
+```
+<h4 class="fd-panel__title" id="asdASD123">Panel Header Collapsed</h4>
+```
+
 ### Table [#1563](https://github.com/SAP/fundamental-styles/pull/1563)
 Remove incorrect `scope` attribute on `td` for navigatable rows
 
