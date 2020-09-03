@@ -2,6 +2,8 @@
 
 Thank you for considering contributing to Fundamental Library Styles. It's people like you that make this such a great tool.
 
+You must be aware of the Apache License (which describes contributions) and **accept the Developer Certificate of Origin**. This is common practice in major Open Source projects. To make this process as simple as possible, we are using *[CLA assistant](https://cla-assistant.io/)* for individual contributions. CLA assistant is an open source tool that integrates with GitHub very well and enables a one-click experience for accepting the CLA. For company contributors, special rules apply. See the respective section below for details.
+
 ## Did you find a bug?
 
 If you've noticed a bug or have a question, [search the issue tracker](https://github.com/SAP/fundamental-styles/issues) to see if
