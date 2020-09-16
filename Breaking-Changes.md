@@ -1,7 +1,7 @@
 ## 0.12.0
 
 ### File Uploader [#1638](https://github.com/SAP/fundamental-styles/pull/1638)
-Adds a `label` and `div` node for screen reader accessibility and adjusted aria attributes on the `input`.
+Adds a `div` node for screen reader accessibility and adjusted aria attributes on the `input`.
 
 Before:
 ```
@@ -38,8 +38,8 @@ Before:
 After:
 ```
   <div class="fd-file-uploader">
-    <label for="browse_input1" class="fd-file-uploader__hidden">File upload</label>
-    <input 
+    <input
+      aria-label="File upload"
       class="fd-input fd-file-uploader__input" 
       onclick="browseFile('input1');" 
       title="Choose a file for upload" 
