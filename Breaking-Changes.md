@@ -1,5 +1,68 @@
 ## 0.12.0
 
+### File Uploader [#1638](https://github.com/SAP/fundamental-styles/pull/1638)
+Adds a `label` and `div` node for screen reader accessibility and adjusted aria attributes on the `input`.
+
+Before:
+```
+<div class="fd-form-item">
+    <div class="fd-file-uploader">
+        <input 
+          class="fd-input fd-file-uploader__input" 
+          onclick="browseFile('input1');" 
+          title="Select a file for uploading" 
+          aria-label="Select a file for uploading"
+          aria-live="polite"
+          autocomplete="off"
+          type="text" 
+          id="browse_input1" 
+          placeholder=" Choose a file for upload" 
+          tabindex="-1"
+          readonly>
+        <button 
+          class="fd-button"
+          onclick="browseFile('input1');" 
+          tabindex="0"
+          id="file-uploader-button-1" 
+          aria-label="Select a file for uploading">Browse...
+        </button>
+    </div>
+    <input
+      id="input1"
+      class="fd-file-uploader__hidden"
+      type="file"
+      onchange="selectFile(this,'browse_input1')">
+</div>
+```
+
+After:
+```
+  <div class="fd-file-uploader">
+    <label for="browse_input1" class="fd-file-uploader__hidden">File upload</label>
+    <input 
+      class="fd-input fd-file-uploader__input" 
+      onclick="browseFile('input1');" 
+      title="Choose a file for upload" 
+      type="text" 
+      id="browse_input1" 
+      autocomplete="off"
+      placeholder="Choose a file for upload"
+      readonly>
+    <button 
+      class="fd-button"
+      onclick="browseFile('input1');" 
+      id="file-uploader-button-1" 
+      aria-label="Select a file for uploading">Browse...
+    </button>
+  </div>
+  <div class="fd-file-uploader__hidden" aria-live="polite" aria-atomic="true"></div>
+  <input
+    id="input1"
+    class="fd-file-uploader__hidden"
+    type="file"
+    onchange="selectFile(this,'browse_input1')">
+```
+
 ### Panel [1576](https://github.com/SAP/fundamental-styles/pull/1576)
 Convert the title from `h5` to `h4`
 
