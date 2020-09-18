@@ -1,5 +1,9 @@
 ## 0.12.0
 
+### Notifications [#1567](https://github.com/SAP/fundamental-styles/pull/1567)
+The Component was refactored to match a newer Fiori 3 design. 
+Removed classes: `fd-notification--information`, `fd-notification--success`, `fd-notification--warning`, `fd-notification--error`.
+
 ### File Uploader [#1638](https://github.com/SAP/fundamental-styles/pull/1638)
 Adds a `div` node for screen reader accessibility and adjusted aria attributes on the `input`.
 
