@@ -1,7 +1,6 @@
 ## 0.12.0
 
-### Notifications [#1567](https://github.com/SAP/fundamental-styles/pull/1567)
-The Component was refactored to match a newer Fiori 3 design. 
+### Notifications component refactored [#1567](https://github.com/SAP/fundamental-styles/pull/1567)
 Removed classes: `fd-notification--information`, `fd-notification--success`, `fd-notification--warning`, `fd-notification--error`.
 
 ### File Uploader [#1638](https://github.com/SAP/fundamental-styles/pull/1638)
