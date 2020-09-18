@@ -20,3 +20,4 @@ PR Review Checklist For Fundamental-Styles:
 - [ ] Variables are used, if some value is used more than twice.
 - [ ] Check if some markups are redundant
 - [ ] IE11
+- [ ] Breaking Changes [wiki](https://github.com/SAP/fundamental-styles/wiki/Breaking-Changes) has been updated in case of breaking changes.
