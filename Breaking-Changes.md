@@ -1,5 +1,18 @@
 ## 0.12.0
 
+### Switch
+A11Y changes
+
+Before:
+```
+<span class="fd-switch__icon--off fd-switch__icon sap-icon--decline"></span>
+```
+After:
+```
+<i role="presentation" class="fd-product-switch__icon sap-icon--home"></i>
+```
+
+
 ### Tabs - Icon refactor
 Icons have been moved to another `<i>` element
 Before:
