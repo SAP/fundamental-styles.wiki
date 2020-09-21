@@ -1,6 +1,6 @@
 ## 0.12.0
 
-### Switch - https://github.com/SAP/fundamental-styles/pull/1652
+### Switch -[#1652](https://github.com/SAP/fundamental-styles/pull/1652)
 A11Y changes
 
 Before:
@@ -13,7 +13,7 @@ After:
 ```
 
 
-### Tabs - Icon refactor - https://github.com/SAP/fundamental-styles/pull/1646
+### Tabs - Icon refactor - [1646](https://github.com/SAP/fundamental-styles/pull/1646)
 Icons have been moved to another `<i>` element
 Before:
 ```
@@ -42,7 +42,7 @@ After:
 </button>
 ```
 
-### Tree - Icon refactor - https://github.com/SAP/fundamental-styles/pull/1643
+### Tree - Icon refactor - [1643](https://github.com/SAP/fundamental-styles/pull/1643)
 Icons have been moved to another `<i>` element
 Before:
 ```
