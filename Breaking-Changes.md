@@ -1,5 +1,48 @@
 ## 0.12.0
 
+### Tabs - Icon refactor
+Icons have been moved to another `<i>` element
+Before:
+```
+<span class="fd-tabs__icon sap-icon--cart">
+    <p class="fd-tabs__count">15</p>
+</span>
+```
+
+After:
+```
+<span class="fd-tabs__icon">
+  <i class="sap-icon--cart" role="presentation"></i>
+  <p class="fd-tabs__count">15</p>
+</span>
+```
+
+Before:
+```
+<button class="fd-button fd-button--transparent fd-button--compact fd-tabs__overflow" aria-label="See More"></button>
+```
+
+After:
+```
+<button class="fd-button fd-button--transparent fd-button--compact fd-tabs__overflow" aria-label="See More">
+        <i class="sap-icon--slim-arrow-down" role="presentation"></i>
+</button>
+```
+
+### Tree - Icon refactor
+Icons have been moved to another `<i>` element
+Before:
+```
+<button tabindex="0" class="fd-tree__expander" aria-label="Expander"></button>
+```
+After:
+```
+<button tabindex="0" class="fd-tree__expander" aria-label="Expander">
+     <i class="sap-icon--navigation-right-arrow" role="presentation"></i>
+</button> 
+```
+
+
 ### Notifications component refactored [#1567](https://github.com/SAP/fundamental-styles/pull/1567)
 Removed classes: `fd-notification--information`, `fd-notification--success`, `fd-notification--warning`, `fd-notification--error`.
 
