@@ -1,5 +1,26 @@
 ## 0.12.0
 
+
+### Object Status
+There are 2 new elements
+`fd-object-status__icon` and `fd-object-status__text`
+
+It brought breaking change:
+
+Before:
+```
+<span class="fd-object-status sap-icon--to-be-negative">Negative</span>
+```
+
+After:
+```
+<span class="fd-object-status fd-object-status--negative">
+    <i class="fd-object-status__icon sap-icon--status-negative" role="presentation"></i>
+    <span class="fd-object-status__text">Negative</span>
+</span>
+```
+
+
 ### Switch - [#1652](https://github.com/SAP/fundamental-styles/pull/1652)
 A11Y changes
 
