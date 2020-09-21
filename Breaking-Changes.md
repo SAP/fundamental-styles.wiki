@@ -1,7 +1,7 @@
 ## 0.12.0
 
 
-### Object Status
+### Object Status - [#1655](https://github.com/SAP/fundamental-styles/pull/1655)
 There are 2 new elements
 `fd-object-status__icon` and `fd-object-status__text`
 
