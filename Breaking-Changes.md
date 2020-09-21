@@ -1,5 +1,24 @@
 ## 0.12.0
 
+### Object Marker - [#1657](https://github.com/SAP/fundamental-styles/pull/1657)
+There is added 1 new element
+`fd-object-marker__text`.
+Before:
+```
+<span class="fd-object-marker">
+    <i class="sap-icon--user-edit fd-object-marker__icon"></i>
+    Draft
+</span>
+```
+
+After:
+```
+<div class="fd-object-marker">
+    <i class="fd-object-marker__icon sap-icon--user-edit" role="presentation"></i>
+    <span class="fd-object-marker__text">Draft</span>
+</div>
+```
+
 
 ### Object Status - [#1655](https://github.com/SAP/fundamental-styles/pull/1655)
 There are 2 new elements
