@@ -1,8 +1,8 @@
 ## 0.12.0
 
 ### Object Marker - [#1657](https://github.com/SAP/fundamental-styles/pull/1657)
-There is added 1 new element, A11y `role="presentation"` for icons with text and `aria-label` attribute for standalone icons
-`fd-object-marker__text`.
+There is added 1 new element `fd-object-marker__text`. A11y `role="presentation"` for icons with text and `aria-label` attribute for standalone icons
+
 Before:
 ```
 <span class="fd-object-marker">
