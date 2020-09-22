@@ -1,4 +1,14 @@
 ## 0.12.0
+### SideNavigation - [#1675](https://github.com/SAP/fundamental-styles/pull/1675)
+A11y changes <span> had been changed to <i> and aria-hidden to role="presentation"
+Before:
+```
+<span aria-hidden="true" class="fd-nested-list__icon sap-icon--employee"></span>
+```
+After:
+```
+<i role="presentation" class="fd-nested-list__icon sap-icon--employee"></i>
+```
 
 ### Object Marker - [#1657](https://github.com/SAP/fundamental-styles/pull/1657)
 There is added 1 new element `fd-object-marker__text`. A11y `role="presentation"` for icons with text and `aria-label` attribute for standalone icons
