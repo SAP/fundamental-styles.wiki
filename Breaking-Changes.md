@@ -5,6 +5,7 @@ Update Avatar markup reflecting the latest markup for Avatar. More info [here](h
 
 ### Avatar - [#1644](https://github.com/SAP/fundamental-styles/pull/1644)
 move the icon as a separate element
+
 Before:
 ```
 <span class="fd-avatar fd-avatar--xs sap-icon--washing-machine" role="presentation"></span>
