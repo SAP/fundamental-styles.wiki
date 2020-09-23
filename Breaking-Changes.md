@@ -1,4 +1,8 @@
 ## 0.12.0
+
+### Card - Object Card Avatar [#1697](https://github.com/SAP/fundamental-styles/pull/1697)
+Update Avatar markup reflecting the latest markup for Avatar
+
 ### SideNavigation - [#1675](https://github.com/SAP/fundamental-styles/pull/1675)
 A11y changes <span> had been changed to <i> and aria-hidden to role="presentation"
 Before:
