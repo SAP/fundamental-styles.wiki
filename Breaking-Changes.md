@@ -1,7 +1,7 @@
 ## 0.12.0
 
 ### Card - Object Card Avatar [#1697](https://github.com/SAP/fundamental-styles/pull/1697)
-Update Avatar markup reflecting the latest markup for Avatar
+Update Avatar markup reflecting the latest markup for Avatar. More info [here](https://github.com/SAP/fundamental-styles/wiki/Breaking-Changes#avatar---1644).
 
 ### Avatar - [#1644](https://github.com/SAP/fundamental-styles/pull/1644)
 move the icon as a separate element
