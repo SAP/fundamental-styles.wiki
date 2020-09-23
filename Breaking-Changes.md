@@ -3,6 +3,20 @@
 ### Card - Object Card Avatar [#1697](https://github.com/SAP/fundamental-styles/pull/1697)
 Update Avatar markup reflecting the latest markup for Avatar
 
+### Avatar - [#1644](https://github.com/SAP/fundamental-styles/pull/1644)
+move the icon as a separate element
+Before:
+```
+<span class="fd-avatar fd-avatar--xs sap-icon--washing-machine" role="presentation"></span>
+```
+
+After:
+```
+<span class="fd-avatar fd-avatar--xs" role="presentation">
+    <i role="presentation" class="fd-avatar__icon sap-icon--washing-machine"></i>
+</span>
+```
+
 ### SideNavigation - [#1675](https://github.com/SAP/fundamental-styles/pull/1675)
 A11y changes <span> had been changed to <i> and aria-hidden to role="presentation"
 Before:
