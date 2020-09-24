@@ -1,5 +1,23 @@
 ## 0.12.0
 
+### Tile - [#1698](https://github.com/SAP/fundamental-styles/pull/1698/files) Icons inside fd-tile__action-close and fd-tile__action-indicator are moved to separated <i> elements with proper roles and sap-icon--* classes
+Before:
+```
+<button aria-label="close button" class="fd-button fd-button--compact fd-button--transparent fd-tile__action-close"></button>
+<button aria-label="indicator button" tabindex="-1" class="fd-button fd-button--compact fd-button--transparent fd-tile__action-indicator"></button>
+```
+
+After:
+```
+<button aria-label="close button" class="fd-button fd-button--compact fd-button--transparent fd-tile__action-close">
+    <i class="sap-icon--decline" role="presentation"></i>
+</button>
+<button aria-label="indicator button" tabindex="-1" class="fd-button fd-button--compact fd-button--transparent fd-tile__action-indicator">
+    <i class="sap-icon--overflow" role="presentation"></i>
+</button>
+```
+
+
 ### Card - Object Card Avatar [#1697](https://github.com/SAP/fundamental-styles/pull/1697)
 Update Avatar markup reflecting the latest markup for Avatar. More info [here](https://github.com/SAP/fundamental-styles/wiki/Breaking-Changes#avatar---1644).
 
