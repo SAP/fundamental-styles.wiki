@@ -31,7 +31,9 @@ After:
     </h3>
 </div>
 ```
-
+- Menu
+Before: `class="fd-message-box__title"`
+After: `class="fd-title fd-title--h5"`
 
 
 
