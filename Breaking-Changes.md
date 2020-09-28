@@ -1,5 +1,41 @@
 ## 0.12.0
 
+### Title - [#1338](https://github.com/SAP/fundamental-styles/pull/1338/files)
+`fd-title` element has been introduced inside:
+- ActionBar:
+Before:
+`<h3 class="fd-action-bar__title">Page Title</h3>`
+
+After:
+```
+<div class="fd-action-bar__title">
+    <h1 class="fd-title fd-title--h3">Page Title</h1>
+</div>
+```
+
+- Dialog: Before: `<h3 class="fd-dialog__title">` After: `<h3 class="fd-title fd-title--h5">`
+- Layout Panel:
+
+Before: 
+```
+<h3 class="fd-layout-panel__title">
+  .fd-layout-panel__title
+</h3>
+```
+
+After:
+```
+<div class="fd-layout-panel__title">
+    <h3 class="fd-title fd-title--h5">
+        .fd-layout-panel__title
+    </h3>
+</div>
+```
+
+
+
+
+
 ### Tile - [#1698](https://github.com/SAP/fundamental-styles/pull/1698/files) Icons inside fd-tile__action-close and fd-tile__action-indicator are moved to separated <i> elements with proper roles and sap-icon--* classes
 Before:
 ```
