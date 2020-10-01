@@ -8,6 +8,7 @@
 * [Visual Testing - Simple and Automated](https://github.com/SAP/fundamental-styles/wiki/Visual-Testing)
 * [Creating New Components](https://github.com/SAP/fundamental-styles/wiki/Creating-a-New-Component)
 * [Versioning and Publishing](https://github.com/SAP/fundamental-styles/wiki/Automation-Processes---Versioning-and-Publishing)
+* [Previous Version Documentation](https://github.com/SAP/fundamental-styles/wiki/Previous-Versions)
 * [Self Contained Styles](https://github.com/SAP/fundamental-styles/wiki/Self-Contained-Styles)
 * [Fonts and Icons FAQ](https://github.com/SAP/fundamental-styles/wiki/Fonts-and-Icons:-FAQs)
 
