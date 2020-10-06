@@ -1,5 +1,8 @@
 ## 0.12.0
 
+### Layout grid - [#1736](https://github.com/SAP/fundamental-styles/pull/1736)
+`fd-col--full` modifier added
+
 ### Title - [#1338](https://github.com/SAP/fundamental-styles/pull/1338/files)
 `fd-title` element has been introduced inside:
 - ActionBar:
