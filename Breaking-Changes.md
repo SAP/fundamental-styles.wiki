@@ -3,6 +3,9 @@
 ### Localization Editor - [#1756](https://github.com/SAP/fundamental-styles/pull/1756)
 Remove component localization editor and classes `fd-localization-editor`, `fd-localization-editor__language`
 
+### Form Select - [#1823](https://github.com/SAP/fundamental-styles/pull/1823)
+Remove component form select and related classes `fd-form-select`
+
 ## 0.12.0
 
 ### Layout grid - [#1736](https://github.com/SAP/fundamental-styles/pull/1736)
