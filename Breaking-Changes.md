@@ -6,6 +6,9 @@ Remove component localization editor and classes `fd-localization-editor`, `fd-l
 ### Form Select - [#1823](https://github.com/SAP/fundamental-styles/pull/1823)
 Remove component form select and related classes `fd-form-select`
 
+### Breadcrumb expand icon - [#1834](https://github.com/SAP/fundamental-styles/pull/1834)
+Breadcrub expand icon requires to `sap-icon--slim-arrow-down` class to add an icon
+
 ## 0.12.0
 
 ### Layout grid - [#1736](https://github.com/SAP/fundamental-styles/pull/1736)
