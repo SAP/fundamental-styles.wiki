@@ -1,7 +1,7 @@
 ## 0.13.0
 
-### Inline Help - 
-Remove component Inline Help - [#1871](https://github.com/SAP/fundamental-styles/pull/1871)
+### Inline Help - [#1871](https://github.com/SAP/fundamental-styles/pull/1871) 
+Remove component Inline Help
 
 ### Localization Editor - [#1756](https://github.com/SAP/fundamental-styles/pull/1756)
 Remove component localization editor and classes `fd-localization-editor`, `fd-localization-editor__language`
