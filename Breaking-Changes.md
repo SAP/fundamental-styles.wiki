@@ -1,3 +1,8 @@
+## 0.14.0
+
+### Form Group - [#1881](https://github.com/SAP/fundamental-styles/pull/1881)
+`fd-form-group__header` and `fd-form-group__header-text` added to give form groups a label.
+
 ## 0.13.0
 
 ### Inline Help - [#1871](https://github.com/SAP/fundamental-styles/pull/1871) 
