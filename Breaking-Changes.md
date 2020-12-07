@@ -1,5 +1,33 @@
 ## 0.14.0
 
+### Message Box - [#1945](https://github.com/SAP/fundamental-styles/pull/1945)
+`.fd-message-box--no-icon` modifier class is removed. Now by default Message Boxes do not have icons.
+
+Semantic icons are added separately: <i class="sap-icon--message-error"></i>
+
+Before:
+```
+<header class="fd-bar fd-bar--header fd-message-box__header">
+    <div class="fd-bar__left">
+        <div class="fd-bar__element">
+             <h2 class="fd-title fd-title--h5">Warning</h2>
+        </div>
+    </div>
+</header>
+```
+
+Now:
+```
+<header class="fd-bar fd-bar--header fd-message-box__header">
+    <div class="fd-bar__left">
+        <div class="fd-bar__element">
+             <i class="sap-icon--message-warning"></i>
+             <h2 class="fd-title fd-title--h5">Warning</h2>
+        </div>
+    </div>
+</header>
+```
+
 ### Form Group - [#1881](https://github.com/SAP/fundamental-styles/pull/1881)
 `fd-form-group__header` and `fd-form-group__header-text` added to give form groups a label.
 
