@@ -1,5 +1,39 @@
 ## 0.14.0
 
+### Switch - [#1949](https://github.com/SAP/fundamental-styles/pull/1949)
+Switch class structure has been changed.
+- On `.fd-switch__label` level should be used `.fd-switch` class
+- On `.fd-switch` level should be used `.fd-switch__control` class
+- On `.fd-switch` level should be used `.fd-switch__control` class
+- Instead of  class should be used `.fd-switch__slider`
+- `.fd-switch__label` and `.fd-switch__wrapper` have been removed
+
+Class structure has been changed
+#### FROM:
+```
+.fd-switch__label
+    .fd-switch__text
+    .fd-switch
+        .fd-switch__input
+        .fd-switch__wrapper
+            .fd-switch__track
+                .fd-switch__icon
+                .fd-switch__handle
+```
+
+#### TO:
+```
+.fd-switch
+    .fd-switch__text
+    .fd-switch__control
+        .fd-switch__input
+        .fd-switch__slider
+            .fd-switch__track
+                .fd-switch__icon
+                .fd-switch__handle
+```
+
+
 ### Message Box - [#1945](https://github.com/SAP/fundamental-styles/pull/1945)
 `.fd-message-box--no-icon` modifier class is removed. Now by default Message Boxes do not have icons.
 
