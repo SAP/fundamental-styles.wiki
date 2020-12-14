@@ -1,6 +1,6 @@
 ## 0.14.0
 ### Layout Grid - [#1970](https://github.com/SAP/fundamental-styles/pull/1970)
-- `no-gap` modifier has been modified to `no-horizontal-gap` and `no-vertical-gap`
+- `no-gap` modifier has been changed to `no-horizontal-gap` and `no-vertical-gap`
 
 
 ### Switch - [#1949](https://github.com/SAP/fundamental-styles/pull/1949)
