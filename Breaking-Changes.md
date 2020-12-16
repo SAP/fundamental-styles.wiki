@@ -6,14 +6,7 @@
 ## 0.14.0
 
 ### Switch - [#1949](https://github.com/SAP/fundamental-styles/pull/1949)
-Switch class structure has been changed.
-- On `.fd-switch__label` level should be used `.fd-switch` class
-- On `.fd-switch` level should be used `.fd-switch__control` class
-- On `.fd-switch` level should be used `.fd-switch__control` class
-- Instead of  class should be used `.fd-switch__slider`
-- `.fd-switch__label` and `.fd-switch__wrapper` have been removed
-
-Class structure has been changed
+Class naming of the Switch component has been changed:
 #### FROM:
 ```
 .fd-switch__label
