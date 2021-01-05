@@ -6,4 +6,7 @@ interactive states on HCW/HCB. Should this border be on all of them, or only in 
 
 ### Generic Tile (Slide Tile)
 Element A - Transparent background layer on tile image. Has `background-color: --sapBlockLayer_Background` which results in #000000 in Quartz Light. It has opacity 0.85
+
 Element B - title and subtitle area. The title (text) has color `--sapTile_TitleTextColor` which results in #32363A. The subtitle has  `--sapTile_TextColor` which results in #6A6D70. The final result in Quartz Light is a dark grey text on black background with 0.85 opacity. 
+
+Text-shadow for HCW looks weird
