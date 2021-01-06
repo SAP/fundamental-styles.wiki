@@ -1,5 +1,10 @@
 ## Sprint 53
 
+###Time
+Spec screenshots indicate that in high contrast, middle row of selected times receive a border (white in this example), but the text specification says these slider items should only receive a border on hover state
+<img width="979" alt="Screen Shot 2021-01-06 at 10 10 20 AM" src="https://user-images.githubusercontent.com/2471874/103798752-62f2bb00-5007-11eb-9819-36085b0df7c6.png">
+
+
 ### Product Switch - 
 interactive states on HCW/HCB. Should this border be on all of them, or only in selection mode - [PR](https://github.com/SAP/fundamental-styles/pull/2014)
 ![image](https://user-images.githubusercontent.com/26483208/103668561-866e2500-4f77-11eb-8e73-ab9f74481859.png)
