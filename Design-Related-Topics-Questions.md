@@ -1,6 +1,6 @@
 ## Sprint 53
 
-###Time
+### Time
 Spec screenshots indicate that in high contrast, middle row of selected times receive a border (white in this example), but the text specification says these slider items should only receive a border on hover state
 <img width="979" alt="Screen Shot 2021-01-06 at 10 10 20 AM" src="https://user-images.githubusercontent.com/2471874/103798752-62f2bb00-5007-11eb-9819-36085b0df7c6.png">
 
