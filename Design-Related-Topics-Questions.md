@@ -6,6 +6,7 @@ Spec screenshots indicate that in high contrast, middle row of selected times re
 
 ### Toolbar
 Spec screenshots for Quartz Dark show the toolbar with info/active has black text - specs do not mention a different text color
+
 <img width="374" alt="Screen Shot 2021-01-06 at 10 57 19 AM" src="https://user-images.githubusercontent.com/2471874/103803548-f333fe80-500d-11eb-968b-4fe96cd09755.png">
 
 ### Product Switch - 
