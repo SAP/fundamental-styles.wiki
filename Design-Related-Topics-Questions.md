@@ -1,5 +1,10 @@
 ## Sprint 53
 
+### Bar (in page?)
+On the Page specs page, under the "Bar Design in Page" section, the "Dark" mode save buttons are styled uniquely. However there is no specification for this on either the button, bar or page specs.
+
+<img width="617" alt="Screen Shot 2021-01-06 at 3 07 02 PM" src="https://user-images.githubusercontent.com/2471874/103824274-d65cf280-5030-11eb-8f8e-10d9a8dfa110.png">
+
 ### Time
 Spec screenshots indicate that in high contrast, middle row of selected times receive a border (white in this example), but the text specification says these slider items should only receive a border on hover state
 <img width="979" alt="Screen Shot 2021-01-06 at 10 10 20 AM" src="https://user-images.githubusercontent.com/2471874/103798752-62f2bb00-5007-11eb-9819-36085b0df7c6.png">
