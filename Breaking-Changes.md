@@ -3,6 +3,23 @@
 ### Layout Grid - [#1970](https://github.com/SAP/fundamental-styles/pull/1970)
 - `no-gap` modifier has been changed to `no-horizontal-gap` and `no-vertical-gap`
 
+### Update semantic icons in Object Status and Object List and remove the icon for neutral status - [#2062](https://github.com/SAP/fundamental-styles/pull/2062)
+
+#### Before
+```
+  <span class="fd-object-status">
+        <i class="fd-object-status__icon sap-icon--to-be-reviewed" role="presentation"></i>
+        <span class="fd-object-status__text">Neutral</span>
+  </span>
+```
+
+#### After
+```
+  <span class="fd-object-status">
+        <span class="fd-object-status__text">Neutral</span>
+  </span>
+```
+
 ## 0.14.0
 
 ### Switch - [#1949](https://github.com/SAP/fundamental-styles/pull/1949)
