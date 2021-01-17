@@ -1,5 +1,7 @@
 ## 0.15.0
 
+### Bar - #2064
+
 ### Layout Grid - [#1970](https://github.com/SAP/fundamental-styles/pull/1970)
 - `no-gap` modifier has been changed to `no-horizontal-gap` and `no-vertical-gap`
 
