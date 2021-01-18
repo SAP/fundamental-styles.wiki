@@ -1,6 +1,38 @@
 ## 0.15.0
 
-### Bar - #2064
+### Bar - [#2064](https://github.com/SAP/fundamental-styles/pull/2064)
+
+- use compact buttons in compact bars
+
+#### Before
+
+```
+<div class="fd-bar">
+  <div class="fd-bar__left">
+    <div class="fd-bar__element">
+      <button aria-label="button" class="fd-button fd-button--transparent">
+        <i class="sap-icon--navigation-left-arrow"></i>
+      </button>
+    </div>
+...
+  </div>
+</div>
+```
+
+#### After
+
+```
+<div class="fd-bar">
+  <div class="fd-bar__left">
+    <div class="fd-bar__element">
+      <button aria-label="button" class="fd-button fd-button--transparent fd-button--compact">
+        <i class="sap-icon--navigation-left-arrow"></i>
+      </button>
+    </div>
+...
+  </div>
+</div>
+```
 
 ### Layout Grid - [#1970](https://github.com/SAP/fundamental-styles/pull/1970)
 - `no-gap` modifier has been changed to `no-horizontal-gap` and `no-vertical-gap`
