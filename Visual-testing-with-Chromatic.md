@@ -3,7 +3,7 @@ fundamental-styles uses [Chromatic by Storybook](https://www.chromatic.com) to
 * catch snapshot differences and require approval from maintainers for the changes, before merging PRs
 
 The image snapshots are taken and compared on the Chromatic cloud so that there are no platform inconsistencies related to OS or display drivers. This process is triggered as a [workflow action](https://github.com/SAP/fundamental-styles/actions?query=workflow%3AChromatic) when you push new commits to your branch.
-The comparison will be created only if your last commit has a message `[ci visual]`
+The comparison will be created only if your last commit has a message `[ci visual]`. It is done to avoid the task being executed after each commit of the PR.
 
 You may also trigger this process locally, like so:
 ```
