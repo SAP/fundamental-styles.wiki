@@ -1,3 +1,20 @@
+## 0.15.1
+### List
+change in the markup for List Group Header, now the text is wrapped in a span with `fd-list__title` class.
+
+Before:
+```
+<li role="listitem" class="fd-list__group-header">
+    Group header 1
+</li>
+```
+Now:
+```
+<li role="listitem" class="fd-list__group-header">
+    <span class="fd-list__title">Group header 1</span>
+ </li>
+```
+
 ## 0.15.0
 
 ### Bar - [#2064](https://github.com/SAP/fundamental-styles/pull/2064)
