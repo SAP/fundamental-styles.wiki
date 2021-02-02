@@ -1,6 +1,7 @@
 ## 0.15.1
 ### List
 change in the markup for List Group Header, now the text is wrapped in a span with `fd-list__title` class.
+Affected components: combobox-input, standard list, multi combobox, multi input, select
 
 Before:
 ```
