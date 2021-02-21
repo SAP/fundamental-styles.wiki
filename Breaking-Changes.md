@@ -1,6 +1,6 @@
 ## 0.17.0
 
-### Responsive Table - Navigation Icon
+### Responsive Table - Navigation Icon [#2157](https://github.com/SAP/fundamental-styles/pull/2157)
 
 Before:
 
