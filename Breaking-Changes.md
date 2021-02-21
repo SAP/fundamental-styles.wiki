@@ -1,4 +1,47 @@
+## 0.17.0
+
+### Table - Navigation Icon
+
+Before:
+
+```
+<table class="fd-table">
+  <thead class="fd-table__header">
+...
+  </thead>
+  <tbody class="fd-table__body">
+    <tr class="fd-table__row">
+...
+      <td class="fd-table__cell fd-table__cell--fit-content">
+        <button aria-label="navigation" class="fd-button fd-button--transparent">
+          <i class="sap-icon--navigation-right-arrow"></i>
+        </button>
+      </td>
+    </tr>
+```
+
+After:
+
+```
+<table class="fd-table">
+  <thead class="fd-table__header">
+...
+  </thead>
+  <tbody class="fd-table__body">
+    <tr class="fd-table__row">
+...
+      <td class="fd-table__cell fd-table__cell--fit-content fd-table__cell--no-padding">
+        <i class="fd-table__icon fd-table__icon--navigation sap-icon--slim-arrow-right" role="presentation"></i>
+      </td>
+    </tr>
+```
+
+
+
+## 0.16.0
+
 ## 0.15.1
+
 ### List
 change in the markup for List Group Header, now the text is wrapped in a span with `fd-list__title` class.
 Affected components: combobox-input, standard list, multi combobox, multi input, select
