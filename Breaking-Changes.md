@@ -1,6 +1,6 @@
 ## 0.17.0
 
-### Table - Navigation Icon
+### Responsive Table - Navigation Icon
 
 Before:
 
