@@ -1,6 +1,6 @@
 ## 0.17.0
 
-#### Avatar - remove `aria-label` [#2169](https://github.com/SAP/fundamental-styles/pull/2169)
+#### Avatar - remove `aria-label` [#2169](https://github.com/SAP/fundamental-styles/pull/2169) - [more info](https://dequeuniversity.com/rules/axe/4.1/aria-toggle-field-name?application=axeAPI)
 
 Before:
 ```
