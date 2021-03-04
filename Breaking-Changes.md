@@ -1,5 +1,27 @@
 ## 0.17.0
 
+#### Avatar - remove `aria-label` [#2169](https://github.com/SAP/fundamental-styles/pull/2169)
+
+Before:
+```
+<span aria-label="John Doe"
+      class="fd-avatar fd-avatar--m fd-avatar--circle fd-avatar--border fd-avatar--thumbnail"
+      role="presentation"
+      style="background-image: url('/assets/images/avatars/1.svg')"
+...
+```
+
+After:
+```
+<span class="fd-avatar fd-avatar--m fd-avatar--circle fd-avatar--border fd-avatar--thumbnail"
+      role="presentation"
+      style="background-image: url('/assets/images/avatars/1.svg')"
+...
+```
+
+#### Generic Tile - profile image - remove `aria-label` [#2169](https://github.com/SAP/fundamental-styles/pull/2169)
+#### popover - remove `aria-label` [#2169](https://github.com/SAP/fundamental-styles/pull/2169)
+
 ### Responsive Table - Navigation Icon [#2157](https://github.com/SAP/fundamental-styles/pull/2157)
 
 Before:
