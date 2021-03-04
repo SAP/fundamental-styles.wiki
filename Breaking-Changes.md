@@ -19,8 +19,48 @@ After:
 ...
 ```
 
-#### Generic Tile - profile image - remove `aria-label` [#2169](https://github.com/SAP/fundamental-styles/pull/2169)
-#### popover - remove `aria-label` [#2169](https://github.com/SAP/fundamental-styles/pull/2169)
+#### Generic Tile - profile image - remove `aria-label` [#2169](https://github.com/SAP/fundamental-styles/pull/2169) - [more info](https://dequeuniversity.com/rules/axe/4.1/presentation-role-conflict?application=axeAPI)
+
+Before:
+```
+<span aria-label="Profile Image"
+      class="fd-tile__profile-img"
+      role="presentation"
+      style="background-image: url('assets/images/avatars/profile_image.png')"
+...
+```
+
+After:
+```
+<span class="fd-tile__profile-img"
+      role="presentation"
+      style="background-image: url('assets/images/avatars/profile_image.png')"
+...
+```
+
+#### popover - body - add `aria-label` [#2169](https://github.com/SAP/fundamental-styles/pull/2169) - [more info](https://dequeuniversity.com/rules/axe/4.1/aria-dialog-name?application=axeAPI)
+
+Before:
+```
+<section aria-hidden="false"
+         class="fd-popover__body fd-popover__body--no-arrow"
+         id="popoverHSF3"
+         role="dialog">
+         <header class="fd-popover__body-header">
+...
+```
+
+After:
+```
+<section aria-hidden="false"
+         aria-label="Popover Content"
+         class="fd-popover__body fd-popover__body--no-arrow"
+         id="popoverHSF3"
+         role="dialog">
+         <header class="fd-popover__body-header">
+...
+```
+
 
 ### Responsive Table - Navigation Icon [#2157](https://github.com/SAP/fundamental-styles/pull/2157)
 
