@@ -20,7 +20,7 @@ After:
 ...
 ```
 
-#### Generic Tile - profile image - remove `aria-label` [#2169](https://github.com/SAP/fundamental-styles/pull/2169) - [more info](https://dequeuniversity.com/rules/axe/4.1/presentation-role-conflict?application=axeAPI)
+#### Generic Tile - profile image - change `role` from `presentation` to `img` [#2169](https://github.com/SAP/fundamental-styles/pull/2169) - [more info](https://dequeuniversity.com/rules/axe/4.1/presentation-role-conflict?application=axeAPI)
 
 Before:
 ```
@@ -33,8 +33,9 @@ Before:
 
 After:
 ```
-<span class="fd-tile__profile-img"
-      role="presentation"
+<span aria-label="Profile Image"
+      class="fd-tile__profile-img"
+      role="img"
       style="background-image: url('assets/images/avatars/profile_image.png')"
 ...
 ```
