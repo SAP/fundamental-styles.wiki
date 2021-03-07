@@ -1,6 +1,6 @@
 ## 0.17.0
 
-#### Avatar - remove `aria-label` [#2169](https://github.com/SAP/fundamental-styles/pull/2169) - [more info](https://dequeuniversity.com/rules/axe/4.1/presentation-role-conflict?application=axeAPI)
+#### Avatar - change `role` from `presentation` to `img` [#2169](https://github.com/SAP/fundamental-styles/pull/2169) - [more info](https://dequeuniversity.com/rules/axe/4.1/presentation-role-conflict?application=axeAPI)
 
 Before:
 ```
@@ -13,8 +13,9 @@ Before:
 
 After:
 ```
-<span class="fd-avatar fd-avatar--m fd-avatar--circle fd-avatar--border fd-avatar--thumbnail"
-      role="presentation"
+<span aria-label="John Doe"
+      class="fd-avatar fd-avatar--m fd-avatar--circle fd-avatar--border fd-avatar--thumbnail"
+      role="img"
       style="background-image: url('/assets/images/avatars/1.svg')"
 ...
 ```
