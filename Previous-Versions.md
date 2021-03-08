@@ -5,7 +5,7 @@ Links to the documentation for previous versions of fundamental-styles.
 
 [0.15.0](https://6008fb92ed3e9800075ccebf--fundamental-styles.netlify.app/)
 
-[0.14.0]https://5faeed7b83c6e80007c04169--fundamental-styles.netlify.app/)
+[0.14.0](https://5faeed7b83c6e80007c04169--fundamental-styles.netlify.app/)
 
 [0.13.0](https://5fd8e4fa3ae9310007a50a95--fundamental-styles.netlify.app/)
 
