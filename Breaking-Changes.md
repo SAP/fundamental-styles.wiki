@@ -64,6 +64,10 @@ After:
 ```
 
 
+### Responsive Table - new modifier [#2192](https://github.com/SAP/fundamental-styles/pull/2192)
+- Now it's needed to add `fd-table--responsive` to all responsive tables.
+
+
 ### Responsive Table - Navigation Icon [#2157](https://github.com/SAP/fundamental-styles/pull/2157)
 
 Before:
