@@ -1,5 +1,33 @@
 ## 0.17.0
 
+### Status Indicator - change BEM structure [#2204](https://github.com/SAP/fundamental-styles/pull/2204)
+
+change class names from `fd-status-indicator-lg-text `to `fd-status-indicator__label--lg`
+adding common status class for cs
+Removed: `fd-status-indicator-critcal-text ` removed and used single status css class `fd-status-indicator-critical`
+renamed class from fd-status-indicator--htext  to `fd-status-indicator--horizontal-label`
+
+Before:
+
+```
+<div class="fd-status-indicator fd-status-indicator--critical">
+    <span class="fd-status-indicator--lg__text fd-status-indicator--positive__text">100%</span>
+    <svg class="fd-status-indicator--lg--text" ...>....
+....
+</div>
+...
+```
+After:
+```
+<div class="fd-status-indicator fd-status-indicator--critical fd-status-indicator--lg">
+    <span class=" fd-status-indicator__label--md">100%</span>
+    <svg class="fd-status-indicator__svg" ...>....
+....
+</div>
+
+...
+```
+
 #### Avatar - change `role` from `presentation` to `img` [#2169](https://github.com/SAP/fundamental-styles/pull/2169) - [more info](https://dequeuniversity.com/rules/axe/4.1/presentation-role-conflict?application=axeAPI)
 
 Before:
