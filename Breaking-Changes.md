@@ -34,7 +34,7 @@ After:
 </div>
 ```
 
-#### Avatar Group – changed structure of uses Avatar component
+#### Avatar Group – changed structure of uses Avatar component [#2261](https://github.com/SAP/fundamental-styles/pull/2261)
 `role` changed to `img`, added `alt` and `title` instead of `aria-label`.
 
 Before:
