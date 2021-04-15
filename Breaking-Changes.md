@@ -1,3 +1,60 @@
+## 0.18.0
+
+#### Avatar Group – new class for popover control [#2261](https://github.com/SAP/fundamental-styles/pull/2261)
+Added `.fd-avatar-group__popover-control` class to `.fd-popover__control`.
+
+Before:
+```
+<div class="fd-popover__control">
+    <div class="fd-avatar-group fd-avatar-group--group-type fd-avatar-group--m" 
+         role="button" 
+         tabindex="0" 
+         aria-haspopup="true" 
+         aria-expanded="false" 
+         aria-label="Has popup type dialog Conjoined avatars, 6 avatars displayed, 8 avatars hidden, activate for complete list" 
+         onclick="onPopoverClick('popover_avatar-group_tztuj');">
+        <!-- Avatar group items and more button template here -->
+    </div>
+</div>
+```
+
+After:
+
+```
+<div class="fd-popover__control fd-avatar-group__popover-control"
+     role="button"
+     tabindex="0"
+     aria-haspopup="true"
+     aria-expanded="false"
+     aria-label="Has popup type dialog Conjoined avatars, 6 avatars displayed, 8 avatars hidden, activate for complete list"
+     onclick="onPopoverClick('popover_avatar-group_tztuj');">
+    <div class="fd-avatar-group fd-avatar-group--group-type fd-avatar-group--m">
+        <!-- Avatar group items and more button template here -->
+    </div>
+</div>
+```
+
+#### Avatar Group – changed structure of uses Avatar component
+`role` changed to `img`, added `alt` and `title` instead of `aria-label`.
+
+Before:
+```
+<div class="fd-avatar-group__item">
+    <span class="fd-avatar fd-avatar--m fd-avatar--circle fd-avatar--border" aria-label="John Carter">
+        <i class="fd-avatar__icon sap-icon--account" role="presentation"></i>
+    </span>
+</div>
+```
+
+After:
+```
+<div class="fd-avatar-group__item">
+    <span class="fd-avatar fd-avatar--m fd-avatar--circle fd-avatar--border" role="img" alt="John Carter" title="John Carter">
+        <i class="fd-avatar__icon sap-icon--account" role="presentation"></i>
+    </span>
+</div>
+```
+
 ## 0.17.0
 
 ### Status Indicator - change BEM structure [#2204](https://github.com/SAP/fundamental-styles/pull/2204)
