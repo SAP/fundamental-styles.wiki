@@ -1,5 +1,9 @@
 ## 0.18.0
 
+#### Notifications [#2272](https://github.com/SAP/fundamental-styles/pull/2272)
+
+- removed classes: fd-notification__actions--dismiss, fd-notification--tabs and fd-notification__actions--popover
+
 #### Avatar Group – new class for popover control [#2261](https://github.com/SAP/fundamental-styles/pull/2261)
 Added `.fd-avatar-group__popover-control` class to `.fd-popover__control`.
 
