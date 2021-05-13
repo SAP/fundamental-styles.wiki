@@ -1,3 +1,33 @@
+## 0.19.0
+
+#### Radio Buttons [#2332](https://github.com/SAP/fundamental-styles/pull/2332)
+
+- fixed VoiceOver broken outline for radio buttons
+
+Before:
+
+```
+<div class="fd-form-item">
+    <input type="radio" class="fd-radio" id="pDidh761" name="radio1" checked>
+    <label class="fd-radio__label" for="pDidh761">
+        Field label
+    </label>
+</div>
+```
+
+After:
+
+```
+<div class="fd-form-item">
+    <div class="fd-radio__wrapper">
+        <input type="radio" class="fd-radio" id="pDidh761" name="radio1" checked>
+        <label class="fd-radio__label" for="pDidh761">
+            Field label
+        </label>
+    </div>
+</div>
+```
+
 ## 0.18.0
 
 #### Notifications [#2272](https://github.com/SAP/fundamental-styles/pull/2272)
