@@ -1,5 +1,21 @@
 ## 0.19.0
 
+#### Status Indicator [#2367](https://github.com/SAP/fundamental-styles/pull/2367)
+
+- fixed extra margin on the status indicator label.
+
+Before:
+
+```
+<span class="fd-status-indicator__label fd-status-indicator__label--lg">100%</span>
+```
+
+After:
+
+```
+<span class="fd-status-indicator__label fd-status-indicator__label--lg fd-status-indicator__label--right">100%</span>
+```
+
 #### Radio Buttons [#2332](https://github.com/SAP/fundamental-styles/pull/2332)
 
 - fixed VoiceOver broken outline for radio buttons
