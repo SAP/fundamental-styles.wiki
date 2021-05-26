@@ -1,5 +1,21 @@
 ## 0.19.0
 
+#### Table [#2384](https://github.com/SAP/fundamental-styles/pull/2384)
+
+- To have special border after last fixed (freeze) column applying `fd-table__cell--fixed-last` class is required. 
+
+Before:
+
+```
+<th class="fd-table__cell fd-table__cell--fixed" scope="row">Row header</th>
+```
+
+After:
+
+```
+<th class="fd-table__cell fd-table__cell--fixed fd-table__cell--fixed-last" scope="row">Row header</th>
+```
+
 #### Status Indicator [#2367](https://github.com/SAP/fundamental-styles/pull/2367)
 
 - fixed extra margin on the status indicator label.
