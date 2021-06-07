@@ -7,7 +7,7 @@
 Before:
 
 ```
-<div class="fd-row" class="fd-row">
+<div class="fd-row">
 ```
 After:
 ```
