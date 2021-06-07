@@ -2,16 +2,15 @@
 
 #### Form Grid [#2371](https://github.com/SAP/fundamental-styles/pull/2371)
 
-- To have even alignment of elements in a form add `fd-row--top` class in from grid div. 
+- Added a new modifier classes to fd-row to achieve even alignment of its elements:`fd-row--top` in a form. 
 
 Before:
-
 ```
 <div class="fd-row">
 ```
 After:
 ```
-<div class="fd-row" class="fd-row fd-row--top">
+<div class="fd-row fd-row--top">
 ```
 
 #### Table [#2384](https://github.com/SAP/fundamental-styles/pull/2384)
