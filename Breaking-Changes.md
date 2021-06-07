@@ -2,30 +2,17 @@
 
 #### Form Grid [#2371](https://github.com/SAP/fundamental-styles/pull/2371)
 
-- To have horizontal alignment of labels with its elements add `fd-form-label--horizontal` class and in compact mode add `fd-form-label--compact` class in from grid. 
+- To have even alignment of elements in a form add `fd-row--top` class in from grid div. 
 
 Before:
 
-Horizontal alignment:
 ```
-<label class="fd-form-label" for="input-2-name">Name:</label>
+<div class="fd-row" class="fd-row">
 ```
-Horizontal alignment in compact mode:
-```
-<label class="fd-form-label" for="input-2-name">Name:</label>
-```
-
 After:
-
-Horizontal alignment:
 ```
-<label class="fd-form-label fd-form-label--horizontal" for="input-2-name">Name:</label>
+<div class="fd-row" class="fd-row fd-row--top">
 ```
-Horizontal alignment in compact mode:
-```
-<label class="fd-form-label fd-form-label--compact" for="input-2-name">Name:</label>
-```
-
 
 #### Table [#2384](https://github.com/SAP/fundamental-styles/pull/2384)
 
