@@ -2,7 +2,7 @@
 
 #### Form Grid [#2371](https://github.com/SAP/fundamental-styles/pull/2371)
 
-- Added a new modifier classes to fd-row to achieve even alignment of its elements:`fd-row--top` in a form. 
+- Added a new modifier class to fd-row to achieve even alignment of its elements:`fd-row--top` in a form. 
 
 Before:
 ```
