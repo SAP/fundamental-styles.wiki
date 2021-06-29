@@ -4,11 +4,13 @@ Fundamental Library Styles support many commonly used browsers:
 * Google Chrome - latest version
 * Mozilla Firefox - latest version
 * Microsoft Edge Chromium - latest version
-* Microsoft Internet Explorer 11
+* _**Microsoft Internet Explorer 11**_*
 
 For browsers not listed above proper behaviour of the components may be good but is not guaranteed.
-Between now and end of 2020 we will fix IE11 issues if:
+Between now and mid of 2021 we will fix IE11 issues if:
 - they block major functionality
 - they are big accessibility issues
 
 After 2020, we will not be fixing these bugs unless there is a high priority partner escalation that will cause a legal problem.
+
+* _**Internet Explorer 11**_ has been around since 2013. Our goal has been to support each of the browsers equally with great effort and desire. However the modern web progressed quite a lot since the IEx inception. Modern browsers offer quite exciting features. We would love to  move forward. That's why we decided to prioritize stability over new features for IE11. Our last officially fully support version will be `0.19`. After that we will deprecate IE11 support. Most probably most of the new features will be ok in IE11 but not guaranteed.
