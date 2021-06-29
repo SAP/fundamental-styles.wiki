@@ -12,18 +12,6 @@
      * `grid: "autoplace"`
      * `browsers: ["last 2 versions", "IE 11"]` or add `.browserslistrc`
 
-## Current Handling
-https://github.com/SAP/fundamental/blob/master/scss/all-ie11.scss#L2
-https://github.com/SAP/fundamental/blob/master/scss/components/popover.scss#L45
-```
- @if $fd-support-css-var-fallback {
-    box-shadow: 0 5px 20px 0 fd-color("neutral", 3), 0 2px 8px 0 fd-color("neutral", 2);
- }
- box-shadow: 0 5px 20px 0 var(--fd-color-neutral-3), 0 2px 8px 0 var(--fd-color-neutral-2);
-```
-
-results in `fiori-fundamentals.css` and `fiori-fundamentals-ie11.css`
-
 ## Changes Needed
 
 
@@ -61,10 +49,3 @@ results in `fiori-fundamentals.css` and `fiori-fundamentals-ie11.css`
    * many missing colors need to be updated: 
    * change `npm run style:compile` command, use node-sass inside of postcss as plugin _after_ some things are done
    * run `customscript.js` through babel, or rewrite to ES5
-
-
-### Jekyll: handling IE11
-* find libraries for browser detection
-* for now- replacing with ie11 fundamental-css
-### How to advise consumers to handle IE11
-
