@@ -1,6 +1,6 @@
 ## 0.19.0
 
-#### Form Grid [#2480](https://github.com/SAP/fundamental-styles/pull/2480)
+#### Bar [#2480](https://github.com/SAP/fundamental-styles/pull/2480)
 
 - Added modifier class `fd-bar__element--title` class to bar component when title is placed as first element to add 0.5rem padding to it as per visual core.
 
