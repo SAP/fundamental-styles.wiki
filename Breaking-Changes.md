@@ -1,5 +1,19 @@
 ## 0.19.0
 
+#### Form Grid [#2480](https://github.com/SAP/fundamental-styles/pull/2480)
+
+- Added modifier class `fd-bar__element--title` class to bar component when title is placed as first element to add 0.5rem padding to it as per visual core.
+
+Before:
+```
+  <span aria-label="text">TEXT</span>
+```
+After:
+```
+  <span class="fd-bar__element fd-bar__element--title" aria-label="text">TEXT</span>
+```
+
+
 #### Form Grid [#2371](https://github.com/SAP/fundamental-styles/pull/2371)
 
 - Added a new modifier class to fd-row to achieve even alignment of its elements:`fd-row--top` in a form. 
