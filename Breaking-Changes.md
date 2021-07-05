@@ -23,7 +23,7 @@ Before:
 ```
 After:
 ```
-  <span class="fd-bar__element fd-bar__element--title" aria-label="text">TEXT</span>
+  <span class="fd-bar__element--title" aria-label="text">TEXT</span>
 ```
 
 
