@@ -1,5 +1,18 @@
 ## 0.19.0
 
+#### Slider [#2504](https://github.com/SAP/fundamental-styles/pull/2504)
+
+- Added modifier class `fd-slider--lg` class to slider component to prevent the slider-handle from getting out of the slider container.
+
+Before:
+```
+  <div class="fd-slider">
+```
+After:
+```
+  <div class="fd-slider fd-slider--lg">
+```
+
 #### Bar [#2480](https://github.com/SAP/fundamental-styles/pull/2480)
 
 - Added modifier class `fd-bar__element--title` class to bar component when title is placed as first element to add 0.5rem padding to it as per visual core.
