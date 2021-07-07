@@ -12,7 +12,7 @@ Before:
 After:
 ```
   <div class="fd-bar__element fd-bar__element--title">
-            <span aria-label="text">TEXT</span>
+  <span aria-label="text">TEXT</span>
   </div>
 ```
 
