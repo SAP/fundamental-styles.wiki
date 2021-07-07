@@ -1,4 +1,20 @@
 ## 0.19.0
+#### Bar [#2540](https://github.com/SAP/fundamental-styles/pull/2540)
+
+- Added modifier class `fd-bar__element--title` class to bar component when title is placed as first element to add 0.5rem padding to it as per visual core.
+
+Before:
+```
+<div class="fd-bar__element">  
+<span class="fd-bar__element--title" aria-label="text">TEXT</span>
+</div>
+```
+After:
+```
+  <div class="fd-bar__element fd-bar__element--title">
+            <span aria-label="text">TEXT</span>
+  </div>
+```
 
 #### Slider [#2504](https://github.com/SAP/fundamental-styles/pull/2504)
 
