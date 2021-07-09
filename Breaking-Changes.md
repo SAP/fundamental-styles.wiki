@@ -6,7 +6,7 @@
 Before:
 ```
 <div class="fd-bar__element">  
-<span class="fd-bar__element--title" aria-label="text">TEXT</span>
+<h4 class="fd-title" aria-label="text">TEXT</h4>
 </div>
 ```
 After:
