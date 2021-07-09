@@ -12,7 +12,7 @@ Before:
 After:
 ```
   <div class="fd-bar__element fd-bar__element--title">
-  <span aria-label="text">TEXT</span>
+  <h4 class="fd-title" aria-label="text">TEXT</h4>
   </div>
 ```
 
@@ -28,20 +28,6 @@ After:
 ```
   <div class="fd-slider fd-slider--lg">
 ```
-
-#### Bar [#2480](https://github.com/SAP/fundamental-styles/pull/2480)
-
-- Added modifier class `fd-bar__element--title` class to bar component when title is placed as first element to add 0.5rem padding to it as per visual core.
-
-Before:
-```
-  <span aria-label="text">TEXT</span>
-```
-After:
-```
-  <span class="fd-bar__element--title" aria-label="text">TEXT</span>
-```
-
 
 #### Form Grid [#2371](https://github.com/SAP/fundamental-styles/pull/2371)
 
