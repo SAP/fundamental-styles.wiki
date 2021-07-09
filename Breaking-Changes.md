@@ -1,7 +1,28 @@
 ## 0.19.0
+
+#### Table [#2549](https://github.com/SAP/fundamental-styles/pull/2549)
+
+- Adding modifier classes `fd-table__checkbox` and `fd-table__checkbox-label` to the checkboxes inside the table is required to have appropriate styles.
+
+Before:
+```
+  <td class="fd-table__cell fd-table__cell--checkbox">
+    <input aria-label="checkbox" type="checkbox" class="fd-checkbox fd-checkbox--compact" id="Ai4HF611">
+    <label class="fd-checkbox__label" for="Ai4HF611"></label>
+  </td>
+```
+
+After:
+```
+  <td class="fd-table__cell fd-table__cell--checkbox">
+    <input aria-label="checkbox" type="checkbox" class="fd-checkbox fd-checkbox--compact fd-table__checkbox" id="Ai4HF611">
+    <label class="fd-checkbox__label fd-table__checkbox-label" for="Ai4HF611"></label>
+  </td>
+```
+
 #### Slider [#2504](https://github.com/SAP/fundamental-styles/pull/2504)
 
-- Added modifier class `fd-slider--lg` class to slider component to prevent the slider-handle from getting out of the slider container.
+- Added modifier class `fd-slider--lg` to slider component to prevent the slider-handle from getting out of the slider container.
 
 Before:
 ```
