@@ -2,7 +2,7 @@
 
 #### Table [#2549](https://github.com/SAP/fundamental-styles/pull/2549)
 
-- Adding modifier classes `fd-table__checkbox` and `fd-table__checkbox-label` to the checkboxes inside the table is required to have appropriate styles.
+- From now adding modifier classes `fd-table__checkbox` and `fd-table__checkbox-label` to the checkboxes inside the table is required to have appropriate styles.
 
 Before:
 ```
