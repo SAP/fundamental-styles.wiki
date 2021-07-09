@@ -1,21 +1,4 @@
 ## 0.19.0
-#### Bar [#2540](https://github.com/SAP/fundamental-styles/pull/2540)
-
-- Added modifier class `fd-bar__element--title` class to bar component when title is placed as first element to add 0.5rem padding to it as per visual core.
-
-Before:
-```
-<div class="fd-bar__element">  
-<h4 class="fd-title" aria-label="text">TEXT</h4>
-</div>
-```
-After:
-```
-  <div class="fd-bar__element fd-bar__element--title">
-  <h4 class="fd-title" aria-label="text">TEXT</h4>
-  </div>
-```
-
 #### Slider [#2504](https://github.com/SAP/fundamental-styles/pull/2504)
 
 - Added modifier class `fd-slider--lg` class to slider component to prevent the slider-handle from getting out of the slider container.
@@ -28,6 +11,23 @@ After:
 ```
   <div class="fd-slider fd-slider--lg">
 ```
+#### Bar [#2480](https://github.com/SAP/fundamental-styles/pull/2480)
+
+- Added modifier class `fd-bar__element--title` class to bar component when title is placed as first element to add 0.5rem padding to it as per visual core.
+
+Before:
+```
+<div class="fd-bar__element">  
+<h6 class="fd-title fd-title--h6" aria-label="text">TEXT</h6>
+</div>
+```
+After:
+```
+<div class="fd-bar__element fd-bar__element--title">
+<h6 class="fd-title fd-title--h6" aria-label="text">TEXT</h6>
+</div>
+```
+
 
 #### Form Grid [#2371](https://github.com/SAP/fundamental-styles/pull/2371)
 
