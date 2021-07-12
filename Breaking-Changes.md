@@ -1,5 +1,22 @@
 ## 0.19.0
 
+### Grid list [#2525](https://github.com/SAP/fundamental-styles/pull/2525)
+- For correct direction of navigation button in Rtl mode, we need to add modifier class `fd-grid-list__btn-navigation`.
+
+Before:
+```
+<button class="fd-button fd-button--compact fd-button--transparent" aria-label="Navigation">
+    <i class="sap-icon--navigation-right-arrow"></i>
+</button>
+```
+
+After:
+```
+<button class="fd-button fd-button--compact fd-button--transparent fd-grid-list__btn-navigation" aria-label="Navigation">
+    <i class="sap-icon--navigation-right-arrow"></i>
+</button>
+```
+
 #### Table [#2549](https://github.com/SAP/fundamental-styles/pull/2549)
 
 - From now adding modifier classes `fd-table__checkbox` and `fd-table__checkbox-label` to the checkboxes inside the table is required to have appropriate styles.
