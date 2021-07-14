@@ -1,7 +1,7 @@
 ## 0.19.0
 
 #### Grid list [#2525](https://github.com/SAP/fundamental-styles/pull/2525)
-- For correct direction of navigation button in Rtl mode, we need to add modifier class `fd-grid-list__btn-navigation`.
+- Added a modifier class `fd-grid-list__btn-navigation` to the navigation button to support RTL.
 
 Before:
 ```
