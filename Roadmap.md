@@ -22,3 +22,5 @@
 * Tree/Table
 * Tool Header
 * Object Page #2120
+* Message View #1376
+* Message Popover #1375
