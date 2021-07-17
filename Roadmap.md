@@ -7,6 +7,7 @@
 
 ## Features
 * helpers
+* research and offer Adaptive Card package support
 
 ## Components
 * Timeline
