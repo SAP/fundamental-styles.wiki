@@ -1,4 +1,4 @@
-## migrate to storybook 6.4
+## Migrate to storybook 6.4
 
 ## Accessibility
 - support
@@ -30,3 +30,8 @@
 * Object Page #2120
 * Message View #1376
 * Message Popover #1375
+
+## Chart Support
+- explore libraries (e.g. Highcharts)
+- offer styles package for theming support
+- TODO NGX
