@@ -1,9 +1,13 @@
 ## migrate to storybook 6.4
+
 ## IE
 * support
 * communication
 * testing
+
 ## Features
+* helpers
+
 ## Components
 * Timeline
 * Upload Collection
