@@ -21,9 +21,9 @@
 
 ## Components
 * CSS Grid #2416
-* Timeline
-* Upload Collection
-* Micro Process Flow
+* Timeline #2575
+* Upload Collection #2578
+* Micro Process Flow #2438
 * Responsive Splitter
 * Pagination (follow up)
 * Smart Filter Bar
@@ -40,6 +40,7 @@
 * Object Page #2120
 * Color Palette and Picker
 * Planning Calendar
+* Progress Indicator #2440
 
 ## Chart Support
 - explore libraries (e.g. Highcharts)
