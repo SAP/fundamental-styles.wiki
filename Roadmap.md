@@ -1,5 +1,10 @@
 ## migrate to storybook 6.4
 
+## Accessibility
+- support
+- testing
+- evaluation
+
 ## IE
 * support
 * communication
