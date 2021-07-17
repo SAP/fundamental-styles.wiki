@@ -11,8 +11,11 @@
 * testing
 
 ## Features
-* helpers
+* helpers (e.g. tailwind support)
 * research and offer Adaptive Card package support
+* custom theme support
+* custom styling support
+* CSS Modules next steps
 
 ## Components
 * Timeline
@@ -35,3 +38,8 @@
 - explore libraries (e.g. Highcharts)
 - offer styles package for theming support
 - TODO NGX
+
+## Communication
+ - blogging (Getting started, theming, ...
+ - TODO NGX (Forms, RTL, Theming, Wizard)
+ - Breaking changes - migration guide, review the wiki docs
