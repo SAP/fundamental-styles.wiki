@@ -12,6 +12,7 @@
 
 ## Features
 * helpers (e.g. tailwind support)
+* provide media queries, modifier classes, helper classes
 * research and offer Adaptive Card package support
 * custom theme support
 * custom styling support
@@ -19,13 +20,14 @@
 * review the tags on each component doc page
 
 ## Components
+* CSS Grid #2416
 * Timeline
 * Upload Collection
 * Micro Process Flow
 * Responsive Splitter
 * Pagination (follow up)
 * Smart Filter Bar
-* Variant Management
+* Variant Management #2175
 * Dynamic Date Range
 * Smart Filter Dialog
 * Smart Filter
@@ -34,6 +36,10 @@
 * Object Page #2120
 * Message View #1376
 * Message Popover #1375
+* Message and Status Icons #1993
+* Object Page #2120
+* Color Palette and Picker
+* Planning Calendar
 
 ## Chart Support
 - explore libraries (e.g. Highcharts)
