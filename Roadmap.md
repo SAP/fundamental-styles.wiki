@@ -20,3 +20,4 @@
 * Smart Filter Dialog
 * Smart Filter
 * Tree/Table
+* Tool Header
