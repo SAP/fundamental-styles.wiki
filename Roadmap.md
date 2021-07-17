@@ -1,3 +1,8 @@
+## Version 1.0.0
+* identify qualities
+* improvements
+* target date
+
 ## Migrate to storybook 6.4
 
 ## Accessibility
