@@ -16,6 +16,7 @@
 * custom theme support
 * custom styling support
 * CSS Modules next steps
+* review the tags on each component doc page
 
 ## Components
 * Timeline
