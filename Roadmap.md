@@ -48,7 +48,7 @@
 * Progress Indicator #2440
 
 ## Chart Support
-- explore libraries (e.g. Highcharts)
+- explore libraries (e.g. Highcharts,echarts/apache)
 - offer styles package for theming support
 - TODO NGX
 
