@@ -1,5 +1,20 @@
 ## 0.19.0
 
+#### Toolbar []
+- Modified class name as per BEM naming convention `fd-toolbar__overflow--body`
+
+Before: 
+``` 
+ <div class="fd-toolbar__overflow__body">
+```
+After:
+```
+ <div class="fd-toolbar__overflow--body">
+```
+Added modifiers for overflow body elements `fd-toolbar__button`, `fd-toolbar__button--menu`
+
+and modied `fd-toolbar__overflow__label' class name to `fd-toolbar__overflow--label`
+
 #### Grid list [#2525](https://github.com/SAP/fundamental-styles/pull/2525)
 - Added a modifier class `fd-grid-list__btn-navigation` to the navigation button to support RTL.
 
