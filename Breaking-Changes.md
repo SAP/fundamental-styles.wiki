@@ -1,6 +1,6 @@
 ## 0.19.0
 
-#### Toolbar []
+#### Toolbar [#2589](https://github.com/SAP/fundamental-styles/pull/2589)
 - Modified class name as per BEM naming convention `fd-toolbar__overflow--body`
 
 Before: 
