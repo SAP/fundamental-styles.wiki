@@ -1,3 +1,32 @@
+## 0.20.0
+
+#### Icon Tab Bar [#2589](https://github.com/SAP/fundamental-styles/pull/2600)
+- Added an additional modifier class `fd-icon-tab-bar__item--overflow` to `fd-icon-tab-bar__item` for the `li` element wrapping the overflow button
+
+Before: 
+``` 
+<li role="presentation" class="fd-icon-tab-bar__item">
+  <button class="fd-icon-tab-bar__overflow">.....</button>
+</li>
+```
+After:
+```
+ <li role="presentation" class="fd-icon-tab-bar__item fd-icon-tab-bar__item--overflow">
+  <button class="fd-icon-tab-bar__overflow">.....</button>
+</li>
+```
+
+- Added an additional modifier class `fd-icon-tab-bar__popover-body` to `fd-popover__body` for the overflow
+
+Before: 
+``` 
+<div class="fd-popover__body fd-popover__body--no-arrow fd-popover__body--right" aria-hidden="false">...</div>
+```
+After:
+```
+<div class="fd-popover__body fd-popover__body--no-arrow fd-popover__body--right fd-icon-tab-bar__popover-body" aria-hidden="false">...</div>
+```
+
 ## 0.19.0
 
 #### Toolbar [#2589](https://github.com/SAP/fundamental-styles/pull/2589)
