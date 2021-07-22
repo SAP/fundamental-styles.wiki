@@ -1,6 +1,6 @@
 ## 0.20.0
 
-#### Icon Tab Bar [#2589](https://github.com/SAP/fundamental-styles/pull/2600)
+#### Icon Tab Bar [#2600](https://github.com/SAP/fundamental-styles/pull/2600)
 - Added an additional modifier class `fd-icon-tab-bar__item--overflow` to `fd-icon-tab-bar__item` for the `li` element wrapping the overflow button
 
 Before: 
