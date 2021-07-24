@@ -1,4 +1,4 @@
-# Browser Support - to be discussed
+# Browser Support
 Fundamental Library Styles support many commonly used browsers:
 * Apple Safari - latest version
 * Google Chrome - latest version
