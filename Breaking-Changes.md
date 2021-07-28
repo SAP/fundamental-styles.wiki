@@ -42,7 +42,9 @@ After:
 ```
 Added modifiers for overflow body elements `fd-toolbar__button`, `fd-toolbar__button--menu`
 
-and modied `fd-toolbar__overflow__label' class name to `fd-toolbar__overflow--label`
+modied `fd-toolbar__overflow__label` class name to `fd-toolbar__overflow-label` 
+
+And Modified `fd-toolbar__overflow__form__label` class name to `fd-toolbar__overflow-form-label` with modifier class  `fd-toolbar__overflow-form-label--text`
 
 #### Grid list [#2525](https://github.com/SAP/fundamental-styles/pull/2525)
 - Added a modifier class `fd-grid-list__btn-navigation` to the navigation button to support RTL.
