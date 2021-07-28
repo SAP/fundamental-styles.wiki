@@ -36,16 +36,19 @@ Before:
 ``` 
  <div class="fd-toolbar__overflow__body">
 ```
+
 After:
 ```
  <div class="fd-toolbar__overflow">
 ```
-Added modifiers for overflow body elements `fd-toolbar__button`, `fd-toolbar__button--menu`
+
+- Added modifiers for overflow body elements `fd-toolbar__button`, `fd-toolbar__button--menu`
 
 Before: 
 ``` 
 <button class="fd-button fd-button--compact fd-button--transparent">Edit</button>
 ```
+
 After:
 ```
  <button class="fd-button fd-button--compact fd-button--transparent fd-toolbar__overflow-button">Edit</button>
@@ -56,23 +59,25 @@ After:
 </button>
 ```
 
-Modied `fd-toolbar__overflow__label` class name to `fd-toolbar__overflow-label` 
+- Changed `fd-toolbar__overflow__label` class name to `fd-toolbar__overflow-label` 
 
 Before: 
 ``` 
  <label class="fd-label fd-toolbar__overflow__label">Label</label>
 ```
+
 After:
 ```
  <label class="fd-label fd-toolbar__overflow-label">Label</label>
 ```
 
-And Modified `fd-toolbar__overflow__form__label` class name to `fd-toolbar__overflow-form-label` with modifier class  `fd-toolbar__overflow-form-label--text`
+- Changed `fd-toolbar__overflow__form__label` class name to `fd-toolbar__overflow-form-label` with modifier class  `fd-toolbar__overflow-form-label--text`
 
 Before: 
 ``` 
 <label class="fd-form-label fd-toolbar__overflow__form__label">Form label</label>
 ```
+
 After:
 ```
 <label class="fd-form-label fd-toolbar__overflow-form-label fd-toolbar__overflow-form-label--text">Form label</label>
