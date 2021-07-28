@@ -51,7 +51,9 @@ After:
  <button class="fd-button fd-button--compact fd-button--transparent fd-toolbar__overflow-button">Edit</button>
  <button class="fd-button fd-button--compact fd-button--transparent fd-button--menu fd-toolbar__overflow-button fd-toolbar__overflow-button-- 
   menu">
-
+     <span class="fd-button__text">Menu Button</span>
+     <i class="sap-icon--slim-arrow-down"></i>
+</button>
 ```
 
 Modied `fd-toolbar__overflow__label` class name to `fd-toolbar__overflow-label` 
