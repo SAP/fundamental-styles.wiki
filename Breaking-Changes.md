@@ -42,9 +42,39 @@ After:
 ```
 Added modifiers for overflow body elements `fd-toolbar__button`, `fd-toolbar__button--menu`
 
-modied `fd-toolbar__overflow__label` class name to `fd-toolbar__overflow-label` 
+Before: 
+``` 
+<button class="fd-button fd-button--compact fd-button--transparent">Edit</button>
+```
+After:
+```
+ <button class="fd-button fd-button--compact fd-button--transparent fd-toolbar__overflow-button">Edit</button>
+ <button class="fd-button fd-button--compact fd-button--transparent fd-button--menu fd-toolbar__overflow-button fd-toolbar__overflow-button-- 
+  menu">
+
+```
+
+Modied `fd-toolbar__overflow__label` class name to `fd-toolbar__overflow-label` 
+
+Before: 
+``` 
+ <label class="fd-label fd-toolbar__overflow__label">Label</label>
+```
+After:
+```
+ <label class="fd-label fd-toolbar__overflow-label">Label</label>
+```
 
 And Modified `fd-toolbar__overflow__form__label` class name to `fd-toolbar__overflow-form-label` with modifier class  `fd-toolbar__overflow-form-label--text`
+
+Before: 
+``` 
+<label class="fd-form-label fd-toolbar__overflow__form__label">Form label</label>
+```
+After:
+```
+<label class="fd-form-label fd-toolbar__overflow-form-label fd-toolbar__overflow-form-label--text">Form label</label>
+```
 
 #### Grid list [#2525](https://github.com/SAP/fundamental-styles/pull/2525)
 - Added a modifier class `fd-grid-list__btn-navigation` to the navigation button to support RTL.
