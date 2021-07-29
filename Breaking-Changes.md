@@ -1,5 +1,21 @@
 ## 0.20.0
 
+#### Rating Indicator [#2600](https://github.com/SAP/fundamental-styles/pull/2614)
+
+- Display mode modifier class change from `is-display-mode` to `fd-rating-indicator--display-mode`.
+
+Before: 
+```
+<div class="fd-rating-indicator is-display-mode">
+  ...
+```
+
+After:
+```
+<div class="fd-rating-indicator fd-rating-indicator--display-mode">
+  ...
+```
+
 #### Icon Tab Bar [#2600](https://github.com/SAP/fundamental-styles/pull/2600)
 - Added an additional modifier class `fd-icon-tab-bar__item--overflow` to `fd-icon-tab-bar__item` for the `li` element wrapping the overflow button
 
