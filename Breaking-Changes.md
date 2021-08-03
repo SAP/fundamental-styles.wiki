@@ -1,5 +1,44 @@
 ## 0.20.0
 
+#### Added missing styles for icon tab bar [#2634](https://github.com/SAP/fundamental-styles/pull/2634)
+
+- Added new modifier `.fd-icon-tab-bar__header--left-offset` when left overflow button are shown 
+Before: 
+```
+<ul class="fd-icon-tab-bar__header">
+  ...
+```
+
+After:
+```
+<ul class="fd-icon-tab-bar__header fd-icon-tab-bar__header--left-offset">
+  ...
+```
+
+- Added new modifieres with semantic colors for list items inside popover `.fd-icon-tab-bar__list-item--informative`, `.fd-icon-tab-bar__list-item--positive`, `.fd-icon-tab-bar__list-item--negative`, `.fd-icon-tab-bar__list-item--critical`
+Before: 
+```
+<li class="fd-icon-tab-bar__list-item">
+  ...
+```
+
+After:
+```
+<li class="fd-icon-tab-bar__list-item fd-icon-tab-bar__list-item--informative">
+
+...
+```
+
+- Added new html structure for list of icon type items
+```
+<span class="fd-icon-tab-bar__list-item-icon-container">
+  <span class="fd-list__icon fd-icon-tab-bar__list-item-icon">
+    <i class="sap-icon--letter"></i>
+  </span>
+</span>
+```
+
+
 #### Rating Indicator [#2600](https://github.com/SAP/fundamental-styles/pull/2614)
 
 - Display mode modifier class change from `is-display-mode` to `fd-rating-indicator--display-mode`.
