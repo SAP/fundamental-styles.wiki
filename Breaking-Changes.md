@@ -1,5 +1,20 @@
 ## 0.20.0
 
+#### Added missing styles for Nested list popover [#2621](https://github.com/SAP/fundamental-styles/pull/2621)
+
+- Added new modifier `.-nested-list--popover` to display nested list inside a popover
+Before: 
+```
+<ul class="fd-nested-list">
+  ...
+```
+
+After:
+```
+<ul class="fd-nested-list fd-nested-list--popover">
+  ...
+```
+
 #### Added missing styles for icon tab bar [#2634](https://github.com/SAP/fundamental-styles/pull/2634)
 
 - Added new modifier `.fd-icon-tab-bar__header--left-offset` when left overflow button are shown 
