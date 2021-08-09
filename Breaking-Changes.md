@@ -1,8 +1,8 @@
 ## 0.20.0
 
-#### Added missing styles for Nested list popover [#2621](https://github.com/SAP/fundamental-styles/pull/2621)
+#### Added modifier class for Nested list popover [#2621](https://github.com/SAP/fundamental-styles/pull/2621)
 
-- Added new modifier `.-nested-list--popover` to display nested list inside a popover
+- Added new modifier `.fd-nested-list--popover` to display nested list inside a popover
 Before: 
 ```
 <ul class="fd-nested-list">
