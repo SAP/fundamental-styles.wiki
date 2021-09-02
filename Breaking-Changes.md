@@ -1,5 +1,36 @@
 ## 0.20.0
 
+#### Horizontal and Shell Navigation [#2701](https://github.com/SAP/fundamental-styles/pull/2701)
+
+- introduced a wrapper element for Tool Header and Navigation IconTabBar:
+
+Before:
+```
+<div class="fd-tool-header">...</div>
+<div class="fd-icon-tab-bar fd-icon-tab-bar--navigation fd-icon-tab-bar--navigation-horizontal fd-icon-tab-bar--sm">...</div>
+```
+
+Now:
+```
+<div class="fd-horizontal-navigation">
+    <div class="fd-tool-header">...</div>
+    <div class="fd-icon-tab-bar fd-icon-tab-bar--navigation fd-icon-tab-bar--navigation-horizontal fd-icon-tab-bar--sm">...</div>
+</div>
+```
+
+- introduced an additional modifier class `.fd-icon-tab-bar--navigation-horizontal` to IconTabBar when used in Horizontal Navigation:
+
+Before:
+```
+<div class="fd-icon-tab-bar fd-icon-tab-bar--navigation fd-icon-tab-bar--sm">...</div>
+```
+
+Now:
+```
+<div class="fd-icon-tab-bar fd-icon-tab-bar--navigation fd-icon-tab-bar--navigation-horizontal fd-icon-tab-bar--sm">...</div>
+```
+
+
 #### Added modifier class for Nested list popover [#2621](https://github.com/SAP/fundamental-styles/pull/2621)
 
 - Added new modifier `.fd-nested-list--popover` to display nested list inside a popover.
