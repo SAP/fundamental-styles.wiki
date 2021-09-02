@@ -7,7 +7,7 @@
 Before:
 ```
 <div class="fd-tool-header">...</div>
-<div class="fd-icon-tab-bar fd-icon-tab-bar--navigation fd-icon-tab-bar--navigation-horizontal fd-icon-tab-bar--sm">...</div>
+<div class="fd-icon-tab-bar fd-icon-tab-bar--navigatio fd-icon-tab-bar--sm">...</div>
 ```
 
 Now:
