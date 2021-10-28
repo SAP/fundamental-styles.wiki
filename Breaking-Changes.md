@@ -1,3 +1,76 @@
+## 0.21.0
+### Checkbox and Radio Button [#2868](https://github.com/SAP/fundamental-styles/pull/2868)
+- **Checkbox:** introduced a new element with a class `.fd-checkbox__label-container` that is necessary for the fake focus as it's applied with `::before` and `.fd-checkbox__label` already has `::before` and `::after`
+
+Before:
+```
+<label class="fd-checkbox__label">
+    <span class="fd-checkbox__text">Apple</span>
+</label>
+```
+
+Now:
+```
+<label class="fd-checkbox__label">
+    <div class="fd-checkbox__label-container">
+        <span class="fd-checkbox__text">Apple</span>
+    </div>
+</label>
+```
+
+- **Checkbox:** introduced a new modifier class for the label `.fd-checkbox__label--required` for when the Checkbox is a required element. It replaces the `.fd-from-label--required` modifier class.
+
+Before:
+```
+<input type="checkbox" class="fd-checkbox">
+<label class="fd-checkbox__label fd-form-label--required">
+    <span class="fd-checkbox__text">Required Checkbox</span>
+</label>
+```
+
+Now:
+```
+<input type="checkbox" class="fd-checkbox">
+<label class="fd-checkbox__label fd-checkbox__label--required">
+    <span class="fd-checkbox__text">Required Checkbox</span>
+</label>
+```
+
+- **Radio:** introduced a new element with a class `.fd-radio__label-container` that is necessary for the fake focus as it's applied with `::before` and `.fd-radio__label` already has `::before` and `::after`. Introduced a wrapping span element with a class `.fd-radio__text` for the label text. Now it matches the markup of the Checkbox and the text is truncated when it's very long.
+
+Before:
+```
+<input type="radio" class="fd-radio">
+<label class="fd-radio__label">
+    Field label
+</label>
+```
+
+Now:
+```
+<input type="radio" class="fd-radio">
+<label class="fd-radio__label">
+    <div class="fd-radio__label-container">
+        <span class="fd-radio__text">Field label</span>
+    </div>
+</label>
+```
+
+- **Radio:** introduced a new modifier class for the label `.fd-radio__label--required` for when the Radio is a required element. 
+
+Before: inexistent
+
+Now:
+```
+<input type="radio" class="fd-radio">
+<label class="fd-radio__label fd-radio__label--required">
+    <div class="fd-radio__label-container">
+        <span class="fd-radio__text">Field label</span>
+    </div>
+</label>
+```
+
+
 ## 0.20.0
 
 #### Horizontal and Shell Navigation [#2701](https://github.com/SAP/fundamental-styles/pull/2701)
