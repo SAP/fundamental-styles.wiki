@@ -1,4 +1,4 @@
-## 0.21.0
+## 0.20.1
 ### Checkbox and Radio Button [#2868](https://github.com/SAP/fundamental-styles/pull/2868)
 - **Checkbox:** introduced a new element with a class `.fd-checkbox__label-container` that is necessary for the fake focus as it's applied with `::before` and `.fd-checkbox__label` already has `::before` and `::after`
 
