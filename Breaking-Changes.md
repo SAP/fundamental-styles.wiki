@@ -1,5 +1,5 @@
 ## 0.20.1
-### Added modifier class for Icon Tab Bar https://github.com/SAP/fundamental-styles/pull/2864
+### Added modifier class for Icon Tab Bar [#2864](https://github.com/SAP/fundamental-styles/pull/2864)
 - Added new modifier `.fd-icon-tab-bar__item--dnd-separator-end` to be able to put separator after the tab element
 
 Before: 
