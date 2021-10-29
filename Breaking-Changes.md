@@ -21,6 +21,28 @@ After:
 </li>
   ...
 ```
+
+- Removed additional modifier `.fd-icon-tab-bar__item--dnd-separator-vertical`, that was necessary for nested tabs. Now it's not needed
+
+Before:
+```
+<li tabindex="-1" role="listitem" aria-level="1" class="fd-list__item fd-list__item--link fd-icon-tab-bar__list-item fd-icon-tab-bar__item--dnd-separator fd-icon-tab-bar__item--dnd-separator-vertical">
+    <a tabindex="0" class="fd-list__link fd-icon-tab-bar__list-link">
+        <span class="fd-list__title">Insert Before Subsection</span>
+    </a>
+</li>
+  ...
+```
+
+After:
+```
+<li tabindex="-1" role="listitem" aria-level="1" class="fd-list__item fd-list__item--link fd-icon-tab-bar__list-item fd-icon-tab-bar__item--dnd-separator">
+    <a tabindex="0" class="fd-list__link fd-icon-tab-bar__list-link">
+        <span class="fd-list__title">Insert Before Subsection</span>
+    </a>
+</li>
+  ...
+```
 ### Checkbox and Radio Button [#2868](https://github.com/SAP/fundamental-styles/pull/2868)
 - **Checkbox:** introduced a new element with a class `.fd-checkbox__label-container` that is necessary for the fake focus as it's applied with `::before` and `.fd-checkbox__label` already has `::before` and `::after`
 
