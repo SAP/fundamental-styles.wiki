@@ -1,4 +1,26 @@
 ## 0.20.1
+### Added modifier class for Icon Tab Bar https://github.com/SAP/fundamental-styles/pull/2864
+- Added new modifier `.fd-icon-tab-bar__item--dnd-separator-end` to be able to put separator after the tab element
+
+Before: 
+```
+<li role="presentation" class="fd-icon-tab-bar__item fd-icon-tab-bar__item--dnd-separator">
+    <a role="tab" class="fd-icon-tab-bar__tab" href="#section1-1" id="tab1-1">
+        <span class="fd-icon-tab-bar__tag">Insert After Item</span>
+    </a>
+</li>
+  ...
+```
+
+After:
+```
+<li role="presentation" class="fd-icon-tab-bar__item fd-icon-tab-bar__item--dnd-separator-end">
+    <a role="tab" class="fd-icon-tab-bar__tab" href="#section1-1" id="tab1-1">
+        <span class="fd-icon-tab-bar__tag">Insert After Item</span>
+    </a>
+</li>
+  ...
+```
 ### Checkbox and Radio Button [#2868](https://github.com/SAP/fundamental-styles/pull/2868)
 - **Checkbox:** introduced a new element with a class `.fd-checkbox__label-container` that is necessary for the fake focus as it's applied with `::before` and `.fd-checkbox__label` already has `::before` and `::after`
 
