@@ -1,4 +1,7 @@
-## 0.20.1
+## 0.21.0
+
+### removed files `variables.css`, `variables-sap_fiori_3_dark.css`, `variables-sap_fiori_3.css`, `variables-sap_fiori_3_light.css`, `variables-sap_fiori_3_hcb.css`, `variables-sap_fiori_3_hcw.css`
+
 ### Added modifier class for Icon Tab Bar [#2864](https://github.com/SAP/fundamental-styles/pull/2864)
 - Added new modifier `.fd-icon-tab-bar__item--dnd-separator-end` to be able to put separator after the tab element
 
