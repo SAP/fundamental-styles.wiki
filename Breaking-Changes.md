@@ -1,6 +1,6 @@
 ## 0.21.0
 
-### Added modifier class for Dialog [#2877](https://github.com/SAP/fundamental-styles/pull/2877)
+### Added modifier classes for Dialog [#2877](https://github.com/SAP/fundamental-styles/pull/2877)
 - Added new modifier `.fd-dialog--no-backdrop` that is needed, if dialog is used without overlay. Centers the dialog vertically and horizontally
 
 Before: 
