@@ -1,5 +1,34 @@
 ## 0.21.0
 
+### Added modifier class for Dialog [#2877](https://github.com/SAP/fundamental-styles/pull/2877)
+- Added new modifier `.fd-dialog--no-backdrop` that is needed, if dialog is used without overlay. Centers the dialog vertically and horizontally
+
+Before: 
+```
+<section class="fd-dialog">
+  ...
+```
+
+After:
+```
+<section class="fd-dialog fd-dialog--no-backdrop">
+  ...
+```
+
+- Added new modifier `.fd-dialog--targeted`, that should be used, if dialog is attached to the specific element, not body
+
+Before: 
+```
+<section class="fd-dialog">
+  ...
+```
+
+After:
+```
+<section class="fd-dialog fd-dialog--targeted">
+  ...
+```
+
 ### removed files:
 - `variables.css`, `variables-sap_fiori_3_dark.css`, `variables-sap_fiori_3.css`, `variables-sap_fiori_3_light.css`, `variables-sap_fiori_3_hcb.css`, `variables-sap_fiori_3_hcw.css`
 
