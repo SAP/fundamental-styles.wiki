@@ -76,7 +76,7 @@ After:
 </li>
   ...
 ```
-### Checkbox [#2868](https://github.com/SAP/fundamental-styles/pull/2868)
+### Checkbox [#2905](https://github.com/SAP/fundamental-styles/pull/2905)
 - **Checkbox:** introduced a new element with a class `.fd-checkbox__label-container` that is necessary for the fake focus and the new way of implementing the tri-state.
 
 Before:
