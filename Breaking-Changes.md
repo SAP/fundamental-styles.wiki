@@ -1,5 +1,28 @@
 ## 0.21.0
 
+### (fn) Button classes [#2932](https://github.com/SAP/fundamental-styles/pull/2932)
+updated modifier classes to follow the naming in the design
+
+Before:
+secondary | `fn-button--secondary`
+flat | `fn-button--flat`
+outline | `fn-button--outline`
+naked | `fn-button--naked`
+link | `fn-button--link`
+
+After:
+emphasized (primary) | `fn-button--emphasized`
+ghost (secondary) | `fn-button--ghost`
+neutral (secondary) | `fn-button--neutral`
+transparent (layout) | `fn-button--transparent`
+accept (semantic) | `fn-button--accept`
+success (semantic) | `fn-button--success`
+attention (semantic) | `fn-button--attention`
+critical (semantic) | `fn-button--critical`
+reject (semantic) | `fn-button--reject`
+negative (semantic) | `fn-button--negative`
+toggled (semantic) | `fn-button--toggled`
+
 ### Added modifier classes for Dialog [#2877](https://github.com/SAP/fundamental-styles/pull/2877)
 - Added new modifier `.fd-dialog--no-backdrop` that is needed, if dialog is used without overlay. Centers the dialog vertically and horizontally
 
