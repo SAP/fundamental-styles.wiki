@@ -1,6 +1,6 @@
 ## 0.21.0
 
-### (fn) Radio and Checkbox [2948](https://github.com/SAP/fundamental-styles/pull/2948)
+### (fn) Radio and Checkbox [#2948](https://github.com/SAP/fundamental-styles/pull/2948)
 - `.fn-checkbox--group` deleted
 - `.fn-fieldset`, `fn-fieldset--full-width` and `fn-fieldset--horizontal` new classes
 
