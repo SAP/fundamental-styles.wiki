@@ -1,5 +1,41 @@
 ## 0.21.0
 
+### (fn) Radio and Checkbox [2948](https://github.com/SAP/fundamental-styles/pull/2948)
+- `.fn-checkbox--group` deleted
+- `.fn-fieldset`, `fn-fieldset--full-width` and `fn-fieldset--horizontal` new classes
+
+Before:
+```
+<div style="width: 10rem">
+    <label class="fn-checkbox fn-checkbox--group" tabindex="0">
+      <input class="fn-checkbox__input" type="checkbox" checked="checked" tabindex="-1">
+      <span class="fn-checkbox__checkmark"></span>
+      <span class="fn-checkbox__label">First</span>
+    </label>
+    <label class="fn-checkbox fn-checkbox--group" tabindex="0">
+      <input class="fn-checkbox__input" type="checkbox" tabindex="-1">
+      <span class="fn-checkbox__checkmark"></span>
+      <span class="fn-checkbox__label">Second</span>
+    </label>
+  </div>
+```
+
+After:
+```
+<fieldset class="fn-fieldset">
+    <label class="fn-checkbox" tabindex="0">
+      <input class="fn-checkbox__input" type="checkbox" name="checkbox_group" tabindex="-1" aria-label="checkbox" checked="checked">
+      <span class="fn-checkbox__checkmark"></span>
+      <span class="fn-checkbox__label">First</span>
+    </label>
+    <label class="fn-checkbox" tabindex="0">
+      <input class="fn-checkbox__input" type="checkbox" name="checkbox_group" tabindex="-1" aria-label="checkbox">
+      <span class="fn-checkbox__checkmark"></span>
+      <span class="fn-checkbox__label">Second</span>
+    </label>
+  </fieldset>
+```
+
 ### (fn) Button classes [#2932](https://github.com/SAP/fundamental-styles/pull/2932)
 updated modifier classes to follow the naming in the design
 
