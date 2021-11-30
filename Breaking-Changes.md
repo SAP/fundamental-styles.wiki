@@ -17,7 +17,7 @@ Before:
       <span class="fn-checkbox__checkmark"></span>
       <span class="fn-checkbox__label">Second</span>
     </label>
-  </div>
+</div>
 ```
 
 After:
@@ -33,7 +33,7 @@ After:
       <span class="fn-checkbox__checkmark"></span>
       <span class="fn-checkbox__label">Second</span>
     </label>
-  </fieldset>
+</fieldset>
 ```
 
 ### (fn) Button classes [#2932](https://github.com/SAP/fundamental-styles/pull/2932)
