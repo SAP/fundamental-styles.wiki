@@ -59,6 +59,116 @@ After:
 * negative (semantic) | `fn-button--negative`
 * toggled (semantic) | `fn-button--toggled`
 
+### Pagination [#2912](https://github.com/SAP/fundamental-styles/pull/2912)
+
+The layout of the component has totally changed. Mobile mode implemented. Please rework your pagination components accordingly to the new layout and see docs for more examples.
+
+
+Before:
+```
+<div class="fd-pagination">
+  <span class="fd-pagination__total">500 items</span>
+  <nav class="fd-pagination__nav">
+    <a href="#" class="fd-pagination__link fd-pagination__link--previous" aria-label="Previous" aria-disabled="false"></a>
+    <a href="#" class="fd-pagination__link">1</a>
+    <span class="fd-pagination__more" role="presentation"></span>
+    <a href="#" class="fd-pagination__link">21</a>
+    <a href="#" class="fd-pagination__link is-selected">22</a>
+    <a href="#" class="fd-pagination__link">23</a>
+    <span class="fd-pagination__more" role="presentation"></span>
+    <a href="#" class="fd-pagination__link">50</a>
+    <a href="#" class="fd-pagination__link fd-pagination__link--next" aria-label="Next" aria-disabled="false"></a>
+  </nav>
+</div>
+```
+
+Now:
+```
+<div class="fd-pagination">
+  <!-- Optional -->
+  <div class="fd-pagination__per-page">
+    <label class="fd-form-label fd-pagination__per-page-label" id="resultsPerPageSelect">Results per page: </label>
+
+    <!-- Results per page select goes here -->
+  </div>
+
+  <nav class="fd-pagination__nav">
+    <a href="#"
+      class="fd-button fd-button--transparent fd-pagination__button fd-pagination__button--mobile"
+      aria-label="First" aria-disabled="false">
+      <i class="sap-icon sap-icon--media-rewind"></i>
+    </a>
+
+    <a href="#" class="fd-button fd-button--transparent fd-pagination__button" aria-label="Previous"
+      aria-disabled="false">
+      <i class="sap-icon sap-icon--navigation-left-arrow"></i>
+    </a>
+
+    <a href="#" class="fd-button fd-button--transparent fd-pagination__link">1</a>
+
+    <span class="fd-pagination__more" role="presentation"></span>
+
+    <a href="#" class="fd-button fd-button--transparent fd-pagination__link">499</a>
+
+    <label class="fd-form-label fd-pagination__label" for="perPageInput">Page:</label>
+
+    <input id="perPageInput" class="fd-input fd-pagination__input" type="number" min="1" max="500"
+      value="500" required />
+
+    <a href="#" class="fd-button fd-button--transparent fd-pagination__button" aria-label="Next"
+      aria-disabled="true">
+      <i class="sap-icon sap-icon--navigation-right-arrow"></i>
+    </a>
+
+    <a href="#"
+      class="fd-button fd-button--transparent fd-pagination__button fd-pagination__button--mobile"
+      aria-label="Last" aria-disabled="true">
+      <i class="sap-icon sap-icon--media-forward"></i>
+    </a>
+  </nav>
+
+  <div class="fd-pagination__total">
+    <span class="fd-form-label fd-pagination__total-label">500 Results</span>
+  </div>
+</div>
+```
+### Checkbox [#2905](https://github.com/SAP/fundamental-styles/pull/2905)
+- **Checkbox:** introduced a new element with a class `.fd-checkbox__label-container` that is necessary for the fake focus and the new way of implementing the tri-state.
+
+Before:
+```
+<label class="fd-checkbox__label">
+    <span class="fd-checkbox__text">Apple</span>
+</label>
+```
+
+Now:
+```
+<label class="fd-checkbox__label">
+    <div class="fd-checkbox__label-container">
+        <span class="fd-checkbox__text">Apple</span>
+    </div>
+</label>
+```
+
+- **Checkbox:** introduced a new modifier class for the label `.fd-checkbox__label--required` for when the Checkbox is a required element. It replaces the `.fd-from-label--required` modifier class.
+
+Before:
+```
+<input type="checkbox" class="fd-checkbox">
+<label class="fd-checkbox__label fd-form-label--required">
+    <span class="fd-checkbox__text">Required Checkbox</span>
+</label>
+```
+
+Now:
+```
+<input type="checkbox" class="fd-checkbox">
+<label class="fd-checkbox__label fd-checkbox__label--required">
+    <span class="fd-checkbox__text">Required Checkbox</span>
+</label>
+```
+
 ### Added modifier classes for Dialog [#2877](https://github.com/SAP/fundamental-styles/pull/2877)
 - Added new modifier `.fd-dialog--no-backdrop` that is needed, if dialog is used without overlay. Centers the dialog vertically and horizontally
 
@@ -135,117 +245,6 @@ After:
 </li>
   ...
 ```
-### Checkbox [#2905](https://github.com/SAP/fundamental-styles/pull/2905)
-- **Checkbox:** introduced a new element with a class `.fd-checkbox__label-container` that is necessary for the fake focus and the new way of implementing the tri-state.
-
-Before:
-```
-<label class="fd-checkbox__label">
-    <span class="fd-checkbox__text">Apple</span>
-</label>
-```
-
-Now:
-```
-<label class="fd-checkbox__label">
-    <div class="fd-checkbox__label-container">
-        <span class="fd-checkbox__text">Apple</span>
-    </div>
-</label>
-```
-
-- **Checkbox:** introduced a new modifier class for the label `.fd-checkbox__label--required` for when the Checkbox is a required element. It replaces the `.fd-from-label--required` modifier class.
-
-Before:
-```
-<input type="checkbox" class="fd-checkbox">
-<label class="fd-checkbox__label fd-form-label--required">
-    <span class="fd-checkbox__text">Required Checkbox</span>
-</label>
-```
-
-Now:
-```
-<input type="checkbox" class="fd-checkbox">
-<label class="fd-checkbox__label fd-checkbox__label--required">
-    <span class="fd-checkbox__text">Required Checkbox</span>
-</label>
-```
-
-### Pagination [#2912](https://github.com/SAP/fundamental-styles/pull/2912)
-
-The layout of the component has totally changed. Mobile mode implemented. Please rework your pagination components accordingly to the new layout and see docs for more examples.
-
-
-Before:
-```
-<div class="fd-pagination">
-  <span class="fd-pagination__total">500 items</span>
-  <nav class="fd-pagination__nav">
-    <a href="#" class="fd-pagination__link fd-pagination__link--previous" aria-label="Previous" aria-disabled="false"></a>
-    <a href="#" class="fd-pagination__link">1</a>
-    <span class="fd-pagination__more" role="presentation"></span>
-    <a href="#" class="fd-pagination__link">21</a>
-    <a href="#" class="fd-pagination__link is-selected">22</a>
-    <a href="#" class="fd-pagination__link">23</a>
-    <span class="fd-pagination__more" role="presentation"></span>
-    <a href="#" class="fd-pagination__link">50</a>
-    <a href="#" class="fd-pagination__link fd-pagination__link--next" aria-label="Next" aria-disabled="false"></a>
-  </nav>
-</div>
-```
-
-Now:
-```
-<div class="fd-pagination">
-  <!-- Optional -->
-  <div class="fd-pagination__per-page">
-    <label class="fd-form-label fd-pagination__per-page-label" id="resultsPerPageSelect">Results per page: </label>
-
-    <!-- Results per page select goes here -->
-  </div>
-
-  <nav class="fd-pagination__nav">
-    <a href="#"
-      class="fd-button fd-button--transparent fd-pagination__button fd-pagination__button--mobile"
-      aria-label="First" aria-disabled="false">
-      <i class="sap-icon sap-icon--media-rewind"></i>
-    </a>
-
-    <a href="#" class="fd-button fd-button--transparent fd-pagination__button" aria-label="Previous"
-      aria-disabled="false">
-      <i class="sap-icon sap-icon--navigation-left-arrow"></i>
-    </a>
-
-    <a href="#" class="fd-button fd-button--transparent fd-pagination__link">1</a>
-
-    <span class="fd-pagination__more" role="presentation"></span>
-
-    <a href="#" class="fd-button fd-button--transparent fd-pagination__link">499</a>
-
-    <label class="fd-form-label fd-pagination__label" for="perPageInput">Page:</label>
-
-    <input id="perPageInput" class="fd-input fd-pagination__input" type="number" min="1" max="500"
-      value="500" required />
-
-    <a href="#" class="fd-button fd-button--transparent fd-pagination__button" aria-label="Next"
-      aria-disabled="true">
-      <i class="sap-icon sap-icon--navigation-right-arrow"></i>
-    </a>
-
-    <a href="#"
-      class="fd-button fd-button--transparent fd-pagination__button fd-pagination__button--mobile"
-      aria-label="Last" aria-disabled="true">
-      <i class="sap-icon sap-icon--media-forward"></i>
-    </a>
-  </nav>
-
-  <div class="fd-pagination__total">
-    <span class="fd-form-label fd-pagination__total-label">500 Results</span>
-  </div>
-</div>
-```
-
 ## 0.20.0
 
 #### Horizontal and Shell Navigation [#2701](https://github.com/SAP/fundamental-styles/pull/2701)
