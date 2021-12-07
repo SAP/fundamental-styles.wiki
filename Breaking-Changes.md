@@ -1,4 +1,84 @@
 ## 0.21.0
+### (fn) Inputs: text field, select, search [#2960](https://github.com/SAP/fundamental-styles/pull/2960)
+BREAKING CHANGE:
+- Select: removed all `.fn-select` classes: `.fn-select`, `.fn-select__menu`, `.fn-select__item`, `.fn-select__input`
+
+**Before:**
+```
+<div class="fn-select">
+    <div class="fn-text-field">
+      <label class="fn-text-field__label" for="field-1">Standard Selector</label>
+      <div class="fn-text-field__input-container">
+        <input class="fn-text-field__input fn-select__input" type="text" id="field-1" placeholder="Select an option" readonly />
+        <div class="fn-text-field__input-border"></div>
+        <span class="sap-icon sap-icon--navigation-down-arrow"></span>
+      </div>
+    </div>
+    <ul class="fn-select__menu" role="listbox" aria-label="Select menu">
+      <li class="fn-select__item" role="option" tabindex="0">Option</li>
+      <li class="fn-select__item fn-select__item--selected" role="option" tabindex="0">Selected</li>
+      <li class="fn-select__item" role="option" tabindex="0">Option</li>
+      <li class="fn-select__item" role="option" tabindex="0">Option</li>
+    </ul>
+</div>
+```
+
+**After:**
+```
+<div class="fn-input fn-input--select" tabindex="0">
+    <input class="fn-input__text-field" type="text" id="field-1" placeholder="Placeholder" tabindex="-1" />
+    <div class="fn-input__border"></div>
+    <button class="fn-nested-button" aria-label="nested button" tabindex="-1">
+      <span class="sap-icon sap-icon--megamenu"></span>
+    </button>
+</div>
+```
+
+- Search: removed `.fn-search__icon`, `.fn-search__button`, `.fn-search__clear`
+
+**Before:**
+```
+<div class="fn-search">
+    <span class="sap-icon sap-icon--search fn-search__icon"></span>
+    <input type="search" class="fn-search__input" placeholder="Search everything" />
+    <button class="fn-search__button" aria-label="navigation right arrow button">
+      <span class="sap-icon sap-icon--navigation-right-arrow"></span>
+    </button>
+    <button class="fn-search__clear" aria-label="clear button">
+      <span class="sap-icon sap-icon--decline"></span>
+    </button>
+</div>
+```
+
+**After:**
+```
+ <div class="fn-search">
+    <span class="sap-icon sap-icon--search"></span>
+    <input type="search" class="fn-search__input" placeholder="Search everything" />
+    <span class="sap-icon sap-icon--navigation-right-arrow"></span>
+ </div>
+```
+
+- Text Field: removed all `.fn-text-field` classes: `.fn-text-field`, `.fn-text-field__label`, `.fn-text-field__input-container`, `.fn-text-field__input`, `.fn-text-field__input-border`
+
+**Before:**
+```
+<div class="fn-text-field">
+    <label class="fn-text-field__label" for="field-1">Label</label>
+    <div class="fn-text-field__input-container">
+      <input class="fn-text-field__input" type="text" id="field-1" placeholder="Placeholder" />
+      <div class="fn-text-field__input-border"></div>
+    </div>
+</div>
+```
+
+**After:**
+```
+<div class="fn-input">
+    <input class="fn-input__text-field" type="text" id="field-1" placeholder="Placeholder" />
+    <div class="fn-input__border"></div>
+</div>
+```
 
 ### (fn) Radio and Checkbox [#2948](https://github.com/SAP/fundamental-styles/pull/2948)
 - `.fn-checkbox--group` deleted
