@@ -1,4 +1,25 @@
 ## 0.21.0
+### Pagination [#2973](https://github.com/SAP/fundamental-styles/pull/2973)
+- If > 9 pages then 9 elements should be shown - including page links, more, current page input. Otherwise, all pages should be shown, use the link instead of input with `.is-active` class or `aria-selected="true"` attribute for the current page. Input should still be present to be shown in the mobile mode, but it's hidden in desktop mode if < 9 pages.
+
+- Add an additional label with class `.fd-pagination__label` after the input in the mobile mode with the number of pages available.
+
+**Before**
+```
+<label class='fd-form-label fd-pagination__label' for='cozyPageInput'>Page:</label>
+
+<input id='cozyPageInput' class='fd-input fd-pagination__input' type='number' min='1' max='500' value='500' required />
+```
+
+**After**
+```
+<label class='fd-form-label fd-pagination__label' for='cozyPageInput'>Page:</label>
+
+<input id='cozyPageInput' class='fd-input fd-pagination__input' type='number' min='1' max='500' value='500' required />
+
+<label class='fd-form-label fd-pagination__label' for='lastPageInput'>of 500</label>
+```
+
 ### (fn) Inputs: text field, select, search [#2960](https://github.com/SAP/fundamental-styles/pull/2960)
 BREAKING CHANGE:
 - Select: removed all `.fn-select` classes: `.fn-select`, `.fn-select__menu`, `.fn-select__item`, `.fn-select__input`
