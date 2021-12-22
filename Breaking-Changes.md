@@ -20,6 +20,41 @@
 <label class='fd-form-label fd-pagination__label' for='lastPageInput'>of 500</label>
 ```
 
+
+### (fn) Tabs [#3012](https://github.com/SAP/fundamental-styles/pull/3012)
+
+- removed classes: `.fn-tabs--individual`, `.fn-tabs--line`
+- added new classes: `.fn-tabs--positive`, `.fn-tabs--critical`, `.fn-tabs--negative`, `.fn-tabs--multi-instance`, `.fn-tabs__icon`, `.fn-tabs__text`, `.fn-tabs__button`
+
+Before:
+```
+<ul class="fn-tabs" role="tablist">
+    <li role="tab" tabindex="0" class="fn-tabs__item fn-tabs__item--selected">One</li>
+    <li role="tab" tabindex="0" class="fn-tabs__item">Two</li>
+  </ul>
+```
+
+After:
+```
+<ul class="fn-tabs" role="tablist">
+        <li role="tab" tabindex="0" class="fn-tabs__item fn-tabs__item--selected">
+            <div class="fn-tabs__icon">
+                <span class="sap-icon sap-icon--calendar"></span>
+            </div>
+            <div class="fn-tabs__text">Tab Item</div>
+            <button class="fn-nested-button fn-tabs__button" aria-label="show children elements" tabindex="-1">
+                <span class="sap-icon sap-icon--megamenu"></span>
+            </button>
+        </li>
+        <li role="tab" tabindex="0" class="fn-tabs__item">
+            <div class="fn-tabs__icon">
+                <span class="sap-icon sap-icon--calendar"></span>
+            </div>
+            <div class="fn-tabs__text">Tab Item</div>
+        </li>
+</ul>
+```
+
 ### (fn) Inputs: text field, select, search [#2960](https://github.com/SAP/fundamental-styles/pull/2960)
 BREAKING CHANGE:
 - Select: removed all `.fn-select` classes: `.fn-select`, `.fn-select__menu`, `.fn-select__item`, `.fn-select__input`
