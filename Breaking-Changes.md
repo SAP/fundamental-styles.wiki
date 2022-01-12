@@ -1,4 +1,17 @@
 ## 0.21.0
+### Pagination [#3067](https://github.com/SAP/fundamental-styles/pull/3067)
+- More element now supports cozy & compact modes. To show more element in compact mode `fd-pagination__more--compact` class required.
+
+**Before**
+```js
+<span class='fd-pagination__more' role='presentation'></span>
+```
+
+**After**
+```js
+<span class='fd-pagination__more fd-pagination__more--compact' role='presentation'></span>
+```
+
 ### Pagination [#2973](https://github.com/SAP/fundamental-styles/pull/2973)
 - If > 9 pages then 9 elements should be shown - including page links, more, current page input. Otherwise, all pages should be shown, use the link instead of input with `.is-active` class or `aria-selected="true"` attribute for the current page. Input should still be present to be shown in the mobile mode, but it's hidden in desktop mode if < 9 pages.
 
