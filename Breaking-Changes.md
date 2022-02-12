@@ -1,4 +1,4 @@
-## 0.21.0
+## 0.22.0
 ### Fiori Next Card [#3177](https://github.com/SAP/fundamental-styles/pull/3177)
 
 **Before:**
