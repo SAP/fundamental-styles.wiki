@@ -1,4 +1,36 @@
 ## 0.21.0
+### Fiori Next Card [#3177](https://github.com/SAP/fundamental-styles/pull/3177)
+
+**Before:**
+```
+<div class="fn-card">
+  <div class="fn-card__title-icon-button-container">
+    <div class="fn-avatar fn-avatar--xs fn-avatar--circle fn-card__title-icon">...</div>
+    <div class="fn-card__title-container">
+      <h1 class="fn-card__title">...</h1>
+      <span class="fn-card__subtitle">...</span>
+    </div>
+    <button class="fn-button fn-button--secondary fn-card__title-button">...</button>
+  </div>
+</div>
+```
+
+**After:**
+```
+<div class="fn-card">
+   <div class="fn-card__header">
+       <span class="fn-icon fn-icon--sys-help-2">...</span>
+       <div class="fn-card__title-container">
+          <h1 class="fn-card__title">...</h1>
+          <p class="fn-card__subtitle">...</p>
+       </div>
+       <div class="fn-card__actions-container">...</div>
+   </div>
+   <div class="fn-card__content">...</div>
+</div>
+```
+
+## 0.21.0
 ### Pagination [#3067](https://github.com/SAP/fundamental-styles/pull/3067)
 - More element now supports cozy & compact modes. To show more element in compact mode `fd-pagination__more--compact` class required.
 
