@@ -1,4 +1,27 @@
 ## 0.22.0
+### Fiori Next Message Strip [#3192](https://github.com/SAP/fundamental-styles/pull/3192)
+- added a new modifier class `.fn-message-strip--dismissible` for when the message strip is dismissible (has a close button)
+- use Nested instead of Layout for the close button of the Message strip
+**Before:**
+```
+<div class="fn-message-strip">
+  <span class="fn-message-strip__text">Information (default) Message Strip Text</span>
+  <button class="fn-button fn-button--layout fn-button--icon-only fn-message-strip__close-button" aria-label="Close">
+    <span class="sap-icon sap-icon--decline"></span>
+  </button>
+</div>
+```
+
+**After:**
+```
+<div class="fn-message-strip fn-message-strip--dismissible">
+    <span class="fn-message-strip__text">Information (default) Message Strip Text</span>
+    <button class="fn-nested-button fn-message-strip__close-button" aria-label="close">
+        <span class="sap-icon sap-icon--decline"></span>
+    </button>
+</div>
+```
+
 ### Fiori Next Card [#3177](https://github.com/SAP/fundamental-styles/pull/3177)
 
 **Before:**
