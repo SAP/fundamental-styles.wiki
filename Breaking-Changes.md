@@ -1,4 +1,42 @@
 ## 0.22.0
+### Fiori Next Notifications [#3194](https://github.com/SAP/fundamental-styles/pull/3194)
+- use icon instead of object status in the semantic container
+
+**Before:**
+```
+<div class="fn-notification__semantic-container">
+    <div class="fn-object-status fn-object-status--positive">
+      <span class="sap-icon sap-icon--status-positive"></span>
+    </div>
+    <span class="fn-notification__semantic-title">Positive</span>
+</div>
+```
+
+**After:**
+```
+<div class="fn-notification__semantic-container">
+    <span class="sap-icon sap-icon--status-positive"></span>
+    <span class="fn-notification__semantic-title">Positive</span>
+</div>
+```
+- use nested button instead of layout button for close
+
+
+**Before:**
+```
+<button class="fn-button fn-button--layout fn-button--icon-only" aria-label="More">
+      <span class="sap-icon sap-icon--decline"></span>
+</button>
+```
+
+**After:**
+```
+<button class="fn-nested-button" aria-label="nested button">
+    <span class="sap-icon sap-icon--decline"></span>
+</button>
+```
+
+
 ### Fiori Next Message Strip [#3192](https://github.com/SAP/fundamental-styles/pull/3192)
 - added a new modifier class `.fn-message-strip--dismissible` for when the message strip is dismissible (has a close button)
 - use Nested instead of Layout for the close button of the Message strip
