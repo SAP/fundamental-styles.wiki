@@ -1,4 +1,38 @@
 ## 0.22.0
+### Avatar [#3172](https://github.com/SAP/fundamental-styles/pull/3172)
+- updated Avatar types
+
+**Before:**
+```
+indigo, cyan, pink, teal, crimson, yellow, lime
+```
+
+**After:**
+```
+No change: indigo, cyan, pink, teal
+Changed: crimson is now raspberry, yellow is now mango, lime is no longer supported
+New types: red, blue, green, grey
+
+```
+
+### Info Label [#3172](https://github.com/SAP/fundamental-styles/pull/3172)
+- updated Info Label types
+
+**Before:**
+```
+yellow, crimson, lime, indigo, grey, cyan, pink, teal
+```
+
+**After:**
+```
+No change: indigo, cyan, pink, teal
+Changed: crimson is now raspberry, yellow is now mango, lime is no longer supported
+New types: red, blue, green, display
+
+```
+
+
+
 ### Fiori Next Notifications [#3194](https://github.com/SAP/fundamental-styles/pull/3194)
 - use icon instead of object status in the semantic container
 
