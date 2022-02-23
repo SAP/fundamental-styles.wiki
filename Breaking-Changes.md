@@ -9,9 +9,9 @@ indigo, cyan, pink, teal, crimson, yellow, lime
 
 **After:**
 ```
-No change: indigo, cyan, pink, teal
-Changed: crimson is now raspberry, yellow is now mango, lime is no longer supported
-New types: red, blue, green, grey
+**No change: **indigo, cyan, pink, teal
+**Changed:** crimson is now raspberry, yellow is now mango, lime is no longer supported
+**New types:** red, blue, green, grey
 
 ```
 
@@ -25,13 +25,11 @@ yellow, crimson, lime, indigo, grey, cyan, pink, teal
 
 **After:**
 ```
-No change: indigo, cyan, pink, teal
-Changed: crimson is now raspberry, yellow is now mango, lime is no longer supported
-New types: red, blue, green, display
+**No change:** indigo, cyan, pink, teal
+**Changed:** crimson is now raspberry, yellow is now mango, lime is no longer supported
+**New types:** red, blue, green, display
 
 ```
-
-
 
 ### Fiori Next Notifications [#3194](https://github.com/SAP/fundamental-styles/pull/3194)
 - use icon instead of object status in the semantic container
