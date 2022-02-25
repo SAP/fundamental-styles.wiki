@@ -1,4 +1,40 @@
 ## 0.22.0
+### Fixed Card Layout [#3208](https://github.com/SAP/fundamental-styles/pull/3208)
+Updated component layout.
+
+* No more columns.
+* Additional `fd-fixed-card-layout__card-layout--columns-N` class for the container element introduced.
+* `height` or `max-height` now required for the container element.
+* Wrapper element for the card with the class `fd-fixed-card-layout__wrapper` introduced.
+
+**Before:**
+```
+<div class="fd-fixed-card-layout__card-layout">
+  <div class="fd-fixed-card-layout__column">
+    <div class="fx-fixed-card-layout__card">
+    </div>
+
+    <div class="fx-fixed-card-layout__card">
+    </div>
+  </div>
+<div>
+```
+
+**After:**
+```
+<div class="fd-fixed-card-layout__card-layout fd-fixed-card-layout__card-layout--columns-3">
+  <div class="fd-fixed-card-layout__wrapper">
+    <div class="fx-fixed-card-layout__card">
+    </div>
+  </div>
+
+  <div class="fd-fixed-card-layout__wrapper">
+    <div class="fx-fixed-card-layout__card">
+    </div>
+  </div>
+<div>
+```
+
 ### Avatar [#3172](https://github.com/SAP/fundamental-styles/pull/3172)
 Updated Avatar types
 
