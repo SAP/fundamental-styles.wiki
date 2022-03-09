@@ -25,9 +25,8 @@
 Updated component layout.
 
 * No more columns.
-* Additional `fd-fixed-card-layout__card-layout--columns-N` class for the container element introduced.
+* Additional `fd-fixed-card-layout__card-layout--columns-N` class for the container element introduced. Where `1 < N < 10`.
 * `height` or `max-height` now required for the container element.
-* Wrapper element for the card with the class `fd-fixed-card-layout__wrapper` introduced.
 
 **Before:**
 ```
@@ -44,15 +43,11 @@ Updated component layout.
 
 **After:**
 ```
-<div class="fd-fixed-card-layout__card-layout fd-fixed-card-layout__card-layout--columns-3">
-  <div class="fd-fixed-card-layout__wrapper">
-    <div class="fx-fixed-card-layout__card">
-    </div>
+<div class="fd-fixed-card-layout__card-layout fd-fixed-card-layout__card-layout--columns-3" style="height: 1000px">
+  <div class="fx-fixed-card-layout__card">
   </div>
 
-  <div class="fd-fixed-card-layout__wrapper">
-    <div class="fx-fixed-card-layout__card">
-    </div>
+  <div class="fx-fixed-card-layout__card">
   </div>
 <div>
 ```
