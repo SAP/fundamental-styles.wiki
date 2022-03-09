@@ -1,4 +1,26 @@
 ## 0.22.0
+
+### Upload collection [#3227](https://github.com/SAP/fundamental-styles/pull/3227)
+* Upload collection item object status layout changed & now needs additional classes to be applied
+
+**Before:**
+```
+<div class="fd-upload-collection__status-group">
+  <span class="fd-object-status fd-object-status--negative">
+    This is a negative status
+  </span>
+</div>
+```
+
+**After:**
+```
+<div class="fd-upload-collection__status-group">
+  <span class="fd-object-status fd-upload-collection__status-group-item fd-object-status--negative">
+    <span class="fd-object-status__text fd-upload-collection__status-group-item-text">This is a negative status</span>
+  </span>
+</div>
+```
+
 ### Fixed Card Layout [#3208](https://github.com/SAP/fundamental-styles/pull/3208)
 Updated component layout.
 
