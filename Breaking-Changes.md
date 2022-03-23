@@ -1,3 +1,10 @@
+## 0.24.0
+
+### Message Box [#3257](https://github.com/SAP/fundamental-styles/pull/3257)
+* changed the names of the icons used in semantic Message Box.
+* Before: sap-icon--question-mark, sap-icon--message-error, sap-icon--message-success, sap-icon--message-warning, sap-icon--message-information
+* Now: sap-icon--sys-help-2, sap-icon--error, sap-icon--sys-enter-2, sap-icon--alert, sap-icon--information
+
 ## 0.22.0
 
 ### Upload collection [#3227](https://github.com/SAP/fundamental-styles/pull/3227)
