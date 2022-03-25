@@ -1,5 +1,56 @@
 ## 0.24.0
 
+### Shellbar [#3254](https://github.com/SAP/fundamental-styles/pull/3254)
+* `.fd-shellbar__counter--overflowed`, `.fd-shellbar__counter--notification` classes removed. Use `fd-button__badge` insted. 
+
+**Before:**
+```
+<button class="fd-button fd-shellbar__button">
+  <i class="sap-icon--bell"></i>
+
+  <span class="fd-counter fd-counter--notification fd-shellbar__counter--notification fd-shellbar__counter--overflowed">251234</span>
+</button>
+```
+**Now:**
+```
+<button class="fd-button fd-shellbar__button">
+  <i class="sap-icon--overflow"></i>
+  <span class="fd-button__badge">251K</span>
+</button>
+```
+
+* Elements classes change to conform BEM metodology.
+  * `.fd-shellbar__input-group__input` => `.fd-shellbar__input-group-input`.
+  * `.fd-shellbar__input-group__addon` => `.fd-shellbar__input-group-addon`.
+
+**Before:**
+```
+<div class="fd-input-group fd-shellbar__input-group">
+  <input type="text" class="fd-input fd-input-group__input fd-shellbar__input-group__input">
+  <span class="fd-input-group__addon fd-shellbar__input-group__addon fd-input-group__addon--button">
+    <button aria-label="navigation-down-arrow-button" class="fd-shellbar__button fd-button">
+      <i class="sap-icon--navigation-down-arrow"></i>
+    </button>
+  </span>
+</div>
+```
+
+**After:**
+```
+<div class="fd-input-group fd-shellbar__input-group">
+  <input type="text" class="fd-input fd-input-group__input fd-shellbar__input-group-input">
+  <span class="fd-input-group__addon fd-shellbar__input-group-addon fd-input-group__addon--button">
+    <button aria-label="navigation-down-arrow-button" class="fd-shellbar__button fd-button">
+      <i class="sap-icon--decline"></i>
+    </button>
+  </span>
+</div>
+```
+
+* Elements classes removed due to not being used.
+  * `.fd-shellbar__button--icon`.
+  * `.fd-shellbar__side-nav-control`
+
 ### Message Box [#3257](https://github.com/SAP/fundamental-styles/pull/3257)
 * changed the names of the icons used in semantic Message Box.
 * Before: sap-icon--question-mark, sap-icon--message-error, sap-icon--message-success, sap-icon--message-warning, sap-icon--message-information
