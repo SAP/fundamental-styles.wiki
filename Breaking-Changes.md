@@ -1,5 +1,18 @@
 ## 0.24.0
 
+### Toolbar [#3269](https://github.com/SAP/fundamental-styles/pull/3269)
+
+* updated the markup for the title element in the Toolbar with Title
+* added a new class for Title used in Toolbar: `fd-toolbar__title`
+
+**Before:**
+
+`<h4>Producs (104)</h4>`
+
+**After:**
+
+`<h4 class="fd-title fd-title--h4 fd-toolbar__title">Products (104)</h4>`
+
 ### Shellbar [#3254](https://github.com/SAP/fundamental-styles/pull/3254)
 * `.fd-shellbar__counter--overflowed`, `.fd-shellbar__counter--notification` classes removed. Use `fd-button__badge` insted. 
 
