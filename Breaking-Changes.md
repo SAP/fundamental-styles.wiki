@@ -1,5 +1,23 @@
 ## 0.24.0
 
+### Calendar [#3273](https://github.com/SAP/fundamental-styles/pull/3273)
+
+* Year & month items, not the day items, should have `fd-button fd-button--transparent` classes from now.
+
+**Before:**
+```
+<td role="gridcell" class="fd-calendar__item">
+    <span class="fd-calendar__text" role="button">2076 - 2086</span>
+</td>
+```
+
+**After:**
+```
+<td role="gridcell" class="fd-calendar__item fd-button fd-button--transparent">
+    <span class="fd-calendar__text" role="button">2076 - 2086</span>
+</td>
+
+
 ### Table [#3299](https://github.com/SAP/fundamental-styles/pull/3299)
 
 * Now you should wrap text in element with `fd-table__text` class to apply text shadow to it.
