@@ -1,5 +1,25 @@
 ## 0.24.0
 
+### Table [#3299](https://github.com/SAP/fundamental-styles/pull/3299)
+
+* Now you should wrap text in element with `fd-table__text` class to apply text shadow to it.
+
+**Before:**
+```
+<!-- Shadow applied on the __cell level -->
+<td class="fd-table__cell">
+    Text
+</td>
+```
+
+**After:**
+```
+<td class="fd-table__cell">
+    <!-- Shadow applied on the __text level -->
+    <span class="fd-table__text">Text</span>
+</td>
+```
+
 ### Toolbar [#3269](https://github.com/SAP/fundamental-styles/pull/3269)
 
 * updated the markup for the title element in the Toolbar with Title
