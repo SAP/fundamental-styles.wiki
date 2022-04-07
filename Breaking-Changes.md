@@ -2,7 +2,21 @@
 
 ### Card [#3262](https://github.com/SAP/fundamental-styles/pull/3262)
 
-* Now you should add fd-card__list class to properly render list cards
+* Now you should add `fd-card__list` class to properly render list cards
+
+**Before:**
+```html
+<div class="fd-card">
+   <!-- Card -->
+</div>
+```
+
+**After:**
+```html
+<div class="fd-card fd-card__list">
+   <!-- Card -->
+</div>
+```
 
 ### Calendar [#3273](https://github.com/SAP/fundamental-styles/pull/3273)
 
