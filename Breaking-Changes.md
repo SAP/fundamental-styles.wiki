@@ -1,5 +1,9 @@
 ## 0.24.0
 
+### Icon Tabs Header [#3301](https://github.com/SAP/fundamental-styles/pull/3301)
+
+* Overflow button instead of positioning itself using position: absolute, now positions using margin-left: auto. It now is always in the end of container
+
 ### Card [#3262](https://github.com/SAP/fundamental-styles/pull/3262)
 
 * Now you should add `fd-card__list` class to properly render list cards
