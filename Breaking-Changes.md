@@ -1,5 +1,9 @@
 ## 0.24.0
 
+### Card [#3262](https://github.com/SAP/fundamental-styles/pull/3262)
+
+* Now you should add fd-card__list class to properly render list cards
+
 ### Calendar [#3273](https://github.com/SAP/fundamental-styles/pull/3273)
 
 * Year & month items, not the day items, should have `fd-button fd-button--transparent` classes from now.
