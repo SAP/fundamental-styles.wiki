@@ -133,6 +133,10 @@
 
 ### Theming [#3231](https://github.com/SAP/fundamental-styles/pull/3231)
 
+Previously theme variables were included in bundles and CSS files were distributed with theme name postfix. Without postfix CSS file was targetting
+default `sap_fiori_3` theme. Since IE11 support it dropped, there is no fallbacks in our builds and because of that theming variables are not directly
+included inside builds
+
 **Before:**
 
 ```html
@@ -143,7 +147,7 @@
 ```html
 <link href='~@sap-theming/theming-base-content/content/Base/baseLib/{themeName}/css_variables.css' rel='stylesheet'>
 <link href='~fundamental-styles/dist/theming/{themeName}.css' rel='stylesheet'>
-<link href='https://unpkg.com/fundamental-styles@prerelease/dist/fundamental-styles.css' rel='stylesheet'>
+<link href='~fundamental-styles/dist/fundamental-styles.css' rel='stylesheet'>
 ```
 
 
