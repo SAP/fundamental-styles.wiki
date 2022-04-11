@@ -129,6 +129,24 @@
 * Before: sap-icon--question-mark, sap-icon--message-error, sap-icon--message-success, sap-icon--message-warning, sap-icon--message-information
 * Now: sap-icon--sys-help-2, sap-icon--error, sap-icon--sys-enter-2, sap-icon--alert, sap-icon--information
 
+## 0.23.0
+
+### Theming [#3231](https://github.com/SAP/fundamental-styles/pull/3231)
+
+**Before:**
+
+```html
+<link href='~fundamental-styles/dist/fundamental-styles-{themeName}.css' rel='stylesheet'>
+```
+**After:**
+
+```html
+<link href='~@sap-theming/theming-base-content/content/Base/baseLib/{themeName}/css_variables.css' rel='stylesheet'>
+<link href='~fundamental-styles/dist/theming/{themeName}.css' rel='stylesheet'>
+<link href='https://unpkg.com/fundamental-styles@prerelease/dist/fundamental-styles.css' rel='stylesheet'>
+```
+
+
 ## 0.22.0
 
 ### Upload collection [#3227](https://github.com/SAP/fundamental-styles/pull/3227)
