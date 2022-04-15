@@ -6,7 +6,7 @@
 
 ### Card [#3262](https://github.com/SAP/fundamental-styles/pull/3262)
 
-* Now you should add `fd-card__list` class to properly render list cards
+* Now you should add `fd-card--list` class to properly render list cards
 
 **Before:**
 ```html
@@ -17,7 +17,7 @@
 
 **After:**
 ```html
-<div class="fd-card fd-card__list">
+<div class="fd-card fd-card--list">
    <!-- Card -->
 </div>
 ```
