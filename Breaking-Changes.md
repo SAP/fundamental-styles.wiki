@@ -22,9 +22,9 @@
 </div>
 ```
 
-### Calendar [#3273](https://github.com/SAP/fundamental-styles/pull/3273)
+### Calendar [#3273](https://github.com/SAP/fundamental-styles/pull/3273), [3357](https://github.com/SAP/fundamental-styles/pull/3357)
 
-* Year & month items, not the day items, should have `fd-button fd-button--transparent` classes from now.
+* Year & month items, not the day items, should have button inside with `fd-button fd-button--transparent` classes.
 
 **Before:**
 ```
@@ -35,8 +35,10 @@
 
 **After:**
 ```
-<td role="gridcell" class="fd-calendar__item fd-button fd-button--transparent">
-    <span class="fd-calendar__text" role="button">2076 - 2086</span>
+<td role="gridcell" class="fd-calendar__itemt">
+    <button class="fd-button fd-button--transparent">
+        <span class="fd-calendar__text" role="button">2076 - 2086</span>
+    </button>
 </td>
 ```
 
