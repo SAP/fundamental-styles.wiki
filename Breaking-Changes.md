@@ -1,5 +1,61 @@
 ## 0.24.0
 
+### Grid List [#3330](https://github.com/SAP/fundamental-styles/pull/3330)
+
+* Class `fd-grid-list__btn-navigation` changed to `fd-grid-list__item-navigation-indicator`, element shouldn't have button classes anymore.
+
+**Before:**
+```
+<button class="fd-button fd-button--compact fd-button--transparent fd-grid-list__btn-navigation" aria-label="Navigation">
+    <i class="sap-icon--navigation-right-arrow"></i>
+</button>
+```
+
+**After:**
+```
+<span class="fd-grid-list__item-navigation-indicator" aria-label="Navigation">
+    <i class="sap-icon--navigation-right-arrow"></i>
+</span>
+```
+
+* Grid List Item Body markup changed.
+
+**Before:**
+```
+<div class="fd-grid-list__item-body">
+    <div class="grid-list-item-body-example">
+        <span class="fd-avatar fd-avatar--s grid-list-item-body-example-avatar" role="presentation"></span>
+        <div>
+            <h4 class="fd-title fd-title--h4">John Li</h4>
+            <p>Product Owner, Company B</p>
+            <div>
+                <p>781 Main Street</p>
+                <p>Anytown, SD 57401</p>
+                <p>USA</p>
+            </div>
+            <a href="#" class="fd-link" tabindex="0">john_li@example.com</a>
+        </div>
+    </div>
+</div>
+```
+
+**After:**
+```
+<div class="fd-grid-list__item-body">
+    <span class="fd-avatar fd-avatar--s fd-grid-list__item-image" role="presentation"></span>
+    <div class="fd-grid-list__item-header">
+        <h4 class="fd-title fd-title--h4 fd-grid-list__item-title">John Li</h4>
+        <span class="fd-grid-list__item-subtitle">Product Owner, Company B</span>
+    </div>
+    <div class="fd-grid-list__item-content">
+        <p>781 Main Street</p>
+        <p>Anytown, SD 57401</p>
+        <p>USA</p>
+        <a href="#" class="fd-link" tabindex="0">john_li@example.com</a>
+    </div>
+</div>
+```
+
 ### Icon Tabs Header [#3301](https://github.com/SAP/fundamental-styles/pull/3301)
 
 * Overflow button instead of positioning itself using position: absolute, now positions using margin-left: auto. It now is always in the end of container
