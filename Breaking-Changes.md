@@ -2,6 +2,20 @@
 
 ### Grid List [#3330](https://github.com/SAP/fundamental-styles/pull/3330)
 
+* Styles file renamed, import changed.
+
+_That matters only if you're importing scss files in you project._
+
+**Before:**
+```
+@import '~fundamental-styles/dist/list-grid';
+```
+
+**After:**
+```
+@import '~fundamental-styles/dist/grid-list';
+```
+
 * Class `fd-grid-list__btn-navigation` changed to `fd-grid-list__item-navigation-indicator`, element shouldn't have button classes anymore.
 
 **Before:**
