@@ -94,7 +94,7 @@ _That matters only if you're importing scss files in you project._
 
 ### Calendar [#3273](https://github.com/SAP/fundamental-styles/pull/3273), [3357](https://github.com/SAP/fundamental-styles/pull/3357)
 
-* Year & month items, not the day items, should have button inside with `fd-button fd-button--transparent` classes.
+* Year & month items, not the day items, should have button inside with `fd-button fd-button--transparent fd-calendar__item-button` classes.
 
 **Before:**
 ```
@@ -105,8 +105,8 @@ _That matters only if you're importing scss files in you project._
 
 **After:**
 ```
-<td role="gridcell" class="fd-calendar__itemt">
-    <button class="fd-button fd-button--transparent">
+<td role="gridcell" class="fd-calendar__item">
+    <button class="fd-button fd-button--transparent fd-calendar__item-button">
         <span class="fd-calendar__text" role="button">2076 - 2086</span>
     </button>
 </td>
