@@ -74,24 +74,6 @@ _That matters only if you're importing scss files in you project._
 
 * Overflow button instead of positioning itself using position: absolute, now positions using margin-left: auto. It now is always in the end of container
 
-### Card [#3262](https://github.com/SAP/fundamental-styles/pull/3262)
-
-* Now you should add `fd-card--list` class to properly render list cards
-
-**Before:**
-```html
-<div class="fd-card">
-   <!-- Card -->
-</div>
-```
-
-**After:**
-```html
-<div class="fd-card fd-card--list">
-   <!-- Card -->
-</div>
-```
-
 ### Calendar [#3273](https://github.com/SAP/fundamental-styles/pull/3273), [3357](https://github.com/SAP/fundamental-styles/pull/3357)
 
 * Year & month items, not the day items, should have button inside with `fd-button fd-button--transparent fd-calendar__item-button` classes.
