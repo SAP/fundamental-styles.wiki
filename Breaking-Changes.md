@@ -1,5 +1,29 @@
 ## 0.24.0
 
+### Slider [#3381](https://github.com/SAP/fundamental-styles/pull/3381)
+
+* Slider handle is now moved outside `fd-slider__track` element.
+
+**Before:**
+```
+<div class="fd-slider__inner">
+            <div class="fd-slider__track">
+                <div class="fd-slider__track-range" style="width: 50%;"></div>
+                <div class="fd-slider__handle" tabindex="0" role="slider" aria-label="slider" aria-valuemin="1" aria-valuemax="100" aria-valuenow="50" style="left: 50%;"></div>
+            </div>
+        </div>
+```
+
+**After:**
+```
+<div class="fd-slider__inner">
+        <div class="fd-slider__handle" tabindex="0" role="slider" aria-label="slider" aria-valuemin="1" aria-valuemax="100" aria-valuenow="50" style="left: 50%;"></div>
+            <div class="fd-slider__track">
+                <div class="fd-slider__track-range" style="width: 50%;"></div>
+            </div>
+        </div>
+```
+
 ### Grid List [#3330](https://github.com/SAP/fundamental-styles/pull/3330)
 
 * Styles file renamed, import changed.
