@@ -1,5 +1,23 @@
 ## 0.24.0
 
+### Tree [#3391](https://github.com/SAP/fundamental-styles/pull/3391)
+
+* Action button now needs additional class `fd-tree__button`
+* Higlight indicator tree containers previously were working only with modifier classes, without base class `has-highlight-indicator`, now they need base class
+**Before:**
+```html
+<div class="fd-tree__item-container has-highlight-indicator--warning">
+    <!-- Content -->
+</div>
+```
+
+**After:**
+```html
+<div class="fd-tree__item-container has-highlight-indicator has-highlight-indicator--warning">
+    <!-- Content -->
+</div>
+```
+
 ### Slider [#3381](https://github.com/SAP/fundamental-styles/pull/3381)
 
 * Slider handle is now moved outside `fd-slider__track` element.
