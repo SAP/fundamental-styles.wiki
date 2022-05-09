@@ -23,6 +23,7 @@
             </div>
         </div>
 ```
+* Range slider now should have modifier class `fd-slider--range`
 
 ### Grid List [#3330](https://github.com/SAP/fundamental-styles/pull/3330)
 
