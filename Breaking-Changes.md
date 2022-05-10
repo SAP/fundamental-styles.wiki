@@ -1,5 +1,34 @@
 ## 0.24.0
 
+### User Menu search field [#3403](https://github.com/SAP/fundamental-styles/pull/3403)
+
+The button from compact input group needs a compact modifier class.
+
+**Before:**
+```
+<div class="fd-input-group">
+    <input class="fd-input fd-input--compact fd-input-group__input" type="text" id="aqwsde118" name="" aria-label="Search" placeholder="Search">
+    <span class="fd-input-group__addon fd-input-group__addon--button fd-input-group__addon--compact">
+        <button class="fd-input-group__button fd-button fd-button--icon fd-button--transparent" aria-label="Search">
+            <i class="sap-icon--search"></i>
+        </button>
+    </span>
+</div>
+```
+
+**After:**
+```
+<div class="fd-input-group">
+    <input class="fd-input fd-input--compact fd-input-group__input" type="text" id="aqwsde118" name="" aria-label="Search" placeholder="Search">
+    <span class="fd-input-group__addon fd-input-group__addon--button fd-input-group__addon--compact">
+        <button class="fd-input-group__button fd-button fd-button--icon fd-button--transparent fd-button--compact" aria-label="Search">
+            <i class="sap-icon--search"></i>
+        </button>
+    </span>
+</div>
+```
+
+
 ### Tree [#3391](https://github.com/SAP/fundamental-styles/pull/3391)
 
 * Action button now needs additional class `fd-tree__button`
