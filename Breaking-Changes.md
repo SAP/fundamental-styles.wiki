@@ -1,5 +1,29 @@
 ## 0.24.0
 
+### Shellbar [#3406](https://github.com/SAP/fundamental-styles/pull/3406)
+
+* Shellbar actions should have `fd-button--transparent` class from now
+
+**Before:**
+```
+<div class="fd-shellbar__action fd-shellbar__action--desktop">
+  <button class="fd-button fd-shellbar__button" aria-label="Notifications">
+    <i class="sap-icon--bell"></i>
+    <span class="fd-button__badge">251K</span>
+  </button>
+</div>
+```
+
+**After:**
+```
+<div class="fd-shellbar__action fd-shellbar__action--desktop">
+  <button class="fd-button fd-button--transparent fd-shellbar__button" aria-label="Notifications">
+    <i class="sap-icon--bell"></i>
+    <span class="fd-button__badge">251K</span>
+  </button>
+</div>
+```
+
 ### User Menu search field [#3403](https://github.com/SAP/fundamental-styles/pull/3403)
 
 The button from compact input group needs a compact modifier class.
