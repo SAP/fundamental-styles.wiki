@@ -220,7 +220,7 @@ _That matters only if you're importing scss files in you project._
 * Now you should wrap text in element with `fd-table__text` class to apply text shadow to it.
 
 **Before:**
-```
+```html
 <!-- Shadow applied on the __cell level -->
 <td class="fd-table__cell">
     Text
@@ -228,7 +228,7 @@ _That matters only if you're importing scss files in you project._
 ```
 
 **After:**
-```
+```html
 <td class="fd-table__cell">
     <!-- Shadow applied on the __text level -->
     <span class="fd-table__text">Text</span>
@@ -242,17 +242,21 @@ _That matters only if you're importing scss files in you project._
 
 **Before:**
 
-`<h4>Producs (104)</h4>`
+```html
+<h4>Producs (104)</h4>
+```
 
 **After:**
 
-`<h4 class="fd-title fd-title--h4 fd-toolbar__title">Products (104)</h4>`
+```html
+<h4 class="fd-title fd-title--h4 fd-toolbar__title">Products (104)</h4>
+```
 
 ### Shellbar [#3254](https://github.com/SAP/fundamental-styles/pull/3254)
-* `.fd-shellbar__counter--overflowed`, `.fd-shellbar__counter--notification` classes removed. Use `fd-button__badge` insted. 
+* `.fd-shellbar__counter--overflowed`, `.fd-shellbar__counter--notification` classes removed. Use `fd-button__badge` insted.
 
 **Before:**
-```
+```html
 <button class="fd-button fd-shellbar__button">
   <i class="sap-icon--bell"></i>
 
@@ -260,7 +264,7 @@ _That matters only if you're importing scss files in you project._
 </button>
 ```
 **Now:**
-```
+```html
 <button class="fd-button fd-shellbar__button">
   <i class="sap-icon--overflow"></i>
   <span class="fd-button__badge">251K</span>
@@ -268,11 +272,11 @@ _That matters only if you're importing scss files in you project._
 ```
 
 * Elements classes change to conform BEM metodology.
-  * `.fd-shellbar__input-group__input` => `.fd-shellbar__input-group-input`.
-  * `.fd-shellbar__input-group__addon` => `.fd-shellbar__input-group-addon`.
+    * `.fd-shellbar__input-group__input` => `.fd-shellbar__input-group-input`.
+    * `.fd-shellbar__input-group__addon` => `.fd-shellbar__input-group-addon`.
 
 **Before:**
-```
+```html
 <div class="fd-input-group fd-shellbar__input-group">
   <input type="text" class="fd-input fd-input-group__input fd-shellbar__input-group__input">
   <span class="fd-input-group__addon fd-shellbar__input-group__addon fd-input-group__addon--button">
@@ -284,7 +288,7 @@ _That matters only if you're importing scss files in you project._
 ```
 
 **After:**
-```
+```html
 <div class="fd-input-group fd-shellbar__input-group">
   <input type="text" class="fd-input fd-input-group__input fd-shellbar__input-group-input">
   <span class="fd-input-group__addon fd-shellbar__input-group-addon fd-input-group__addon--button">
@@ -296,8 +300,8 @@ _That matters only if you're importing scss files in you project._
 ```
 
 * Elements classes removed due to not being used.
-  * `.fd-shellbar__button--icon`.
-  * `.fd-shellbar__side-nav-control`
+    * `.fd-shellbar__button--icon`.
+    * `.fd-shellbar__side-nav-control`
 
 ### Message Box [#3257](https://github.com/SAP/fundamental-styles/pull/3257)
 * changed the names of the icons used in semantic Message Box.
@@ -332,7 +336,7 @@ included inside builds
 * Upload collection item object status layout changed & now needs additional classes to be applied
 
 **Before:**
-```
+```html
 <div class="fd-upload-collection__status-group">
   <span class="fd-object-status fd-object-status--negative">
     This is a negative status
@@ -341,7 +345,7 @@ included inside builds
 ```
 
 **After:**
-```
+```html
 <div class="fd-upload-collection__status-group">
   <span class="fd-object-status fd-upload-collection__status-group-item fd-object-status--negative">
     <span class="fd-object-status__text fd-upload-collection__status-group-item-text">This is a negative status</span>
@@ -357,7 +361,7 @@ Updated component layout.
 * `height` or `max-height` now required for the container element.
 
 **Before:**
-```
+```html
 <div class="fd-fixed-card-layout__card-layout">
   <div class="fd-fixed-card-layout__column">
     <div class="fx-fixed-card-layout__card">
@@ -370,7 +374,7 @@ Updated component layout.
 ```
 
 **After:**
-```
+```html
 <div class="fd-fixed-card-layout__card-layout fd-fixed-card-layout__card-layout--columns-3" style="height: 1000px">
   <div class="fx-fixed-card-layout__card">
   </div>
@@ -416,7 +420,7 @@ Updated Info Label types
 - use icon instead of object status in the semantic container
 
 **Before:**
-```
+```html
 <div class="fn-notification__semantic-container">
     <div class="fn-object-status fn-object-status--positive">
       <span class="sap-icon sap-icon--status-positive"></span>
@@ -426,7 +430,7 @@ Updated Info Label types
 ```
 
 **After:**
-```
+```html
 <div class="fn-notification__semantic-container">
     <span class="sap-icon sap-icon--status-positive"></span>
     <span class="fn-notification__semantic-title">Positive</span>
@@ -436,14 +440,14 @@ Updated Info Label types
 
 
 **Before:**
-```
+```html
 <button class="fn-button fn-button--layout fn-button--icon-only" aria-label="More">
       <span class="sap-icon sap-icon--decline"></span>
 </button>
 ```
 
 **After:**
-```
+```html
 <button class="fn-nested-button" aria-label="nested button">
     <span class="sap-icon sap-icon--decline"></span>
 </button>
@@ -453,8 +457,8 @@ Updated Info Label types
 ### Fiori Next Message Strip [#3192](https://github.com/SAP/fundamental-styles/pull/3192)
 - added a new modifier class `.fn-message-strip--dismissible` for when the message strip is dismissible (has a close button)
 - use Nested instead of Layout for the close button of the Message strip
-**Before:**
-```
+  **Before:**
+```html
 <div class="fn-message-strip">
   <span class="fn-message-strip__text">Information (default) Message Strip Text</span>
   <button class="fn-button fn-button--layout fn-button--icon-only fn-message-strip__close-button" aria-label="Close">
@@ -464,7 +468,7 @@ Updated Info Label types
 ```
 
 **After:**
-```
+```html
 <div class="fn-message-strip fn-message-strip--dismissible">
     <span class="fn-message-strip__text">Information (default) Message Strip Text</span>
     <button class="fn-nested-button fn-message-strip__close-button" aria-label="close">
@@ -476,7 +480,7 @@ Updated Info Label types
 ### Fiori Next Card [#3177](https://github.com/SAP/fundamental-styles/pull/3177)
 
 **Before:**
-```
+```html
 <div class="fn-card">
   <div class="fn-card__title-icon-button-container">
     <div class="fn-avatar fn-avatar--xs fn-avatar--circle fn-card__title-icon">...</div>
@@ -490,7 +494,7 @@ Updated Info Label types
 ```
 
 **After:**
-```
+```html
 <div class="fn-card">
    <div class="fn-card__header">
        <span class="fn-icon fn-icon--sys-help-2">...</span>
@@ -509,12 +513,12 @@ Updated Info Label types
 - More element now supports cozy & compact modes. To show more element in compact mode `fd-pagination__more--compact` class required.
 
 **Before**
-```js
+```html
 <span class='fd-pagination__more' role='presentation'></span>
 ```
 
 **After**
-```js
+```html
 <span class='fd-pagination__more fd-pagination__more--compact' role='presentation'></span>
 ```
 
@@ -524,14 +528,14 @@ Updated Info Label types
 - Add an additional label with class `.fd-pagination__label` after the input in the mobile mode with the number of pages available.
 
 **Before**
-```
+```html
 <label class='fd-form-label fd-pagination__label' for='cozyPageInput'>Page:</label>
 
 <input id='cozyPageInput' class='fd-input fd-pagination__input' type='number' min='1' max='500' value='500' required />
 ```
 
 **After**
-```
+```html
 <label class='fd-form-label fd-pagination__label' for='cozyPageInput'>Page:</label>
 
 <input id='cozyPageInput' class='fd-input fd-pagination__input' type='number' min='1' max='500' value='500' required />
@@ -546,7 +550,7 @@ Updated Info Label types
 - added new classes: `.fn-tabs--positive`, `.fn-tabs--critical`, `.fn-tabs--negative`, `.fn-tabs--multi-instance`, `.fn-tabs__icon`, `.fn-tabs__text`, `.fn-tabs__button`
 
 Before:
-```
+```html
 <ul class="fn-tabs" role="tablist">
     <li role="tab" tabindex="0" class="fn-tabs__item fn-tabs__item--selected">One</li>
     <li role="tab" tabindex="0" class="fn-tabs__item">Two</li>
@@ -554,7 +558,7 @@ Before:
 ```
 
 After:
-```
+```html
 <ul class="fn-tabs" role="tablist">
         <li role="tab" tabindex="0" class="fn-tabs__item fn-tabs__item--selected">
             <div class="fn-tabs__icon">
@@ -579,7 +583,7 @@ BREAKING CHANGE:
 - Select: removed all `.fn-select` classes: `.fn-select`, `.fn-select__menu`, `.fn-select__item`, `.fn-select__input`
 
 **Before:**
-```
+```html
 <div class="fn-select">
     <div class="fn-text-field">
       <label class="fn-text-field__label" for="field-1">Standard Selector</label>
@@ -599,7 +603,7 @@ BREAKING CHANGE:
 ```
 
 **After:**
-```
+```html
 <div class="fn-input fn-input--select" tabindex="0">
     <input class="fn-input__text-field" type="text" id="field-1" placeholder="Placeholder" tabindex="-1" />
     <div class="fn-input__border"></div>
@@ -612,7 +616,7 @@ BREAKING CHANGE:
 - Search: removed `.fn-search__icon`, `.fn-search__button`, `.fn-search__clear`
 
 **Before:**
-```
+```html
 <div class="fn-search">
     <span class="sap-icon sap-icon--search fn-search__icon"></span>
     <input type="search" class="fn-search__input" placeholder="Search everything" />
@@ -626,18 +630,18 @@ BREAKING CHANGE:
 ```
 
 **After:**
-```
- <div class="fn-search">
+```html
+<div class="fn-search">
     <span class="sap-icon sap-icon--search"></span>
     <input type="search" class="fn-search__input" placeholder="Search everything" />
     <span class="sap-icon sap-icon--navigation-right-arrow"></span>
- </div>
+</div>
 ```
 
 - Text Field: removed all `.fn-text-field` classes: `.fn-text-field`, `.fn-text-field__label`, `.fn-text-field__input-container`, `.fn-text-field__input`, `.fn-text-field__input-border`
 
 **Before:**
-```
+```html
 <div class="fn-text-field">
     <label class="fn-text-field__label" for="field-1">Label</label>
     <div class="fn-text-field__input-container">
@@ -648,7 +652,7 @@ BREAKING CHANGE:
 ```
 
 **After:**
-```
+```html
 <div class="fn-input">
     <input class="fn-input__text-field" type="text" id="field-1" placeholder="Placeholder" />
     <div class="fn-input__border"></div>
@@ -660,7 +664,7 @@ BREAKING CHANGE:
 - `.fn-fieldset`, `fn-fieldset--full-width` and `fn-fieldset--horizontal` new classes
 
 Before:
-```
+```html
 <div style="width: 10rem">
     <label class="fn-checkbox fn-checkbox--group" tabindex="0">
       <input class="fn-checkbox__input" type="checkbox" checked="checked" tabindex="-1">
@@ -676,7 +680,7 @@ Before:
 ```
 
 After:
-```
+```html
 <fieldset class="fn-fieldset">
     <label class="fn-checkbox" tabindex="0">
       <input class="fn-checkbox__input" type="checkbox" name="checkbox_group" tabindex="-1" aria-label="checkbox" checked="checked">
@@ -720,7 +724,7 @@ The layout of the component has totally changed. Mobile mode implemented. Please
 
 
 Before:
-```
+```html
 <div class="fd-pagination">
   <span class="fd-pagination__total">500 items</span>
   <nav class="fd-pagination__nav">
@@ -738,7 +742,7 @@ Before:
 ```
 
 Now:
-```
+```html
 <div class="fd-pagination">
   <!-- Optional -->
   <div class="fd-pagination__per-page">
@@ -791,14 +795,14 @@ Now:
 - **Checkbox:** introduced a new element with a class `.fd-checkbox__label-container` that is necessary for the fake focus and the new way of implementing the tri-state.
 
 Before:
-```
+```html
 <label class="fd-checkbox__label">
     <span class="fd-checkbox__text">Apple</span>
 </label>
 ```
 
 Now:
-```
+```html
 <label class="fd-checkbox__label">
     <div class="fd-checkbox__label-container">
         <span class="fd-checkbox__text">Apple</span>
@@ -809,7 +813,7 @@ Now:
 - **Checkbox:** introduced a new modifier class for the label `.fd-checkbox__label--required` for when the Checkbox is a required element. It replaces the `.fd-from-label--required` modifier class.
 
 Before:
-```
+```html
 <input type="checkbox" class="fd-checkbox">
 <label class="fd-checkbox__label fd-form-label--required">
     <span class="fd-checkbox__text">Required Checkbox</span>
@@ -817,7 +821,7 @@ Before:
 ```
 
 Now:
-```
+```html
 <input type="checkbox" class="fd-checkbox">
 <label class="fd-checkbox__label fd-checkbox__label--required">
     <span class="fd-checkbox__text">Required Checkbox</span>
@@ -827,28 +831,28 @@ Now:
 ### Added modifier classes for Dialog [#2877](https://github.com/SAP/fundamental-styles/pull/2877)
 - Added new modifier `.fd-dialog--no-backdrop` that is needed, if dialog is used without overlay. Centers the dialog vertically and horizontally
 
-Before: 
-```
+Before:
+```html
 <section class="fd-dialog">
   ...
 ```
 
 After:
-```
+```html
 <section class="fd-dialog fd-dialog--no-backdrop">
   ...
 ```
 
 - Added new modifier `.fd-dialog--targeted`, that should be used, if dialog is attached to the specific element, not body
 
-Before: 
-```
+Before:
+```html
 <section class="fd-dialog">
   ...
 ```
 
 After:
-```
+```html
 <section class="fd-dialog fd-dialog--targeted">
   ...
 ```
@@ -859,8 +863,8 @@ After:
 ### Added modifier class for Icon Tab Bar [#2864](https://github.com/SAP/fundamental-styles/pull/2864)
 - Added new modifier `.fd-icon-tab-bar__item--dnd-separator-end` to be able to put separator after the tab element
 
-Before: 
-```
+Before:
+```html
 <li role="presentation" class="fd-icon-tab-bar__item fd-icon-tab-bar__item--dnd-separator">
     <a role="tab" class="fd-icon-tab-bar__tab" href="#section1-1" id="tab1-1">
         <span class="fd-icon-tab-bar__tag">Insert After Item</span>
@@ -870,7 +874,7 @@ Before:
 ```
 
 After:
-```
+```html
 <li role="presentation" class="fd-icon-tab-bar__item fd-icon-tab-bar__item--dnd-separator-end">
     <a role="tab" class="fd-icon-tab-bar__tab" href="#section1-1" id="tab1-1">
         <span class="fd-icon-tab-bar__tag">Insert After Item</span>
@@ -882,7 +886,7 @@ After:
 - Removed additional modifier `.fd-icon-tab-bar__item--dnd-separator-vertical`, that was necessary for nested tabs. Now it's not needed
 
 Before:
-```
+```html
 <li tabindex="-1" role="listitem" aria-level="1" class="fd-list__item fd-list__item--link fd-icon-tab-bar__list-item fd-icon-tab-bar__item--dnd-separator fd-icon-tab-bar__item--dnd-separator-vertical">
     <a tabindex="0" class="fd-list__link fd-icon-tab-bar__list-link">
         <span class="fd-list__title">Insert Before Subsection</span>
@@ -892,7 +896,7 @@ Before:
 ```
 
 After:
-```
+```html
 <li tabindex="-1" role="listitem" aria-level="1" class="fd-list__item fd-list__item--link fd-icon-tab-bar__list-item fd-icon-tab-bar__item--dnd-separator">
     <a tabindex="0" class="fd-list__link fd-icon-tab-bar__list-link">
         <span class="fd-list__title">Insert Before Subsection</span>
@@ -907,13 +911,13 @@ After:
 - introduced a wrapper element for Tool Header and Navigation IconTabBar:
 
 Before:
-```
+```html
 <div class="fd-tool-header">...</div>
 <div class="fd-icon-tab-bar fd-icon-tab-bar--navigation fd-icon-tab-bar--sm">...</div>
 ```
 
 Now:
-```
+```html
 <div class="fd-horizontal-navigation">
     <div class="fd-tool-header">...</div>
     <div class="fd-icon-tab-bar fd-icon-tab-bar--navigation fd-icon-tab-bar--navigation-horizontal fd-icon-tab-bar--sm">...</div>
@@ -923,12 +927,12 @@ Now:
 - introduced an additional modifier class `.fd-icon-tab-bar--navigation-horizontal` to IconTabBar when used in Horizontal Navigation:
 
 Before:
-```
+```html
 <div class="fd-icon-tab-bar fd-icon-tab-bar--navigation fd-icon-tab-bar--sm">...</div>
 ```
 
 Now:
-```
+```html
 <div class="fd-icon-tab-bar fd-icon-tab-bar--navigation fd-icon-tab-bar--navigation-horizontal fd-icon-tab-bar--sm">...</div>
 ```
 
@@ -937,49 +941,49 @@ Now:
 
 - Added new modifier `.fd-nested-list--popover` to display nested list inside a popover.
 
-Before: 
-```
+Before:
+```html
 <ul class="fd-nested-list">
   ...
 ```
 
 After:
-```
+```html
 <ul class="fd-nested-list fd-nested-list--popover">
   ...
 ```
 
 #### Added missing styles for icon tab bar [#2634](https://github.com/SAP/fundamental-styles/pull/2634)
 
-- Added new modifier `.fd-icon-tab-bar__header--left-offset` when left overflow button are shown 
-Before: 
-```
+- Added new modifier `.fd-icon-tab-bar__header--left-offset` when left overflow button are shown
+  Before:
+```html
 <ul class="fd-icon-tab-bar__header">
   ...
 ```
 
 After:
-```
+```html
 <ul class="fd-icon-tab-bar__header fd-icon-tab-bar__header--left-offset">
   ...
 ```
 
 - Added new modifieres with semantic colors for list items inside popover `.fd-icon-tab-bar__list-item--informative`, `.fd-icon-tab-bar__list-item--positive`, `.fd-icon-tab-bar__list-item--negative`, `.fd-icon-tab-bar__list-item--critical`
-Before: 
-```
+  Before:
+```html
 <li class="fd-icon-tab-bar__list-item">
   ...
 ```
 
 After:
-```
+```html
 <li class="fd-icon-tab-bar__list-item fd-icon-tab-bar__list-item--informative">
 
 ...
 ```
 
 - Added new html structure for list of icon type items
-```
+```html
 <span class="fd-icon-tab-bar__list-item-icon-container">
   <span class="fd-list__icon fd-icon-tab-bar__list-item-icon">
     <i class="sap-icon--letter"></i>
@@ -992,14 +996,14 @@ After:
 
 - Display mode modifier class change from `is-display-mode` to `fd-rating-indicator--display-mode`.
 
-Before: 
-```
+Before:
+```html
 <div class="fd-rating-indicator is-display-mode">
   ...
 ```
 
 After:
-```
+```html
 <div class="fd-rating-indicator fd-rating-indicator--display-mode">
   ...
 ```
@@ -1007,14 +1011,14 @@ After:
 #### Icon Tab Bar [#2600](https://github.com/SAP/fundamental-styles/pull/2600)
 - Added an additional modifier class `fd-icon-tab-bar__item--overflow` to `fd-icon-tab-bar__item` for the `li` element wrapping the overflow button
 
-Before: 
-``` 
+Before:
+```html
 <li role="presentation" class="fd-icon-tab-bar__item">
   <button class="fd-icon-tab-bar__overflow">.....</button>
 </li>
 ```
 After:
-```
+```html
  <li role="presentation" class="fd-icon-tab-bar__item fd-icon-tab-bar__item--overflow">
   <button class="fd-icon-tab-bar__overflow">.....</button>
 </li>
@@ -1022,12 +1026,12 @@ After:
 
 - Added an additional modifier class `fd-icon-tab-bar__popover-body` to `fd-popover__body` for the overflow
 
-Before: 
-``` 
+Before:
+```html
 <div class="fd-popover__body fd-popover__body--no-arrow fd-popover__body--right" aria-hidden="false">...</div>
 ```
 After:
-```
+```html
 <div class="fd-popover__body fd-popover__body--no-arrow fd-popover__body--right fd-icon-tab-bar__popover-body" aria-hidden="false">...</div>
 ```
 
@@ -1036,54 +1040,53 @@ After:
 #### Toolbar [#2589](https://github.com/SAP/fundamental-styles/pull/2589)
 - Modified class name as per BEM naming convention `fd-toolbar__overflow`
 
-Before: 
-``` 
- <div class="fd-toolbar__overflow__body">
+Before:
+```html
+<div class="fd-toolbar__overflow__body">
 ```
 
 After:
-```
+```html
  <div class="fd-toolbar__overflow">
 ```
 
 - Added modifiers for overflow body elements `fd-toolbar__button`, `fd-toolbar__button--menu`
 
-Before: 
-``` 
+Before:
+```html
 <button class="fd-button fd-button--compact fd-button--transparent">Edit</button>
 ```
 
 After:
-```
- <button class="fd-button fd-button--compact fd-button--transparent fd-toolbar__overflow-button">Edit</button>
- <button class="fd-button fd-button--compact fd-button--transparent fd-button--menu fd-toolbar__overflow-button fd-toolbar__overflow-button-- 
-  menu">
+```html
+<button class="fd-button fd-button--compact fd-button--transparent fd-toolbar__overflow-button">Edit</button>
+<button class="fd-button fd-button--compact fd-button--transparent fd-button--menu fd-toolbar__overflow-button fd-toolbar__overflow-button--menu">
      <span class="fd-button__text">Menu Button</span>
      <i class="sap-icon--slim-arrow-down"></i>
 </button>
 ```
 
-- Changed `fd-toolbar__overflow__label` class name to `fd-toolbar__overflow-label` 
+- Changed `fd-toolbar__overflow__label` class name to `fd-toolbar__overflow-label`
 
-Before: 
-``` 
- <label class="fd-label fd-toolbar__overflow__label">Label</label>
+Before:
+```html
+<label class="fd-label fd-toolbar__overflow__label">Label</label>
 ```
 
 After:
-```
+```html
  <label class="fd-label fd-toolbar__overflow-label">Label</label>
 ```
 
 - Changed `fd-toolbar__overflow__form__label` class name to `fd-toolbar__overflow-form-label` with modifier class  `fd-toolbar__overflow-form-label--text`
 
-Before: 
-``` 
+Before:
+```html
 <label class="fd-form-label fd-toolbar__overflow__form__label">Form label</label>
 ```
 
 After:
-```
+```html
 <label class="fd-form-label fd-toolbar__overflow-form-label fd-toolbar__overflow-form-label--text">Form label</label>
 ```
 
@@ -1091,14 +1094,14 @@ After:
 - Added a modifier class `fd-grid-list__btn-navigation` to the navigation button to support RTL.
 
 Before:
-```
+```html
 <button class="fd-button fd-button--compact fd-button--transparent" aria-label="Navigation">
     <i class="sap-icon--navigation-right-arrow"></i>
 </button>
 ```
 
 After:
-```
+```html
 <button class="fd-button fd-button--compact fd-button--transparent fd-grid-list__btn-navigation" aria-label="Navigation">
     <i class="sap-icon--navigation-right-arrow"></i>
 </button>
@@ -1109,7 +1112,7 @@ After:
 - From now adding modifier classes `fd-table__checkbox` and `fd-table__checkbox-label` to the checkboxes inside the table is required to have appropriate styles.
 
 Before:
-```
+```html
   <td class="fd-table__cell fd-table__cell--checkbox">
     <input aria-label="checkbox" type="checkbox" class="fd-checkbox fd-checkbox--compact" id="Ai4HF611">
     <label class="fd-checkbox__label" for="Ai4HF611"></label>
@@ -1117,7 +1120,7 @@ Before:
 ```
 
 After:
-```
+```html
   <td class="fd-table__cell fd-table__cell--checkbox">
     <input aria-label="checkbox" type="checkbox" class="fd-checkbox fd-checkbox--compact fd-table__checkbox" id="Ai4HF611">
     <label class="fd-checkbox__label fd-table__checkbox-label" for="Ai4HF611"></label>
@@ -1129,11 +1132,11 @@ After:
 - Added modifier class `fd-slider--lg` to slider component to prevent the slider-handle from getting out of the slider container.
 
 Before:
-```
+```html
   <div class="fd-slider">
 ```
 After:
-```
+```html
   <div class="fd-slider fd-slider--lg">
 ```
 #### Bar [#2480](https://github.com/SAP/fundamental-styles/pull/2480)
@@ -1141,13 +1144,13 @@ After:
 - Added modifier class `fd-bar__element--title` class to bar component when title is placed as first element to add 0.5rem padding to it as per visual core.
 
 Before:
-```
+```html
 <div class="fd-bar__element">  
 <h6 class="fd-title fd-title--h6" aria-label="text">TEXT</h6>
 </div>
 ```
 After:
-```
+```html
 <div class="fd-bar__element fd-bar__element--title">
 <h6 class="fd-title fd-title--h6" aria-label="text">TEXT</h6>
 </div>
@@ -1156,30 +1159,30 @@ After:
 
 #### Form Grid [#2371](https://github.com/SAP/fundamental-styles/pull/2371)
 
-- Added a new modifier class to fd-row to achieve even alignment of its elements:`fd-row--top` in a form. 
+- Added a new modifier class to fd-row to achieve even alignment of its elements:`fd-row--top` in a form.
 
 Before:
-```
+```html
 <div class="fd-row">
 ```
 After:
-```
+```html
 <div class="fd-row fd-row--top">
 ```
 
 #### Table [#2384](https://github.com/SAP/fundamental-styles/pull/2384)
 
-- To have special border after last fixed (freeze) column applying `fd-table__cell--fixed-last` class is required. 
+- To have special border after last fixed (freeze) column applying `fd-table__cell--fixed-last` class is required.
 
 Before:
 
-```
+```html
 <th class="fd-table__cell fd-table__cell--fixed" scope="row">Row header</th>
 ```
 
 After:
 
-```
+```html
 <th class="fd-table__cell fd-table__cell--fixed fd-table__cell--fixed-last" scope="row">Row header</th>
 ```
 
@@ -1189,13 +1192,13 @@ After:
 
 Before:
 
-```
+```html
 <span class="fd-status-indicator__label fd-status-indicator__label--lg">100%</span>
 ```
 
 After:
 
-```
+```html
 <span class="fd-status-indicator__label fd-status-indicator__label--lg fd-status-indicator__label--right">100%</span>
 ```
 
@@ -1205,7 +1208,7 @@ After:
 
 Before:
 
-```
+```html
 <div class="fd-form-item">
     <input type="radio" class="fd-radio" id="pDidh761" name="radio1" checked>
     <label class="fd-radio__label" for="pDidh761">
@@ -1216,7 +1219,7 @@ Before:
 
 After:
 
-```
+```html
 <div class="fd-form-item">
     <div class="fd-radio__wrapper">
         <input type="radio" class="fd-radio" id="pDidh761" name="radio1" checked>
@@ -1237,7 +1240,7 @@ After:
 Added `.fd-avatar-group__popover-control` class to `.fd-popover__control`.
 
 Before:
-```
+```html
 <div class="fd-popover__control">
     <div class="fd-avatar-group fd-avatar-group--group-type fd-avatar-group--m" 
          role="button" 
@@ -1253,7 +1256,7 @@ Before:
 
 After:
 
-```
+```html
 <div class="fd-popover__control fd-avatar-group__popover-control"
      role="button"
      tabindex="0"
@@ -1271,7 +1274,7 @@ After:
 `role` changed to `img`, added `alt` and `title` instead of `aria-label`.
 
 Before:
-```
+```html
 <div class="fd-avatar-group__item">
     <span class="fd-avatar fd-avatar--m fd-avatar--circle fd-avatar--border" aria-label="John Carter">
         <i class="fd-avatar__icon sap-icon--account" role="presentation"></i>
@@ -1280,7 +1283,7 @@ Before:
 ```
 
 After:
-```
+```html
 <div class="fd-avatar-group__item">
     <span class="fd-avatar fd-avatar--m fd-avatar--circle fd-avatar--border" role="img" alt="John Carter" title="John Carter">
         <i class="fd-avatar__icon sap-icon--account" role="presentation"></i>
@@ -1299,7 +1302,7 @@ renamed class from fd-status-indicator--htext  to `fd-status-indicator--horizont
 
 Before:
 
-```
+```html
 <div class="fd-status-indicator fd-status-indicator--critical">
     <span class="fd-status-indicator--lg__text fd-status-indicator--positive__text">100%</span>
     <svg class="fd-status-indicator--lg--text" ...>....
@@ -1308,7 +1311,7 @@ Before:
 ...
 ```
 After:
-```
+```html
 <div class="fd-status-indicator fd-status-indicator--critical fd-status-indicator--lg">
     <span class=" fd-status-indicator__label--md">100%</span>
     <svg class="fd-status-indicator__svg" ...>....
@@ -1321,7 +1324,7 @@ After:
 #### Avatar - change `role` from `presentation` to `img` [#2169](https://github.com/SAP/fundamental-styles/pull/2169) - [more info](https://dequeuniversity.com/rules/axe/4.1/presentation-role-conflict?application=axeAPI)
 
 Before:
-```
+```html
 <span aria-label="John Doe"
       class="fd-avatar fd-avatar--m fd-avatar--circle fd-avatar--border fd-avatar--thumbnail"
       role="presentation"
@@ -1330,7 +1333,7 @@ Before:
 ```
 
 After:
-```
+```html
 <span aria-label="John Doe"
       class="fd-avatar fd-avatar--m fd-avatar--circle fd-avatar--border fd-avatar--thumbnail"
       role="img"
@@ -1341,7 +1344,7 @@ After:
 #### Generic Tile - profile image - change `role` from `presentation` to `img` [#2169](https://github.com/SAP/fundamental-styles/pull/2169) - [more info](https://dequeuniversity.com/rules/axe/4.1/presentation-role-conflict?application=axeAPI)
 
 Before:
-```
+```html
 <span aria-label="Profile Image"
       class="fd-tile__profile-img"
       role="presentation"
@@ -1350,7 +1353,7 @@ Before:
 ```
 
 After:
-```
+```html
 <span aria-label="Profile Image"
       class="fd-tile__profile-img"
       role="img"
@@ -1361,7 +1364,7 @@ After:
 #### popover - body - add `aria-label` [#2169](https://github.com/SAP/fundamental-styles/pull/2169) - [more info](https://dequeuniversity.com/rules/axe/4.1/aria-dialog-name?application=axeAPI)
 
 Before:
-```
+```html
 <section aria-hidden="false"
          class="fd-popover__body fd-popover__body--no-arrow"
          id="popoverHSF3"
@@ -1371,7 +1374,7 @@ Before:
 ```
 
 After:
-```
+```html
 <section aria-hidden="false"
          aria-label="Popover Content"
          class="fd-popover__body fd-popover__body--no-arrow"
@@ -1390,7 +1393,7 @@ After:
 
 Before:
 
-```
+```html
 <table class="fd-table">
   <thead class="fd-table__header">
 ...
@@ -1408,7 +1411,7 @@ Before:
 
 After:
 
-```
+```html
 <table class="fd-table">
   <thead class="fd-table__header">
 ...
@@ -1433,13 +1436,13 @@ change in the markup for List Group Header, now the text is wrapped in a span wi
 Affected components: combobox-input, standard list, multi combobox, multi input, select
 
 Before:
-```
+```html
 <li role="listitem" class="fd-list__group-header">
     Group header 1
 </li>
 ```
 Now:
-```
+```html
 <li role="listitem" class="fd-list__group-header">
     <span class="fd-list__title">Group header 1</span>
  </li>
@@ -1453,7 +1456,7 @@ Now:
 
 #### Before
 
-```
+```html
 <div class="fd-bar">
   <div class="fd-bar__left">
     <div class="fd-bar__element">
@@ -1468,7 +1471,7 @@ Now:
 
 #### After
 
-```
+```html
 <div class="fd-bar">
   <div class="fd-bar__left">
     <div class="fd-bar__element">
@@ -1506,7 +1509,7 @@ Now:
 ### Switch - [#1949](https://github.com/SAP/fundamental-styles/pull/1949)
 Class naming of the Switch component has been changed:
 #### FROM:
-```
+```sass
 .fd-switch__label
     .fd-switch__text
     .fd-switch
@@ -1518,7 +1521,7 @@ Class naming of the Switch component has been changed:
 ```
 
 #### TO:
-```
+```sass
 .fd-switch
     .fd-switch__text
     .fd-switch__control
@@ -1536,7 +1539,7 @@ Class naming of the Switch component has been changed:
 Semantic icons are added separately: <i class="sap-icon--message-error"></i>
 
 Before:
-```
+```html
 <header class="fd-bar fd-bar--header fd-message-box__header">
     <div class="fd-bar__left">
         <div class="fd-bar__element">
@@ -1547,7 +1550,7 @@ Before:
 ```
 
 Now:
-```
+```html
 <header class="fd-bar fd-bar--header fd-message-box__header">
     <div class="fd-bar__left">
         <div class="fd-bar__element">
@@ -1566,7 +1569,7 @@ Remove modifier class `fd-dynamic-page__collapsible-header-container--collapsed`
 
 ## 0.13.0
 
-### Inline Help - [#1871](https://github.com/SAP/fundamental-styles/pull/1871) 
+### Inline Help - [#1871](https://github.com/SAP/fundamental-styles/pull/1871)
 Remove component Inline Help
 
 ### Localization Editor - [#1756](https://github.com/SAP/fundamental-styles/pull/1756)
@@ -1586,11 +1589,13 @@ Breadcrub expand icon requires to `sap-icon--slim-arrow-down` class to add an ic
 ### Title - [#1338](https://github.com/SAP/fundamental-styles/pull/1338/files)
 `fd-title` element has been introduced inside:
 - ActionBar:
-Before:
-`<h3 class="fd-action-bar__title">Page Title</h3>`
+  Before:
+```html
+  <h3 class="fd-action-bar__title">Page Title</h3>
+```
 
 After:
-```
+```html
 <div class="fd-action-bar__title">
     <h1 class="fd-title fd-title--h3">Page Title</h1>
 </div>
@@ -1599,15 +1604,15 @@ After:
 - Dialog: Before: `<h3 class="fd-dialog__title">` After: `<h3 class="fd-title fd-title--h5">`
 - Layout Panel:
 
-Before: 
-```
+Before:
+```html
 <h3 class="fd-layout-panel__title">
   .fd-layout-panel__title
 </h3>
 ```
 
 After:
-```
+```html
 <div class="fd-layout-panel__title">
     <h3 class="fd-title fd-title--h5">
         .fd-layout-panel__title
@@ -1615,21 +1620,21 @@ After:
 </div>
 ```
 - Message Box
-Before: `class="fd-message-box__title"`
-After: `class="fd-title fd-title--h5"`
+  Before: `class="fd-message-box__title"`
+  After: `class="fd-title fd-title--h5"`
 
 
 
 
 ### Tile - [#1698](https://github.com/SAP/fundamental-styles/pull/1698/files) Icons inside fd-tile__action-close and fd-tile__action-indicator are moved to separated <i> elements with proper roles and sap-icon--* classes
 Before:
-```
+```html
 <button aria-label="close button" class="fd-button fd-button--compact fd-button--transparent fd-tile__action-close"></button>
 <button aria-label="indicator button" tabindex="-1" class="fd-button fd-button--compact fd-button--transparent fd-tile__action-indicator"></button>
 ```
 
 After:
-```
+```html
 <button aria-label="close button" class="fd-button fd-button--compact fd-button--transparent fd-tile__action-close">
     <i class="sap-icon--decline" role="presentation"></i>
 </button>
@@ -1646,12 +1651,12 @@ Update Avatar markup reflecting the latest markup for Avatar. More info [here](h
 move the icon as a separate element
 
 Before:
-```
+```html
 <span class="fd-avatar fd-avatar--xs sap-icon--washing-machine" role="presentation"></span>
 ```
 
 After:
-```
+```html
 <span class="fd-avatar fd-avatar--xs" role="presentation">
     <i role="presentation" class="fd-avatar__icon sap-icon--washing-machine"></i>
 </span>
@@ -1660,11 +1665,11 @@ After:
 ### SideNavigation - [#1675](https://github.com/SAP/fundamental-styles/pull/1675)
 A11y changes <span> had been changed to <i> and aria-hidden to role="presentation"
 Before:
-```
+```html
 <span aria-hidden="true" class="fd-nested-list__icon sap-icon--employee"></span>
 ```
 After:
-```
+```html
 <i role="presentation" class="fd-nested-list__icon sap-icon--employee"></i>
 ```
 
@@ -1672,7 +1677,7 @@ After:
 There is added 1 new element `fd-object-marker__text`. A11y `role="presentation"` for icons with text and `aria-label` attribute for standalone icons
 
 Before:
-```
+```html
 <span class="fd-object-marker">
     <i class="sap-icon--user-edit fd-object-marker__icon"></i>
     Draft
@@ -1680,7 +1685,7 @@ Before:
 ```
 
 After:
-```
+```html
 <div class="fd-object-marker">
     <i class="fd-object-marker__icon sap-icon--user-edit" role="presentation"></i>
     <span class="fd-object-marker__text">Draft</span>
@@ -1695,12 +1700,12 @@ There are 2 new elements
 It brought breaking change:
 
 Before:
-```
+```html
 <span class="fd-object-status sap-icon--to-be-negative">Negative</span>
 ```
 
 After:
-```
+```html
 <span class="fd-object-status fd-object-status--negative">
     <i class="fd-object-status__icon sap-icon--status-negative" role="presentation"></i>
     <span class="fd-object-status__text">Negative</span>
@@ -1712,11 +1717,11 @@ After:
 A11Y changes
 
 Before:
-```
+```html
 <span class="fd-switch__icon--off fd-switch__icon sap-icon--decline"></span>
 ```
 After:
-```
+```html
 <i role="presentation" class="fd-product-switch__icon sap-icon--home"></i>
 ```
 
@@ -1724,14 +1729,14 @@ After:
 ### Tabs - Icon refactor - [#1646](https://github.com/SAP/fundamental-styles/pull/1646)
 Icons have been moved to another `<i>` element
 Before:
-```
+```html
 <span class="fd-tabs__icon sap-icon--cart">
     <p class="fd-tabs__count">15</p>
 </span>
 ```
 
 After:
-```
+```html
 <span class="fd-tabs__icon">
   <i class="sap-icon--cart" role="presentation"></i>
   <p class="fd-tabs__count">15</p>
@@ -1739,12 +1744,12 @@ After:
 ```
 
 Before:
-```
+```html
 <button class="fd-button fd-button--transparent fd-button--compact fd-tabs__overflow" aria-label="See More"></button>
 ```
 
 After:
-```
+```html
 <button class="fd-button fd-button--transparent fd-button--compact fd-tabs__overflow" aria-label="See More">
         <i class="sap-icon--slim-arrow-down" role="presentation"></i>
 </button>
@@ -1753,11 +1758,11 @@ After:
 ### Tree - Icon refactor - [#1643](https://github.com/SAP/fundamental-styles/pull/1643)
 Icons have been moved to another `<i>` element
 Before:
-```
+```html
 <button tabindex="0" class="fd-tree__expander" aria-label="Expander"></button>
 ```
 After:
-```
+```html
 <button tabindex="0" class="fd-tree__expander" aria-label="Expander">
      <i class="sap-icon--navigation-right-arrow" role="presentation"></i>
 </button> 
@@ -1771,7 +1776,7 @@ Removed classes: `fd-notification--information`, `fd-notification--success`, `fd
 Adds a `div` node for screen reader accessibility and adjusted aria attributes on the `input`.
 
 Before:
-```
+```html
 <div class="fd-form-item">
     <div class="fd-file-uploader">
         <input 
@@ -1803,7 +1808,7 @@ Before:
 ```
 
 After:
-```
+```html
   <div class="fd-file-uploader">
     <input
       aria-label="File upload"
@@ -1834,12 +1839,12 @@ After:
 Convert the title from `h5` to `h4`
 
 Before:
-```
+```html
 <h5 class="fd-panel__title" id="asdASD123">Panel Header</h5>
 ```
 
 After:
-```
+```html
 <h4 class="fd-panel__title" id="asdASD123">Panel Header</h4>
 ```
 
@@ -1847,7 +1852,7 @@ After:
 Remove incorrect `scope` attribute on `td` for navigatable rows
 
 Before:
-```
+```html
 <td class="fd-table__cell fd-table__cell--fit-content" scope="col">
     <button aria-label="navigation" class="fd-button fd-button--transparent">
         <i class="sap-icon--navigation-right-arrow"></i>
@@ -1856,7 +1861,7 @@ Before:
 ```
 
 After:
-```
+```html
 <td class="fd-table__cell fd-table__cell--fit-content">
     <button aria-label="navigation" class="fd-button fd-button--transparent">
         <i class="sap-icon--navigation-right-arrow"></i>
@@ -1868,14 +1873,14 @@ After:
 Update mega menu example - add `<i>` for the icon
 
 Before:
-```
+```html
 <button class="fd-button fd-button--transparent fd-button--menu fd-shellbar__button--menu" onclick="onPopoverClick('9GLB26941');" aria-controls="9GLB26941" aria-haspopup="true" aria-expanded="false">
   <span class="fd-shellbar__title">Corporate Portal</span>
 </button>
 ```
 
 After:
-```
+```html
 <button class="fd-button fd-button--transparent fd-button--menu fd-shellbar__button--menu" onclick="onPopoverClick('9GLB26941');" aria-controls="9GLB26941" aria-haspopup="true" aria-expanded="false">
   <span class="fd-shellbar__title">Corporate Portal</span>
   <i class="sap-icon--megamenu fd-shellbar__button--icon"></i>
@@ -1884,12 +1889,12 @@ After:
 
 ### Message Strip - dismiss button markup [#1534](https://github.com/SAP/fundamental-styles/pull/1534)
 Before:
-```
+```html
 <button class="fd-button fd-button--transparent fd-button--compact fd-message-strip__close" aria-controls="ZvPBg609" aria-label="Close"></button>
 ```
 
 After:
-```
+```html
 <button class="fd-button fd-button--transparent fd-button--compact fd-message-strip__close" aria-controls="ZvPBg609" aria-label="Close">
   <i class="sap-icon--decline"></i>
 </button>
@@ -1899,12 +1904,12 @@ After:
 
 remove class `fd-calendar__close-button` in calendar and datepicker
 Before:
-```
+```html
 <button type="button" class="fd-button fd-button--transparent fd-calendar__close-button fd-calendar__close-button--navigation" aria-label="Close"></button>
 ```
 
 After:
-```
+```html
 <button type="button" class="fd-button fd-button--transparent fd-calendar__close-button--navigation" aria-label="Close">
   <i class="sap-icon--decline"></i>
 </button>
@@ -1912,7 +1917,7 @@ After:
 
 ### Button
 
-The button's markup with icon has been changed. 
+The button's markup with icon has been changed.
 
 Before:
 ```html
@@ -1930,14 +1935,14 @@ After:
 - The text is wrapped in a `<span>` with class `fd-button__text`
 
 Before:
-```
+```html
 <button class="fd-button fd-button--menu">Action Button</button>
 
 <button class="fd-button fd-button--menu sap-icon--cart"></button>
 ```
 
 After:
-```
+```html
 <button class="fd-button fd-button--menu">
     <span class="fd-button__text">Action Button</span>
     <i class="sap-icon--slim-arrow-down"></i>
@@ -1950,14 +1955,14 @@ After:
 
 ### Panel - expand/collapse button [#1526](https://github.com/SAP/fundamental-styles/pull/1526)
 Before:
-```
+```html
 <div class="fd-panel__expand">
   <button class="fd-button fd-button--transparent fd-panel__button" aria-expanded="false" aria-haspopup="true" aria-controls="fghqwe321" ></button>
 </div>
 ```
 
 After:
-```
+```html
 <div class="fd-panel__expand">
   <button class="fd-button fd-button--transparent fd-panel__button" aria-expanded="false" aria-haspopup="true" aria-controls="fghqwe321" >
     <i class="sap-icon--slim-arrow-right"></i>
@@ -1966,8 +1971,8 @@ After:
 ```
 
 ### Tree
-* Removed classes: 
-`fd-tree--header`, `fd-tree__row`, `fd-tree__row--header`, `fd-tree__col`, `fd-tree__col--control`, `fd-tree__control`, `fd-tree__col--actions`, `fd-tree__group`, `fd-tree__group--sublevel-*`
+* Removed classes:
+  `fd-tree--header`, `fd-tree__row`, `fd-tree__row--header`, `fd-tree__col`, `fd-tree__col--control`, `fd-tree__control`, `fd-tree__col--actions`, `fd-tree__group`, `fd-tree__group--sublevel-*`
 
 
 ## 0.11.0
@@ -1976,11 +1981,11 @@ After:
 * Removed `fd-info-label--only-icon` class. The existing `fd-info-label--icon` class can be used in both cases: Icon+Text and Icon Only
 
 Old Markup:
-```
+```html
 <span class="fd-info-label fd-info-label--accent-color-2 fd-info-label--only-icon sap-icon--upload-to-cloud"></span>
 ```
 New Markup:
-```
+```html
 <span class="fd-info-label fd-info-label--accent-color-2 fd-info-label--icon sap-icon--upload-to-cloud"></span>
 ```
 
@@ -1993,21 +1998,21 @@ New Markup:
 * Introduced new `.fd-checkbox__text` class, which should be used inside `.fd-checkbx__label` to wrap label content.
 
 Old Markup:
-```
+```html
 <input type="checkbox" class="fd-checkbox">
 <label class="fd-checkbox__label">
     Apple
 </label>
 ```
 New Markup:
-```
+```html
 <input type="checkbox" class="fd-checkbox">
 <label class="fd-checkbox__label">
     <span class="fd-checkbox__text">Apple</span>
 </label>
 ```
 
-### Multiple Classes and CSS Variables [#1212](https://github.com/SAP/fundamental-styles/pull/1212) 
+### Multiple Classes and CSS Variables [#1212](https://github.com/SAP/fundamental-styles/pull/1212)
 * Removed classes: `fd-app`, `fd-ui`, `fd-ui--fixed`, `fd-ui__header`, `fd-ui__footer`, `fd-ui__app`, `fd-ui__main`, `fd-ui__overlay`, `fd-has-background-image`, `fd-has-background-fixed`, `fd-has-background-size-contain`, `fd-has-background-size-cover`, `fd-has-background-color-transparent`, `fd-has-background-color-none`, `fd-has-background-color-*`, `fd-has-border-radius-*`, `fd-has-border-*`, `fd-has-border-color-*`, `fd-has-box-shadow-none`, `fd-has-color-*`, `fd-display*`, `fd-has-text-transform-*`, `fd-has-font-weight-*`, `fd-has-font-style-*`, `fd-has-text-align-*`, `fd-has-float-*`, `fd-has-height-*`, `fd-has-margin-*`, `fd-has-padding-*`, `fd-has-type-*`, `fd-has-font-*`, `sap-icon--s`, `sap-icon--small`, `sap-icon--m`, `sap-icon--medium`, `sap-icon--l`, `sap-icon--large`, `sap-icon--xl`, `sap-icon--xlarge`, `sap-icon--animate-spin`, `sap-icon--animate-pulse`, `fd-nav+(--vertical)`, `fd-nav__item`, `.fd-nav__link`, `fd-product-tile`, `fd-product-tile__media`, `fd-product-tile__title`, `fd-product-tile__text`
 * Removed variables: `--fd-color-*`, `--fd-background-color*`, `--fd-forms-*`, `--fd-padding*`, `--fd-width-*`, `--fd-section-*`
 ### Asset Upload [#1187](https://github.com/SAP/fundamental-styles/pull/1187)
@@ -2023,8 +2028,8 @@ New Markup:
 * added `aria-label="button"` from the calendar icon button
 * replaced tag `header` with `div` and `footer` with `div`
 ### Tree component Fiori 3 refactoring  [#1151](https://github.com/SAP/fundamental-styles/pull/1151)
-* Removed classes: 
-`fd-tree--header`, `fd-tree__row`, `fd-tree__row--header`, `fd-tree__col`, `fd-tree__col--control`, `fd-tree__control`, `fd-tree__col--actions`, `fd-tree__group`, `fd-tree__group--sublevel-*`
+* Removed classes:
+  `fd-tree--header`, `fd-tree__row`, `fd-tree__row--header`, `fd-tree__col`, `fd-tree__col--control`, `fd-tree__control`, `fd-tree__col--actions`, `fd-tree__group`, `fd-tree__group--sublevel-*`
 
 ### Popover with Input Message Group [#1148](https://github.com/SAP/fundamental-styles/pull/1148)
 * removed class `fd-form-input-message-group` from the `div` with class `fd-popover`
@@ -2045,7 +2050,7 @@ Changes to disabled state:
 1. removed `disabled` attribute in favor of `aria-disabled=“true”`: When the action associated with a button is unavailable, the button has aria-disabled set to true. https://www.w3.org/TR/wai-aria-practices/#wai-aria-roles-states-and-properties-3
 
 Changes to read-only state:
- 1. `aria-readonly` is not allowed on `role=“button”`, replaced with “is-readonly” class or readonly attribute https://www.w3.org/TR/2017/REC-wai-aria-1.1-20171214/#aria-readonly
+1. `aria-readonly` is not allowed on `role=“button”`, replaced with “is-readonly” class or readonly attribute https://www.w3.org/TR/2017/REC-wai-aria-1.1-20171214/#aria-readonly
 > Note: There will be additional breaking changes for the underlying html of the read-only state.
 
 
@@ -2065,21 +2070,25 @@ Changes to read-only state:
 `fd-has-background-color-accent-*` classes have been removed from Avatar markup
 
 Before:
-`<span class="fd-avatar fd-avatar--m sap-icon--money-bills fd-has-background-color-accent-1" role="presentation"></span>`
+```html
+<span class="fd-avatar fd-avatar--m sap-icon--money-bills fd-has-background-color-accent-1" role="presentation"></span>
+```
 
 After:
-`<span class="fd-avatar fd-avatar--accent-color-1 fd-avatar--m sap-icon--money-bills" role="presentation"></span>`
+```html
+<span class="fd-avatar fd-avatar--accent-color-1 fd-avatar--m sap-icon--money-bills" role="presentation"></span>
+```
 
 
 ## 0.10.0
 ### Combobox, Multi-input and Breadcrumb Popover
 * add `fd-popover__wrapper` to the markup of combobox, multi-input and breadcrumb's popover
-### List Group 
+### List Group
 * List Group has been removed. Its successor is List [#983](https://github.com/SAP/fundamental-styles/pull/983)
-### Badge, Label, Status Indicator 
+### Badge, Label, Status Indicator
 * Badge, Label, Status Indicator have been removed. Their successors are Info Label and Object Status [#989](https://github.com/SAP/fundamental-styles/pull/989)
 
-### Panel  
+### Panel
 Renaming of the classes:  
 `.fd-panel` => `.fd-layout-panel`    
 `.fd-panel__header` => `.fd-layout-panel__header`    
@@ -2094,7 +2103,7 @@ Renaming of the classes:
 ### Tile and Product Tile
 * Product Tile has been removed.
 * Removed classes: `fd-tile__media`, `fd-tile__text`, `fd-tile__actions`, `fd-product-tile`, `fd-product-tile__media`, `fd-product-tile__content`, `fd-product-tile__title` and `fd-product-tile__text`
-*`fd-tile__title` is not  a child of `fd-tile__content` [#990](https://github.com/SAP/fundamental-styles/pull/990)
+  *`fd-tile__title` is not  a child of `fd-tile__content` [#990](https://github.com/SAP/fundamental-styles/pull/990)
 
 ***
 ## 0.9.0
@@ -2156,8 +2165,8 @@ Renaming of the classes:
 ### Button [#699](https://github.com/SAP/fundamental-styles/pull/699) [#708](https://github.com/SAP/fundamental-styles/pull/708)
 * `fd-button-group` renamed to `fd-segmented-button`
 * `fd-button--light` renamed to `fd-button--transparent`
-* According to BEM methodology, button must start with `fd-button` 
-class ```<button class="fd-button fd-button--positive fd-button--compact">Button</button>```
+* According to BEM methodology, button must start with `fd-button`
+  class ```<button class="fd-button fd-button--positive fd-button--compact">Button</button>```
 * Variable`$fd-animation--speed` renamed to `$fd-animation-speed`
 
 ***
@@ -2205,9 +2214,9 @@ class ```<button class="fd-button fd-button--positive fd-button--compact">Button
 * Removed class `fd-page__header`. Bar component is now used for Page/Container header.
 
 ### Popover
-* Removed class `fd-popover__body-header--with-subheader`. For both cases (header with or without subheader use `fd-popover__body-header`). The Bar element is handling the case when Header is followed by a Subheader. 
-* Removed class `fd-popover__body-subheader`. 
-* Removed all `--compact` modifier classes: `fd-popover__body-header--compact`, `fd-popover__body-subheader--compact`, `fd-popover__body-footer--compact`. 
+* Removed class `fd-popover__body-header--with-subheader`. For both cases (header with or without subheader use `fd-popover__body-header`). The Bar element is handling the case when Header is followed by a Subheader.
+* Removed class `fd-popover__body-subheader`.
+* Removed all `--compact` modifier classes: `fd-popover__body-header--compact`, `fd-popover__body-subheader--compact`, `fd-popover__body-footer--compact`.
 
 ### Switch
 * Removed `fd-switch--no-text` modifier class. A switch with no labels on sides is achieved with no modifier class.
@@ -2267,8 +2276,8 @@ class ```<button class="fd-button fd-button--positive fd-button--compact">Button
 | `fd-side-nav__list`, `fd-side-nav__item`, `fd-side-nav__link`, `fd-side-nav__group`, `fd-side-nav__title`, `fd-side-nav__sublist`, `fd-side-nav__subitem`, `fd-side-nav__sublink`, `fd-side-nav__icon`, `fd-side-nav--icons`| [#380](https://github.com/SAP/fundamental-styles/pull/380) |
 
 ## Alert:
-* `fd-alert__close` button now requires to be used along with standard `fd-button`, `fd-button--light` and `fd-button--compact` classes. 
-Previous:   
+* `fd-alert__close` button now requires to be used along with standard `fd-button`, `fd-button--light` and `fd-button--compact` classes.
+  Previous:
 ```html 
 <button class="fd-alert__close"></button>
 ```
@@ -2279,7 +2288,7 @@ Now:
 
 ## BusyIndicator: [#411](https://github.com/SAP/fundamental-styles/issues/411)
 * There is completely new `busy-indicator`
-* example: 
+* example:
 ```html
 <div class="fd-busy-indicator--l" aria-hidden="false" aria-label="Loading">
     <div class="fd-busy-indicator--circle-0"></div>
@@ -2294,8 +2303,8 @@ Now:
 * Added `fd-form-label--inline-help` for forms item with inline help.
 * Messages can have own states also like above. To add state it's needed to pass class name with modifier ex. `fd-form-message--information`
 * [#472](https://github.com/SAP/fundamental-styles/pull/472) Messages should be used with `fd-popover`. The message is not supposed to be all the time visible.
-Example:
-Before:
+  Example:
+  Before:
 ```html
 <div class="fd-form-item">
     <label class="fd-form-label" for="input-2">
@@ -2305,7 +2314,7 @@ Before:
     <span class="fd-form-message fd-form-message--success">Success message</span>
 </div>
 ```
-Now: 
+Now:
 ```html
 <div class="fd-form-item fd-has-margin-none fd-popover">
     <label class="fd-form-label" for="input-1">Valid input:</label>
@@ -2322,7 +2331,7 @@ Now:
 ### InputGroup: [#442](https://github.com/SAP/fundamental-styles/pull/442)
 * There is way to add state to input group element, by adding class  (`is-invalid`, `is-valid`, `is-information`, `is-warning`)
 * Disabled mode can be achieved by adding `is-disabled`, to `input-group` component.
-* [#489](https://github.com/SAP/fundamental-styles/pull/489) - compact mode (old) `fd-input-group--compact` now should be added to `input` and `addons`  
+* [#489](https://github.com/SAP/fundamental-styles/pull/489) - compact mode (old) `fd-input-group--compact` now should be added to `input` and `addons`
 
 ### Toggle: [#419](https://github.com/SAP/fundamental-styles/pull/419)
 * Now it requires to add `fd-form-label--toggle` to `label`, containing `fd-toggle`
@@ -2333,23 +2342,23 @@ Now:
 ### Product Switcher: [#373](https://github.com/SAP/fundamental-styles/pull/373)
 * rename component to `ProductSwitch`
 * outer `div`: `fd-product-switcher` -> `fd-product-switch`
-* popover control `button`: 
+* popover control `button`:
     * `fd-shellbar__button` -> `fd-product-switch__control`
     * add `aria-label` (already should have `aria-controls`, `aria-haspopup="true"`, `aria-expanded`)
 * `div` inside popover: `fd-product-switcher__body` -> `fd-product-switch__body`
 * `nav` removed
 * `ul`: `fd-product-switcher__body--list` -> `fd-product-switch__list`
 * `li`: `fd-product-switcher__body--list-item` -> `fd-prduct-switch__item` (this is where `selected` is added
-* `div` inside `li`: 
+* `div` inside `li`:
     * if icon, `span` `fd-product-switcher__product-icon` -> `div` `fd-product-switch__icon`
     * if text, `fd-product-switch__text`
-* `div` inside `div` inside `li`: 
+* `div` inside `div` inside `li`:
     * title: `span` `fd-product-switcher__product-title` -> `div` `fd-product-switch__title`
-    * subtitle: did not exist -> `fd-product-switch__subtitle` 
+    * subtitle: did not exist -> `fd-product-switch__subtitle`
 
 ### Calendar: [#410](https://github.com/SAP/fundamental-styles/pull/410)
 * Converts the month and year selection from a `ul` to a `table` with `role="grid"`
-```
+```html
 <table class="fd-calendar__table" role="grid">
     <tbody class="fd-calendar__group">
 	<tr class="fd-calendar__row">
@@ -2366,7 +2375,7 @@ Now:
 ### RadioButtons and Checkboxes:
 * Right now the pseudo element (:before) is created for `label` element (fd-checkbox__label / fd-radio__label)
 * The structure of these components are completely different
-Before
+  Before
 ```html
 <label class="fd-form-label fd-form-label--radio" for="pDidh761">
     <input type="radio" class="fd-radio" id="pDidh761" name="radio">Field label
@@ -2393,7 +2402,7 @@ Now:
 
 ### Removed
 | Class and/or Component | PR |
-| - | -| 
+| - | -|
 | `fd-button--action-bar`| https://github.com/SAP/fundamental-styles/pull/298  |
 | `fd-button--main`| https://github.com/SAP/fundamental-styles/pull/298 |
 | `fd-button--toolbar` | https://github.com/SAP/fundamental-styles/pull/78 |
@@ -2408,15 +2417,15 @@ Now:
 | `fd-timepicker` | https://github.com/SAP/fundamental-styles/pull/285 |
 | `fd-localization-editor__button` | https://github.com/SAP/fundamental-styles/pull/276 |
 | `fd-product-menu` (now packaged inside `fd-shellbar`) | https://github.com/SAP/fundamental-styles/pull/267, https://github.com/SAP/fundamental-styles/pull/305 |
-| `fd-datepicker` | https://github.com/SAP/fundamental-styles/pull/260 | 
+| `fd-datepicker` | https://github.com/SAP/fundamental-styles/pull/260 |
 | `fd-contextual-menu` | https://github.com/SAP/fundamental-styles/pull/259 |
 | `fd-combobox-input` | https://github.com/SAP/fundamental-styles/pull/257 |
-| `fd-user-menu` | https://github.com/SAP/fundamental-styles/pull/252 | 
+| `fd-user-menu` | https://github.com/SAP/fundamental-styles/pull/252 |
 | `fd-input-group--no-border`, `fd-input-group--compact`, `fd-input-group__button`, `fd-input-group__button--step-up`, `fd-input-group__button--step-down`, `fd-input-group__button--clear`, `fd-input-group--before`, `fd-input-group--after `, `fd-input-group__addon--before`, `fd-input-group__addon--after` | https://github.com/SAP/fundamental-styles/pull/307 |
 | `.fd-search-input` (now packaged inside `fd-shellbar`) | https://github.com/SAP/fundamental-styles/pull/305 |  
 | `fd-shellbar__product`, `fd-shellbar__actions`, `fd-shellbar__copilot`, `fd-shellbar__action--show-always`, `fd-product-menu__title` | https://github.com/SAP/fundamental-styles/pull/305 |
-| `fd-modal-actions` | https://github.com/SAP/fundamental-styles/pull/308 | 
-| `fd-segmented-button` | https://github.com/SAP/fundamental-styles/pull/308 | 
+| `fd-modal-actions` | https://github.com/SAP/fundamental-styles/pull/308 |
+| `fd-segmented-button` | https://github.com/SAP/fundamental-styles/pull/308 |
 
 ### Class Name Changes
 | Previous | New | PR |
@@ -2451,5 +2460,5 @@ Now:
 
 ## Additional notes
 * do not rely on `aria` selectors for style changes. Use `is-disabled`, `is-hidden`, etc.
-* we are no longer using element selectors, if you want style on an element, it must have a fundamental-styles class name. 
+* we are no longer using element selectors, if you want style on an element, it must have a fundamental-styles class name.
 * no longer supporting selecting inputs by type - must use class name.
