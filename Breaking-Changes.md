@@ -1,11 +1,35 @@
 ## 0.24.0
 
+### Busy indicator [#3414](https://github.com/SAP/fundamental-styles/pull/3414)
+
+* Busy indicator now always needs base `.fd-busy-indicator` class alongside `.fd-busy-indicator--(m|l)` size selectors.
+* Contrast class renamed from `.contrast` to `.fd-busy-indicator--contrast`
+* Circle classes renamed from `.fd-busy-indicator--circle-(0|1|2)` to `.fd-busy-indicator__circle`
+
+**Before:**
+```html
+<div class="fd-busy-indicator--m contrast">
+    <div class="fd-busy-indicator--circle-0"></div>
+    <div class="fd-busy-indicator--circle-1"></div>
+    <div class="fd-busy-indicator--circle-2"></div>
+</div>
+```
+
+**After:**
+```html
+<div class="fd-busy-indicator fd-busy-indicator--m fd-busy-indicator--contrast">
+    <div class="fd-busy-indicator__circle"></div>
+    <div class="fd-busy-indicator__circle"></div>
+    <div class="fd-busy-indicator__circle"></div>
+</div>
+```
+
 ### Shellbar [#3406](https://github.com/SAP/fundamental-styles/pull/3406)
 
 * Shellbar actions should have `fd-button--transparent` class from now
 
 **Before:**
-```
+```html
 <div class="fd-shellbar__action fd-shellbar__action--desktop">
   <button class="fd-button fd-shellbar__button" aria-label="Notifications">
     <i class="sap-icon--bell"></i>
@@ -15,7 +39,7 @@
 ```
 
 **After:**
-```
+```html
 <div class="fd-shellbar__action fd-shellbar__action--desktop">
   <button class="fd-button fd-button--transparent fd-shellbar__button" aria-label="Notifications">
     <i class="sap-icon--bell"></i>
@@ -29,7 +53,7 @@
 The button from compact input group needs a compact modifier class.
 
 **Before:**
-```
+```html
 <div class="fd-input-group">
     <input class="fd-input fd-input--compact fd-input-group__input" type="text" id="aqwsde118" name="" aria-label="Search" placeholder="Search">
     <span class="fd-input-group__addon fd-input-group__addon--button fd-input-group__addon--compact">
@@ -41,7 +65,7 @@ The button from compact input group needs a compact modifier class.
 ```
 
 **After:**
-```
+```html
 <div class="fd-input-group">
     <input class="fd-input fd-input--compact fd-input-group__input" type="text" id="aqwsde118" name="" aria-label="Search" placeholder="Search">
     <span class="fd-input-group__addon fd-input-group__addon--button fd-input-group__addon--compact">
@@ -77,7 +101,7 @@ The button from compact input group needs a compact modifier class.
 * Slider handle is now moved outside `fd-slider__track` element.
 
 **Before:**
-```
+```html
 <div class="fd-slider__inner">
             <div class="fd-slider__track">
                 <div class="fd-slider__track-range" style="width: 50%;"></div>
@@ -87,7 +111,7 @@ The button from compact input group needs a compact modifier class.
 ```
 
 **After:**
-```
+```html
 <div class="fd-slider__inner">
         <div class="fd-slider__handle" tabindex="0" role="slider" aria-label="slider" aria-valuemin="1" aria-valuemax="100" aria-valuenow="50" style="left: 50%;"></div>
             <div class="fd-slider__track">
@@ -104,26 +128,26 @@ The button from compact input group needs a compact modifier class.
 _That matters only if you're importing scss files in you project._
 
 **Before:**
-```
+```scss
 @import '~fundamental-styles/dist/list-grid';
 ```
 
 **After:**
-```
+```scss
 @import '~fundamental-styles/dist/grid-list';
 ```
 
 * Class `fd-grid-list__btn-navigation` changed to `fd-grid-list__item-navigation-indicator`, element shouldn't have button classes anymore.
 
 **Before:**
-```
+```html
 <button class="fd-button fd-button--compact fd-button--transparent fd-grid-list__btn-navigation" aria-label="Navigation">
     <i class="sap-icon--navigation-right-arrow"></i>
 </button>
 ```
 
 **After:**
-```
+```html
 <span class="fd-grid-list__item-navigation-indicator" aria-label="Navigation">
     <i class="sap-icon--navigation-right-arrow"></i>
 </span>
@@ -132,7 +156,7 @@ _That matters only if you're importing scss files in you project._
 * Grid List Item Body markup changed.
 
 **Before:**
-```
+```html
 <div class="fd-grid-list__item-body">
     <div class="grid-list-item-body-example">
         <span class="fd-avatar fd-avatar--s grid-list-item-body-example-avatar" role="presentation"></span>
@@ -151,7 +175,7 @@ _That matters only if you're importing scss files in you project._
 ```
 
 **After:**
-```
+```html
 <div class="fd-grid-list__item-body">
     <span class="fd-avatar fd-avatar--s fd-grid-list__item-image" role="presentation"></span>
     <div class="fd-grid-list__item-header">
@@ -176,14 +200,14 @@ _That matters only if you're importing scss files in you project._
 * Year & month items, not the day items, should have button inside with `fd-button fd-button--transparent fd-calendar__item-button` classes.
 
 **Before:**
-```
+```html
 <td role="gridcell" class="fd-calendar__item">
     <span class="fd-calendar__text" role="button">2076 - 2086</span>
 </td>
 ```
 
 **After:**
-```
+```html
 <td role="gridcell" class="fd-calendar__item">
     <button class="fd-button fd-button--transparent fd-calendar__item-button">
         <span class="fd-calendar__text" role="button">2076 - 2086</span>
