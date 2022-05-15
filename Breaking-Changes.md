@@ -1,5 +1,33 @@
 ## 0.24.0
 
+### Progress Indicator [#3429](https://github.com/SAP/fundamental-styles/pull/3429)
+* In case of semantic progress indicators, now `.fd-progress-indicator__icon` element should be added before label
+
+**Before:**
+```html
+<div class="fd-progress-indicator fd-progress-indicator--negative">
+  <div class="fd-progress-indicator__container">
+    <div class="fd-progress-indicator__progress-bar" style="min-width: 10%; width: 10%;"></div>
+      <div class="fd-progress-indicator__remaining">
+        <span class="fd-progress-indicator__label">10%</span>
+      </div>
+    </div>
+</div>
+```
+
+**After:**
+```html
+<div class="fd-progress-indicator fd-progress-indicator--negative">
+  <div class="fd-progress-indicator__container">
+    <div class="fd-progress-indicator__progress-bar" style="min-width: 10%; width: 10%;"></div>
+      <div class="fd-progress-indicator__remaining">
+        <span class="fd-progress-indicator__icon"></span>
+        <span class="fd-progress-indicator__label">10%</span>
+      </div>
+    </div>
+</div>
+```
+
 ### Busy indicator [#3414](https://github.com/SAP/fundamental-styles/pull/3414)
 
 * Busy indicator now always needs base `.fd-busy-indicator` class alongside `.fd-busy-indicator--(m|l)` size selectors.
