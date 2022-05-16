@@ -1,5 +1,29 @@
 ## 0.24.0
 
+### Grid List [#3429](https://github.com/SAP/fundamental-styles/pull/3430)
+
+* Grid List Infobar markup change
+
+**Before:**
+```html
+<div class="fd-toolbar fd-toolbar--info fd-toolbar--active fd-grid-list__filter" tabindex="0">
+  Filtered by: Company (Company A, Company B)
+  <span class="fd-toolbar__spacer"></span>
+  <button class="fd-button fd-button--compact fd-button--transparent fd-grid-list__filter-button" aria-label="Cancel">
+    <i class="sap-icon--decline"></i>
+  </button>
+</div>
+```
+
+**After:**
+```html
+<div class="fd-toolbar fd-toolbar--info fd-toolbar--active fd-grid-list__filter" tabindex="0">
+  Filtered by: Company (Company A, Company B)
+  <span class="fd-toolbar__spacer"></span>
+  <i class="sap-icon--decline"></i>
+</div>
+```
+
 ### Progress Indicator [#3429](https://github.com/SAP/fundamental-styles/pull/3429)
 * In case of semantic progress indicators, now `.fd-progress-indicator__icon` element should be added before label
 
