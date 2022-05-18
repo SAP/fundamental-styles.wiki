@@ -1,5 +1,30 @@
 ## 0.24.0
 
+### Carousel [#3439](https://github.com/SAP/fundamental-styles/pull/3439)
+
+* Carousel content markup change, from now element with class `fd-carousel__slides` for carousel items. 
+
+**Before:**
+
+```html
+<div class="fd-carousel__content">
+  <div class="fd-carousel__item fd-carousel__item--active">
+    <img src="https://placehold.co/280x200">
+  </div>
+</div>
+
+**After:**
+
+```html
+<div class="fd-carousel__content">
+  <div class="fd-carousel__slides">
+    <div class="fd-carousel__item fd-carousel__item--active">
+      <img src="https://placehold.co/280x200">
+    </div>
+  </div>
+</div>
+```
+
 ### Grid List [#3429](https://github.com/SAP/fundamental-styles/pull/3430)
 
 * Grid List Infobar markup change
