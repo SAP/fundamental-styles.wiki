@@ -2,7 +2,7 @@
 
 ### Carousel [#3439](https://github.com/SAP/fundamental-styles/pull/3439)
 
-* Carousel content markup change, from now element with class `fd-carousel__slides` for carousel items. 
+* Carousel content markup change, from now use element with class `fd-carousel__slides` for carousel items. 
 
 **Before:**
 
