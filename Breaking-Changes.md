@@ -36,6 +36,7 @@
     <img src="https://placehold.co/280x200">
   </div>
 </div>
+```
 
 **After:**
 
