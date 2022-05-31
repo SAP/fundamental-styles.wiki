@@ -1,7 +1,7 @@
 ## 0.24.0
 
-### Link [#3501](https://github.com/SAP/fundamental-styles/pull/3501)
-* Link needs additional `span` in the content now
+### Link [#3501](https://github.com/SAP/fundamental-styles/pull/3501) And [#3504](https://github.com/SAP/fundamental-styles/pull/3504)
+* Link needs additional `span.fd-link__content` in the content now
 
 **Before:**
 
@@ -16,10 +16,10 @@
 **After:**
 
 ```html
-<a href="https://fundamental-styles.netlify.app" class="fd-link"><span>Some anchor content</span></a>
+<a href="https://fundamental-styles.netlify.app" class="fd-link"><span class="fd-link__content">Some anchor content</span></a>
 
 <a href="https://fundamental-styles.netlify.app" class="fd-link">
-    <span>Some anchor content with icon</span>
+    <span class="fd-link__content">Some anchor content with icon</span>
     <span class="sap-icon--slim-arrow-right sap-icon--s"></span>
 </a>
 ```
