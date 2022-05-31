@@ -1,5 +1,29 @@
 ## 0.24.0
 
+### Link [#3501](https://github.com/SAP/fundamental-styles/pull/3501)
+* Link needs additional `span` in the content now
+
+**Before:**
+
+```html
+<a href="https://fundamental-styles.netlify.app" class="fd-link">Some anchor content</a>
+
+<a href="https://fundamental-styles.netlify.app" class="fd-link">
+    Some anchor content with icon
+    <span class="sap-icon--slim-arrow-right sap-icon--s"></span>
+</a>
+```
+**After:**
+
+```html
+<a href="https://fundamental-styles.netlify.app" class="fd-link"><span>Some anchor content</span></a>
+
+<a href="https://fundamental-styles.netlify.app" class="fd-link">
+    <span>Some anchor content with icon</span>
+    <span class="sap-icon--slim-arrow-right sap-icon--s"></span>
+</a>
+```
+
 ### Carousel [#3439](https://github.com/SAP/fundamental-styles/pull/3439)
 
 * Carousel content markup change, from now use element with class `fd-carousel__slides` for carousel items. 
