@@ -1,5 +1,34 @@
 ## 0.24.0
 
+## Progress Indicator [#3509](https://github.com/SAP/fundamental-styles/pull/3509)
+* From now on Progress indicator's progress element should only use `min-width`, instead of `width` CSS rule
+
+**Before:**
+```html
+    <div class="fd-progress-indicator fd-progress-indicator--critical" tabindex="-1" role="progressbar" aria-valuemin="0" aria-valuenow="42" aria-valuemax="100" aria-valuetext="42%" aria-label="42%">
+        <div class="fd-progress-indicator__container">
+            <div class="fd-progress-indicator__progress-bar" style="min-width: 42%; width: 42%;"></div>
+            <div class="fd-progress-indicator__remaining">
+                <span class="fd-progress-indicator__icon"></span>
+                <span class="fd-progress-indicator__label">42%</span>
+            </div>
+        </div>
+    </div>
+```
+
+**After:**
+```html
+    <div class="fd-progress-indicator fd-progress-indicator--critical" tabindex="-1" role="progressbar" aria-valuemin="0" aria-valuenow="42" aria-valuemax="100" aria-valuetext="42%" aria-label="42%">
+        <div class="fd-progress-indicator__container">
+            <div class="fd-progress-indicator__progress-bar" style="min-width: 42%;"></div>
+            <div class="fd-progress-indicator__remaining">
+                <span class="fd-progress-indicator__icon"></span>
+                <span class="fd-progress-indicator__label">42%</span>
+            </div>
+        </div>
+    </div>
+```
+
 ### Link [#3501](https://github.com/SAP/fundamental-styles/pull/3501) And [#3504](https://github.com/SAP/fundamental-styles/pull/3504)
 * Link needs additional `span.fd-link__content` in the content now
 
