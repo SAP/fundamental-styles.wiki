@@ -1,5 +1,18 @@
 ## 0.24.0
 
+### Breadcrumbs [#3512](https://github.com/SAP/fundamental-styles/pull/3512)
+* Removed breadcrumbs link element. Use `fd-link` instead
+
+**Before:**
+```html
+<li class="fd-breadcrumb__item"><a class="fd-breadcrumb__link" href="#">Men</a></li>
+```
+
+**After:**
+```html
+<li class="fd-breadcrumb__item"><a class="fd-link" href="#"><span class="fd-link__content">Men</span></a></li>
+```
+
 ### Link [#3501](https://github.com/SAP/fundamental-styles/pull/3501) And [#3504](https://github.com/SAP/fundamental-styles/pull/3504)
 * Link needs additional `span.fd-link__content` in the content now
 
