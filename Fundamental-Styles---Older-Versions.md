@@ -2,6 +2,12 @@ Links to the documentation for previous versions of fundamental-styles.
 
 [0.23.0](https://62321868e020b7000831b1da--fundamental-styles.netlify.app/)
 
+[0.22.0](https://621e9a049d3b7e0007e126fc--fundamental-styles.netlify.app/)
+
+[0.21.0](https://61fdb7b2e3ac3b0007ebc881--fundamental-styles.netlify.app/)
+
+[0.20.0](https://614cc4d4c6af78000818ba73--fundamental-styles.netlify.app/)
+
 [0.19.0](https://60f9800f4fb67b0008a97ea0--fundamental-styles.netlify.app/)
 
 [0.18.0](https://609826151395f40007885f93--fundamental-styles.netlify.app/)
