@@ -1,3 +1,127 @@
+## 0.25.0
+
+### Form Grid [#3767](https://github.com/SAP/fundamental-styles/pull/3767)
+
+* Class `fd-form-group__item` removed
+
+**Before:**
+```html
+<div class="fd-form-group">
+    <div class="fd-form-group__item fd-form-item"> // <= Removed here
+    </div>
+</div>
+```
+
+**After:**
+```html
+<div class="fd-form-group">
+    <div class="fd-form-item">
+    </div>
+</div>
+```
+
+* Class `fd-col--compact` removed, use `fd-form-item--compact` instead
+**Before:**
+```html
+<div class="fd-container fd-form-layout-grid-container fd-form-group">
+    <div class="fd-row fd-form-item">
+        <div class="fd-col fd-col--compact"></div> // <= Removed here
+    </div>
+</div>
+```
+
+**After:**
+```html
+<div class="fd-container fd-form-layout-grid-container fd-form-group">
+    <div class="fd-row fd-form-item fd-form-item--compact"> // <= Added here
+        <div class="fd-col"></div>
+    </div>
+</div>
+```
+
+* Class `fd-row__form-item` removed
+**Before:**
+```html
+<div class="fd-container fd-form-grid-layout-container fd-form-group">
+    <div class="fd-form-item fd-row__form-item fd-row"></div> // <= Removed here
+</div>
+```
+
+**After:**
+```html
+<div class="fd-container fd-form-grid-layout-container fd-form-group">
+    <div class="fd-form-item fd-row"></div>
+</div>
+```
+
+* Class `fd-row--top` removed
+**Before:**
+```html
+<div class="fd-container fd-form-grid-layout-container">
+    <div class="fd-row fd-row--top"> // <= Removed here
+        <div class="fd-col fd-form-group">
+            <div class="fd-row fd-form-item"></div>
+        </div>
+    </div>
+</div>
+```
+
+**After:**
+```html
+<div class="fd-container fd-form-grid-layout-container">
+    <div class="fd-row">
+        <div class="fd-col fd-form-group">
+            <div class="fd-row fd-form-item"></div>
+        </div>
+    </div>
+</div>
+```
+
+* Classes applying approach of `fd-form-layout-grid` changed
+
+**After:**
+```html
+
+// Single Form Group
+<div class="fd-container fd-form-grid-layout-container fd-form-group"> // <= Form Group class applied to the container
+    <div class="fd-row fd-form-item"> // <= Form Item class applied to row
+        <div class="fd-col-6">
+            <label></label>
+        </div>
+        <div class="fd-col-6">
+            <input />
+         </div>
+    </div>
+</div>
+
+// Multiple Form Groups
+
+<div class="fd-container fd-form-grid-layout-container">
+    <div class="fd-row">
+        <div class="fd-col fd-form-group"> // <= Form Group class applied to the column
+            <div class="fd-row fd-form-item"> // <= Form Item class applied to row nested in the column
+                <div class="fd-col-6">
+                    <label></label>
+                </div>
+                <div class="fd-col-6">
+                    <input />
+                </div>
+            </div>
+        </div>
+        <div class="fd-col fd-form-group">
+            <div class="fd-row fd-form-item">
+                <div class="fd-col-6">
+                    <label></label>
+                </div>
+                <div class="fd-col-6">
+                    <input />
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+```
+
 ## 0.24.0
 
 ### Breadcrumbs [#3512](https://github.com/SAP/fundamental-styles/pull/3512)
