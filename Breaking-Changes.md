@@ -2,6 +2,22 @@
 
 ### Form Grid [#3767](https://github.com/SAP/fundamental-styles/pull/3767)
 
+* Class `fd-col__form-group` removed
+
+**Before:**
+```
+<div class="fd-form-group fd-col__form-group fd-col">
+    ...
+</div>
+```
+
+**After:**
+```
+<div class="fd-form-group fd-col">
+    ...
+</div>
+```
+
 * Class `fd-form-group__item` removed
 
 **Before:**
