@@ -37,6 +37,7 @@
 ```
 
 * Class `fd-col--compact` removed, use `fd-form-item--compact` instead
+
 **Before:**
 ```html
 <div class="fd-container fd-form-layout-grid-container fd-form-group">
@@ -56,6 +57,7 @@
 ```
 
 * Class `fd-row__form-item` removed
+
 **Before:**
 ```html
 <div class="fd-container fd-form-grid-layout-container fd-form-group">
@@ -71,6 +73,7 @@
 ```
 
 * Class `fd-row--top` removed
+
 **Before:**
 ```html
 <div class="fd-container fd-form-grid-layout-container">
