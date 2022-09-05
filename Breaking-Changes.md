@@ -1,5 +1,23 @@
 ## 0.25.0
 
+### Feed List Item [#3857](https://github.com/SAP/fundamental-styles/pull/3857)
+
+* Class `fd-feed-list__action` removed, use `fd-feed-list__actions` class instead.
+
+**Before:**
+```
+<div class="fd-feed-list__action">
+  ...
+</div>
+```
+
+**After:**
+```
+<div class="fd-feed-list__actions">
+  ...
+</div>
+```
+
 ### Form Grid [#3767](https://github.com/SAP/fundamental-styles/pull/3767)
 
 * Class `fd-col__form-group` removed
