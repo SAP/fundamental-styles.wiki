@@ -18,7 +18,7 @@
 </div>
 ```
 
-### Form Grid [#3767](https://github.com/SAP/fundamental-styles/pull/3767)
+### Form Grid [#3767](https://github.com/SAP/fundamental-styles/pull/3767), [#3838](https://github.com/SAP/fundamental-styles/pull/3838)
 
 * Class `fd-col__form-group` removed
 
@@ -158,6 +158,17 @@
     </div>
 </div>
 ```
+
+* Vertical layout new modifier classes for different breakpoints
+
+Modifier | Breakpoint
+:------ | :--------:
+(no modifier class) | **S** |
+`.fd-form-layout-grid-container--vertical` | All (no changes)
+`.fd-form-layout-grid-container--md-vertical` | **MD** (new)
+`.fd-form-layout-grid-container--lg-vertical` | **LG** (new)
+`.fd-form-layout-grid-container--xl-vertical` | **XL** (new)
+
 
 ## 0.24.0
 
