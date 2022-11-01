@@ -1,3 +1,25 @@
+## 0.25.1
+
+### Scrollbar
+* Added a modifier class `fd-scrollbar--popover` to `fd-scrollbar` when scrollbar is used inside Popover body
+
+### Scrollable Popover
+* Added `fd-scrollbar fd-scrollbar--popover` to `fd-popover__wrapper` for Fiori Scroll
+**Before:**
+```
+<div class="fd-popover__wrapper" style="max-height: 250px;">
+  ...
+</div>
+```
+
+**After:**
+```
+<div class="fd-popover__wrapper fd-scrollbar fd-scrollbar--popover" style="max-height: 250px;">
+  ...
+</div>
+```
+
+
 ## 0.25.0
 
 ### Feed List Item [#3857](https://github.com/SAP/fundamental-styles/pull/3857)
