@@ -1,10 +1,10 @@
 ## 0.25.1
 
 ### Scrollbar
-* Added a modifier class `fd-scrollbar--popover` to `fd-scrollbar` when scrollbar is used inside Popover body
+* Added a modifier class `fd-scrollbar--container` to `fd-scrollbar` when scrollbar is used inside Popover body
 
 ### Scrollable Popover
-* Added `fd-scrollbar fd-scrollbar--popover` to `fd-popover__wrapper` for Fiori Scroll
+* Added `fd-scrollbar fd-scrollbar--container` to `fd-popover__wrapper` for Fiori Scroll
 **Before:**
 ```
 <div class="fd-popover__wrapper" style="max-height: 250px;">
@@ -15,6 +15,22 @@
 **After:**
 ```
 <div class="fd-popover__wrapper fd-scrollbar fd-scrollbar--popover" style="max-height: 250px;">
+  ...
+</div>
+```
+
+### Scrollable Menu
+* Added `fd-scrollbar fd-scrollbar--container` to `d-menu fd-menu--overflow` for Fiori Scroll
+**Before:**
+```
+<div class="fd-popover__wrapper" style="max-height: 250px;">
+  ...
+</div>
+```
+
+**After:**
+```
+<div class="d-menu fd-menu--overflow fd-scrollbar fd-scrollbar--popover" style="max-height: 250px;">
   ...
 </div>
 ```
