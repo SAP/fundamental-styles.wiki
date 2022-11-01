@@ -1,7 +1,7 @@
 ## 0.25.1
 
 ### Scrollbar
-* Added a modifier class `fd-scrollbar--container` to `fd-scrollbar` when scrollbar is used inside Popover body
+* Added a modifier class `fd-scrollbar--container` to `fd-scrollbar` when scrollbar is used inside a container with border radius.
 
 ## 0.25.0
 
