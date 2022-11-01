@@ -20,7 +20,7 @@
 ```
 
 ### Scrollable Menu
-* Added `fd-scrollbar fd-scrollbar--container` to `d-menu fd-menu--overflow` for Fiori Scroll
+* Added `fd-scrollbar fd-scrollbar--container` to `fd-menu fd-menu--overflow` for Fiori Scroll
 **Before:**
 ```
 <div class="fd-popover__wrapper" style="max-height: 250px;">
