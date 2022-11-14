@@ -1,6 +1,12 @@
+## 0.26.0
+
+### Segmented Button [#3991](https://github.com/SAP/fundamental-styles/pull/3991)
+* Applying `fd-button--toggled` class to the active segmented button in the group is now required. 
+* Applying `aria-pressed="false"` attribute to the inactive segmented buttons is now required.
+
 ## 0.25.1
 
-### Scrollbar
+### Scrollbar [#3989](https://github.com/SAP/fundamental-styles/pull/3989)
 * Added a modifier class `fd-scrollbar--container` to `fd-scrollbar` when scrollbar is used inside a container with border radius.
 
 ## 0.25.0
