@@ -1,5 +1,37 @@
 ## 0.26.0
 
+### File Uploader [#4043](https://github.com/SAP/fundamental-styles/pull/4043)
+**Before**
+```
+<div class="fd-form-item">
+  <label class="fd-form-label">Upload Document</label>
+  <div class="fd-file-uploader">
+    <input  class="fd-input fd-file-uploader__input">
+    <button class="fd-button">Browse...</button>
+  </div>
+  <div class="fd-file-uploader__hidden" aria-live="polite" aria-atomic="true"></div>
+  <input aria-labelledby="browse_input1_label" hidden class="fd-file-uploader__hidden">
+</div>
+```
+* This markup violates BEM rules. The div with class `fd-file-uploader` has siblings with class `fd-file-uploader__hidden`. The element with class `fd-file-uploader` should be a parent element (block)
+
+
+**After**
+```
+<div class="fd-form-item">
+  <label class="fd-form-label">Upload Document</label>
+  <div class="fd-file-uploader">
+      <div class="fd-file-uploader__container">
+         <input  class="fd-input fd-file-uploader__input">
+         <button class="fd-button">Browse...</button>
+      </div>
+      <div class="fd-file-uploader__hidden" aria-live="polite" aria-atomic="true"></div>
+      <input aria-labelledby="browse_input1_label" hidden class="fd-file-uploader__hidden">
+  </div>
+</div>
+```
+* Added an additional wrapping div which is now the parent (block) with class `fd-file-uploader`. The element that before had this class now has class `fd-file-uploader__container`
+
 ### Segmented Button [#3991](https://github.com/SAP/fundamental-styles/pull/3991)
 * Applying `fd-button--toggled` class to the active segmented button in the group is now required. 
 * Applying `aria-pressed="false"` attribute to the inactive segmented buttons is now required.
