@@ -1,5 +1,14 @@
 ## 0.26.0
 
+### Popover [#4026](https://github.com/SAP/fundamental-styles/pull/4026)
+
+* `fd-popover__popper` class removed, use `fd-popover__body` class instead
+* `fd-popover__arrow` class and element removed.
+* `fd-popover__popper--no-arrow` class removed, use `fd-popover__body--no-arrow` class instead
+* `fd-popover__popper--static` class removed, use `fd-popover__body--static` class instead
+* `fd-popover__popper--compact` class removed, use `fd-popover__body--compact` class instead
+* `fd-popover__popper--input-message-group` class removed, use `fd-popover__body--input-message-group` class instead
+
 ### File Uploader [#4043](https://github.com/SAP/fundamental-styles/pull/4043)
 **Before**
 ```
