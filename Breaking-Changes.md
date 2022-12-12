@@ -1,5 +1,19 @@
 ## 0.26.0
 
+### Toolbar [#4102](https://github.com/SAP/fundamental-styles/pull/4102)
+- `fd-toolbar--solid` modifier class is no longer needed when `fd-toolbar--title` is applied
+
+**Before**
+```
+ <div class="fd-toolbar fd-toolbar--solid fd-toolbar--title fd-toolbar-active">...</div>
+```
+
+**After**
+```
+ <div class="fd-toolbar fd-toolbar--title fd-toolbar-active">...</div>
+```
+
+
 ### Popover [#4026](https://github.com/SAP/fundamental-styles/pull/4026)
 
 * `fd-popover__popper` class removed, use `fd-popover__body` class instead
