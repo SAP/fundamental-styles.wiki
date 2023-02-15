@@ -1,4 +1,31 @@
 # 0.27.0
+### Toolbar [#4154](https://github.com/SAP/fundamental-styles/pull/4154)
+- Class `fd-popover__body--input-message-group` should be applied to popovers under form controls to avoid gap.
+
+**Before**
+```
+<div class="fd-popover">
+    <div class="fd-popover__control" aria-controls="popoverB5" aria-expanded="true" aria-haspopup="true">
+        <input class="fd-input fd-input--compact is-information" type="text" id="input-1ee" placeholder="Field placeholder text" aria-label="Image label">
+    </div>
+    <div class="fd-popover__body fd-popover__body--no-arrow" aria-hidden="false" id="popoverB5">
+        <div class="fd-form-message fd-form-message--information">Information message</div>
+    </div>
+</div>
+```
+
+**After**
+```
+<div class="fd-popover">
+    <div class="fd-popover__control" aria-controls="popoverB5" aria-expanded="true" aria-haspopup="true">
+        <input class="fd-input fd-input--compact is-information" type="text" id="input-1ee" placeholder="Field placeholder text" aria-label="Image label">
+    </div>
+    <div class="fd-popover__body fd-popover__body--input-message-group fd-popover__body--no-arrow" aria-hidden="false" id="popoverB5">
+        <div class="fd-form-message fd-form-message--information">Information message</div>
+    </div>
+</div>
+```
+
 ## Shellbar component:
 - Search component was moved from `fd-shellbar__group fd-shellbar__group--actions` into `fd-shellbar__group fd-shellbar__group--center fd-shellbar__group--mobile-flex`;
 - Shellbar search component changed it's markup:
@@ -72,7 +99,6 @@ current version markup:
 ```
  <div class="fd-toolbar fd-toolbar--title fd-toolbar-active">...</div>
 ```
-
 
 ### Popover [#4026](https://github.com/SAP/fundamental-styles/pull/4026)
 
