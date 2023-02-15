@@ -1,4 +1,65 @@
 # 0.27.0
+### Table [#4214](https://github.com/SAP/fundamental-styles/pull/4214)
+- `.fd-table--fixed` does not need paddings anymore, remove them
+
+**Before**
+```
+<style>
+        .fd-table--fixed {
+            height: 300px;
+            padding-left: 200px; /* Fixed column */
+        }
+
+        .fd-table--fixed .fd-table__cell {
+            min-width: 200px;
+            max-width: 200px;
+        }
+</style>
+<div class="fd-table--fixed">
+    <table class="fd-table">
+        ...
+    </table>
+</div>
+```
+
+**After**
+```
+<style>
+        .fd-table--fixed {
+            height: 300px;
+        }
+
+        .fd-table--fixed .fd-table__cell {
+            min-width: 200px;
+            max-width: 200px;
+        }
+</style>
+<div class="fd-table--fixed">
+    <table class="fd-table">
+        ...
+    </table>
+</div>
+```
+
+- add `fd-table--no-outer-border fd-table--top-border` classes to the table which is in a card
+
+**Before**
+```
+<div class="fd-card__content" role="group" aria-label="Card Content">
+    <table class="fd-table fd-table--no-horizontal-borders fd-table--no-vertical-borders">
+    </table>
+</div>
+```
+
+**After**
+```
+<div class="fd-card__content" role="group" aria-label="Card Content">
+    <table class="fd-table fd-table--no-horizontal-borders fd-table--no-vertical-borders fd-table--no-outer-border fd-table--top-border">
+    </table>
+</div>
+```
+
+
 ### Toolbar [#4154](https://github.com/SAP/fundamental-styles/pull/4154)
 - Class `fd-popover__body--input-message-group` should be applied to popovers under form controls to avoid gap.
 
