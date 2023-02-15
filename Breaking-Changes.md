@@ -26,10 +26,11 @@
 </div>
 ```
 
-## Shellbar component:
-- Search component was moved from `fd-shellbar__group fd-shellbar__group--actions` into `fd-shellbar__group fd-shellbar__group--center fd-shellbar__group--mobile-flex`;
-- Shellbar search component changed it's markup:
-Previous version markup:
+### Shellbar [#4172](https://github.com/SAP/fundamental-styles/pull/4172)
+- Search component was moved from `fd-shellbar__group fd-shellbar__group--actions` into `fd-shellbar__group fd-shellbar__group--center fd-shellbar__group--mobile-flex`
+- Shellbar search component changed its markup
+
+**Before**
 ```html
 <div class="fd-shellbar__action fd-shellbar__action--desktop">
                 <div class="fd-popover__control">
@@ -46,7 +47,7 @@ Previous version markup:
                 </div>
             </div>
 ```
-current version markup:
+**After**
 ```html
 <div id="JKHhjk7234k" class="fd-input-group fd-shellbar__search-field">
                 <div class="fd-input-group__addon fd-shellbar__search-field-category fd-input-group__addon--button">
