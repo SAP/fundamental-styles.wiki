@@ -1,4 +1,8 @@
 # 0.27.0
+### Input group [#4272](https://github.com/SAP/fundamental-styles/pull/4272)
+- If input group used with `compact` content density, `.fd-input-group--compact` class required to be applied to the element.
+
+
 ### Table [#4214](https://github.com/SAP/fundamental-styles/pull/4214)
 - `.fd-table--fixed` does not need paddings anymore, remove them
 
