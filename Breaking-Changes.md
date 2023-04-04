@@ -1,3 +1,32 @@
+# 0.28.1
+### Message Strip [#4426](https://github.com/SAP/fundamental-styles/pull/4426)
+**Markup change:** - the ability to add custom icon required change in the markup. The status icon is no longer added by the modifier class, but is wrapped in a container.
+
+### Before:
+```
+<div class="fd-message-strip fd-message-strip--information fd-message-strip--dismissible" role="alert">
+  <p class="fd-message-strip__text">...</p>
+</div>
+```
+
+### After:
+```
+<div class="fd-message-strip fd-message-strip--information fd-message-strip--dismissible" role="note" aria-live="assertive" id="message-strip-2" aria-labelledby="message-strip-2">
+  <div class="fd-message-strip__icon-container" aria-hidden="true">
+    <span class="sap-icon sap-icon--message-information" focusable="false" role="presentation" aria-hidden="true"></span>
+  </div>
+  <p class="fd-message-strip__text">...</p>
+</div>
+```
+
+**New modifier classes:**
+- `fd-message-strip--link` - for when the text has a link (The Link inside Message Strip has additional styling.)
+- `fd-message-strip--accent-color-*`, where * is a number from 1 to 10. - for custom color
+
+**A11y**
+- replaced `aria-role="alert"` with `role="note"`
+- added `aria-live="assertive"`, id and aria-labelledby
+
 # 0.27.0
 ### Input group [#4272](https://github.com/SAP/fundamental-styles/pull/4272)
 - If input group used with `compact` content density, `.fd-input-group--compact` class required to be applied to the element.
