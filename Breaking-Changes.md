@@ -1,4 +1,32 @@
 # 0.28.1
+### Card [#4430](https://github.com/SAP/fundamental-styles/pull/4430)
+
+- removed the option to build Card Footer using Bar component. The latest Card Anatomy design has an optional footer that has to be used.
+- removed the modifier class `fd-card__bar-footer` that was used when the footer was constructed with Bar component
+- the wrapper element with class `fd-card__footer-actions-item` is removed as it's redundant. The spacing between the action elements inside the `fd-card__footer-actions` container is achieved with flex-gap
+
+**Before:**
+```
+<div class="fd-card__footer-actions">
+        <div class="fd-card__footer-actions-item">
+                 <button class="fd-button fd-button--positive">Button</button>
+        </div>
+        <div class="fd-card__footer-actions-item">
+                 <button class="fd-button fd-button--negative">Button</button>
+       </div>
+</div>
+```
+
+**After:**
+```
+<div class="fd-card__footer-actions">
+         <button class="fd-button fd-button--positive">Button</button>
+         <button class="fd-button fd-button--negative">Button</button>
+</div>
+```
+
+
+
 ### Message Strip [#4426](https://github.com/SAP/fundamental-styles/pull/4426)
 **Markup change:** - the ability to add custom icon required change in the markup. The status icon is no longer added by the modifier class, but is wrapped in a container.
 
