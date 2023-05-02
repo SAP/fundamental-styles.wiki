@@ -1,3 +1,31 @@
+# 0.209.0
+### Radio Button [#4501](https://github.com/SAP/fundamental-styles/pull/4501)
+
+- added a child element for the label with class `fd-radio__text` to allow text truncation
+
+**Before:**
+```
+<div class="fd-form-item">
+    <input type="radio" class="fd-radio" id="radio1" name="radio1">
+    <label class="fd-radio__label" for="radio1">
+         Text
+     </label>
+</div>
+```
+
+**After:**
+```
+<div class="fd-form-item">
+    <input type="radio" class="fd-radio" id="radio1" name="radio1">
+    <label class="fd-radio__label" for="radio1">
+         <span class="fd-radio__text">Text</span>
+     </label>
+</div>
+```
+
+
+
+
 # 0.28.1
 ### Card [#4430](https://github.com/SAP/fundamental-styles/pull/4430)
 
