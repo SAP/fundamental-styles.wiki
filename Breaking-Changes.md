@@ -1,4 +1,4 @@
-# 0.209.0
+# 0.29.0
 ### Radio Button [#4501](https://github.com/SAP/fundamental-styles/pull/4501)
 
 - added a child element for the label with class `fd-radio__text` to allow text truncation
