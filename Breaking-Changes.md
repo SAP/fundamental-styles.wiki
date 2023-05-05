@@ -1,4 +1,40 @@
 # 0.29.0
+### Avatar Group [#4500](https://github.com/SAP/fundamental-styles/pull/4500)
+- removed element with class `fd-avatar-group__item` 
+- minimizes the code repetition for the interaction states
+
+**Before:**
+```
+<div class="fd-avatar-group__item">
+    <span class="fd-avatar fd-avatar--s fd-avatar--circle fd-avatar--border" role="img">WW</span>
+</div>
+```
+
+**After:**
+```
+<span class="fd-avatar fd-avatar--s fd-avatar--circle fd-avatar--border" role="img">WW</span>
+```
+
+- removed `fd-avatar-group__more-button` class
+- added a modifier class `fd-avatar--overflow` that allows the overflow button to use all accent colors and sizes from the Avatar
+
+**Before:**
+```
+<button class="fd-button fd-avatar-group__more-button fd-avatar-group__more-button--m" role="button" tabindex="0">
+    <bdi class="fd-button__text fd-avatar-group__button-text">+8</bdi>
+</button>
+```
+
+**After:**
+```
+<span class="fd-avatar fd-avatar--s fd-avatar--circle fd-avatar--overflow" tabindex="0" role="button">+8</span>
+
+```
+
+
+
+
+
 ### Radio Button [#4501](https://github.com/SAP/fundamental-styles/pull/4501)
 
 - added a child element for the label with class `fd-radio__text` to allow text truncation
