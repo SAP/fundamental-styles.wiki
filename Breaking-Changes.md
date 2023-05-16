@@ -1,4 +1,56 @@
 # 0.29.0
+### Menu [#4535](https://github.com/SAP/fundamental-styles/pull/4535)
+
+- span element with class `fd-menu__separator` is removed as we can't have elements between `li` items
+**Before:**
+```
+<span class="fd-menu__separator"></span>
+```
+
+**After:**
+The `li` item with class `fd-menu__item` has additional class `has-separator`. This will add a separator under the item
+```
+<li class="fd-menu__item has-separator" role="presentation">
+    <a class="fd-menu__link is-selected" href="#" role="menuitem">
+         <span class="fd-menu__title">Option 2</span>
+    </a>
+</li>
+```
+
+- Menu which items contain icons needs a modifier class `fd-menu--icons`. This will ensure that the text is aligned vertically when some if the items don't have icons.
+
+**Before:**
+```
+<nav class="fd-menu">
+    <ul class="fd-menu__list" role="menu">
+        <li class="fd-menu__item" role="presentation">
+                <a class="fd-menu__link is-focus" href="#" role="menuitem">
+                    <span class="fd-menu__addon-before"><i class="sap-icon--grid" role="presentation"></i></span>
+                    <span class="fd-menu__title">Option 1</span>
+                    <span class="fd-menu__addon-after"><i class="sap-icon--wrench" role="presentation"></i></span>
+                </a>
+        </li>
+       ....
+    </ul>
+</nav>
+```
+
+**After:**
+```
+<nav class="fd-menu fd-menu--icons">
+    <ul class="fd-menu__list" role="menu">
+        <li class="fd-menu__item" role="presentation">
+                <a class="fd-menu__link is-focus" href="#" role="menuitem">
+                    <span class="fd-menu__addon-before"><i class="sap-icon--grid" role="presentation"></i></span>
+                    <span class="fd-menu__title">Option 1</span>
+                    <span class="fd-menu__addon-after"><i class="sap-icon--wrench" role="presentation"></i></span>
+                </a>
+        </li>
+       ....
+    </ul>
+</nav>
+```
+
 ### Avatar Group [#4500](https://github.com/SAP/fundamental-styles/pull/4500)
 - removed element with class `fd-avatar-group__item` 
 - minimizes the code repetition for the interaction states
