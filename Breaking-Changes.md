@@ -51,6 +51,8 @@ The `li` item with class `fd-menu__item` has additional class `has-separator`. T
 </nav>
 ```
 
+- new elements with classes `fd-menu__active-dot`, `fd-menu__checkmark`, `fd-menu__input`
+
 ### Avatar Group [#4500](https://github.com/SAP/fundamental-styles/pull/4500)
 - removed element with class `fd-avatar-group__item` 
 - minimizes the code repetition for the interaction states
