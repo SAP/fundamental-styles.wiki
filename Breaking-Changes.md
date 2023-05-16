@@ -1,4 +1,7 @@
 # 0.29.0
+### List [#4533](https://github.com/SAP/fundamental-styles/pull/4533)
+- added modifier classes for status text (fd-list__secondary): `fd-list__secondary fd-list__secondary--positive`, `fd-list__secondary fd-list__secondary--critical`, `fd-list__secondary fd-list__secondary--negative`, `fd-list__secondary fd-list__secondary--informative`
+
 ### Menu [#4535](https://github.com/SAP/fundamental-styles/pull/4535)
 
 - span element with class `fd-menu__separator` is removed as we can't have elements between `li` items
