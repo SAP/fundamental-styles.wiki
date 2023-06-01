@@ -1,4 +1,11 @@
 # 0.29.0
+
+### Message Strip [#4571](https://github.com/SAP/fundamental-styles/pull/4571)
+- removed classes `fd-message-strip--accent-color-1`... `fd-message-strip--accent-color-10`
+- introduced new classes:
+`fd-message-strip--indication-color-1` ... `fd-message-strip--indication-color-10`
+`fd-message-strip--indication-color-1b` ... `fd-message-strip--indication-color-10b`
+
 ### List [#4533](https://github.com/SAP/fundamental-styles/pull/4533)
 - added modifier classes for status text (fd-list__secondary): `fd-list__secondary fd-list__secondary--positive`, `fd-list__secondary fd-list__secondary--critical`, `fd-list__secondary fd-list__secondary--negative`, `fd-list__secondary fd-list__secondary--informative`
 
