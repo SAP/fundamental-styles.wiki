@@ -1,3 +1,11 @@
+# 0.30.0
+
+### Calendar [#4515](https://github.com/SAP/fundamental-styles/pull/4514)
+- complete refactor of the Calendar (many classes were removed `fd-calendar__header`, `fd-calendar__table`, `fd-calendar__item--other-month`, `fd-calendar__special-day--*`, `is-active`, `fd-calendar__item--current`)
+- calendar navigation update
+- calendar container refactoring
+- calendar day container refactoring
+
 # 0.29.0
 
 ### Message Strip [#4571](https://github.com/SAP/fundamental-styles/pull/4571)
