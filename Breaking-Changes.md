@@ -1,5 +1,16 @@
 # 0.30.0
 
+### Toolbar  [#4603](https://github.com/SAP/fundamental-styles/pull/4603)
+
+- `is-cozy` modifier class is removed, now cozy is the default state
+- added `is-compact` modifier class for compact state
+
+
+### Bar  [#4607](https://github.com/SAP/fundamental-styles/pull/4607)
+
+The default state is now `cozy` and `compact` requires a modifier class.
+Removed `fd-bar--cozy` modifier class, introduced `fd-bar--compact` 
+
 ### Checkbox  [#4608](https://github.com/SAP/fundamental-styles/pull/4608)
 
 - change in the label markup. A new span element with class `fd-checkbox__checkmark` has been introduced
