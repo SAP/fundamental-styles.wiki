@@ -1,5 +1,47 @@
 # 0.30.0
 
+### Progress Indicator  [#4631](https://github.com/SAP/fundamental-styles/pull/4631)
+The container element should be the Popover control. `fd-popover__control` is used together with `fd-progress-indicator__container`, not with `fd-progress-indicator__progress-bar` and `fd-progress-indicator__remaining`.
+
+The Popover body should have an arrow in the center
+
+Before:
+```
+<div class="fd-progress-indicator fd-popover">
+        <div class="fd-progress-indicator__container">
+            <div class="fd-progress-indicator__progress-bar fd-popover__control" onclick="onPopoverClick('popoverF0')">
+                <span class="fd-progress-indicator__label">...</span>
+            </div>
+            <div class="fd-progress-indicator__remaining"></div>
+            <div class="fd-popover__body fd-popover__body--right" >....</div>
+        </div>
+  </div>
+
+
+<div class="fd-progress-indicator fd-popover">
+        <div class="fd-progress-indicator__container">
+            <div class="fd-progress-indicator__progress-bar">
+                <span class="fd-progress-indicator__label">...</span>
+            </div>
+            <div class="fd-progress-indicator__remaining fd-popover__control"  onclick="onPopoverClick('popoverF0')"></div>
+            <div class="fd-popover__body">....</div>
+        </div>
+</div>
+```
+
+After:
+```
+<div class="fd-progress-indicator fd-popover">
+        <div class="fd-progress-indicator__container fd-popover__control" onclick="onPopoverClick('popoverF0')">
+            <div class="fd-progress-indicator__progress-bar" >
+                <span class="fd-progress-indicator__label">...</span>
+            </div>
+            <div class="fd-progress-indicator__remaining" ></div>
+            <div class="fd-popover__body fd-popover__body--arrow-x-center" >....</div>
+        </div>
+    </div>
+```
+
 ### Calendar [#4515](https://github.com/SAP/fundamental-styles/pull/4514)
 - complete refactor of the Calendar (many classes were removed `fd-calendar__header`, `fd-calendar__table`, `fd-calendar__item--other-month`, `fd-calendar__special-day--*`, `is-active`, `fd-calendar__item--current`)
 - calendar navigation update
