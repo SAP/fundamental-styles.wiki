@@ -1,5 +1,34 @@
 # 0.30.0
 
+### Checkbox  [#4608](https://github.com/SAP/fundamental-styles/pull/4608)
+
+- change in the label markup. A new span element with class `fd-checkbox__checkmark` has been introduced
+
+Before:
+```
+<div class="fd-form-item">
+    <input type="checkbox" class="fd-checkbox" id="Ai4ez617">
+    <label class="fd-checkbox__label" for="Ai4ez617">
+         <div class="fd-checkbox__label-container">
+             <span class="fd-checkbox__text">Potatoes</span>
+          </div>
+    </label>
+</div>
+```
+After:
+```
+<div class="fd-form-item">
+    <input type="checkbox" class="fd-checkbox" id="Ai4ez617">
+    <label class="fd-checkbox__label" for="Ai4ez617">
+         <span class="fd-checkbox__checkmark" aria-hidden="true"></span>
+         <div class="fd-checkbox__label-container">
+             <span class="fd-checkbox__text">Potatoes</span>
+          </div>
+    </label>
+</div>
+```
+
+
 ### Progress Indicator  [#4631](https://github.com/SAP/fundamental-styles/pull/4631)
 The container element should be the Popover control. `fd-popover__control` is used together with `fd-progress-indicator__container`, not with `fd-progress-indicator__progress-bar` and `fd-progress-indicator__remaining`.
 
