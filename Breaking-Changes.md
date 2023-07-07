@@ -1,5 +1,23 @@
 # 0.30.0
 
+### Object Status  [#4662](https://github.com/SAP/fundamental-styles/pull/4662)
+
+Icon only Object status now needs a modifier class `fd-object-status--icon-only`
+
+**Before:**
+```
+<span class="fd-object-status fd-object-status--inverted fd-object-status--negative fd-object-status--large">
+        <i class="fd-object-status__icon sap-icon--message-error" role="presentation"></i>
+</span>
+```
+
+**After:**
+```
+<span class="fd-object-status fd-object-status--inverted fd-object-status--negative fd-object-status--large fd-object-status--icon-only">
+        <i class="fd-object-status__icon sap-icon--message-error" role="presentation"></i>
+</span>
+```
+
 ### Toolbar  [#4603](https://github.com/SAP/fundamental-styles/pull/4603)
 
 - `is-cozy` modifier class is removed, now cozy is the default state
