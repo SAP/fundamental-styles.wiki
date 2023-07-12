@@ -1,7 +1,7 @@
 # 0.30.0
 
 ### List with Byline  [#4687](https://github.com/SAP/fundamental-styles/pull/4687)
-- Unread fd-list__item requires fd-list__item--unread modifier class to make the title bold
+- Unread `fd-list__item` requires `fd-list__item--unread` modifier class to make the title bold
 
 Before:
 ```
@@ -19,7 +19,7 @@ After:
 
 ```
 
-- <div class="fd-list__byline fd-list__byline--2-col"> is now <div class="fd-list__byline fd-list__byline--wrap">
+- The byline element with wrapping behaviour doesn't require the `fd-list__byline--2-col` modifier class but the `fd-list__byline--wrap` modifier class
 
 Before:
 ```
