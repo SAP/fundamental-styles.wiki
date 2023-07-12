@@ -1,5 +1,46 @@
 # 0.30.0
 
+### List with Byline  [#4687](https://github.com/SAP/fundamental-styles/pull/4687)
+- Unread fd-list__item requires fd-list__item--unread modifier class to make the title bold
+
+Before:
+```
+<li role="listitem" tabindex="-1" class="fd-list__item fd-list__item--link">
+...
+</li>
+
+```
+
+After:
+```
+<li role="listitem" tabindex="-1" class="fd-list__item fd-list__item--link fd-list__item--unread"">
+...
+</li>
+
+```
+
+- <div class="fd-list__byline fd-list__byline--2-col"> is now <div class="fd-list__byline fd-list__byline--wrap">
+
+Before:
+```
+<div class="fd-list__title fd-list__title--wrap">Long Text</div>
+      <div class="fd-list__byline fd-list__byline--2-col">
+          <div class="fd-list__byline-left fd-list__byline-left--wrap">Long Text<a href="#" class="fd-link fd-list__link--more" tabindex="0"><span class="fd-link__content">Less</span></a></div>
+          <div class="fd-list__byline-right">Long Text</div>
+      </div>
+</div>
+```
+
+After:
+```
+<div class="fd-list__title fd-list__title--wrap">Long Text</div>
+      <div class="fd-list__byline fd-list__byline--wrap">
+          <div class="fd-list__byline-left fd-list__byline-left--wrap">Long Text<a href="#" class="fd-link fd-list__link--more" tabindex="0"><span class="fd-link__content">Less</span></a></div>
+          <div class="fd-list__byline-right">Long Text</div>
+      </div>
+</div>
+```
+
 ### Object Status  [#4662](https://github.com/SAP/fundamental-styles/pull/4662)
 
 Icon only Object status now needs a modifier class `fd-object-status--icon-only`
