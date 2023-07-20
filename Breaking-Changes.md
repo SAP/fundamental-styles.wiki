@@ -1,4 +1,7 @@
 # 0.30.0
+### Info Label (BTP)  [#4707](https://github.com/SAP/fundamental-styles/pull/4707)
+- removed `fd-info-label--icon` modifier class 
+- removed `fd-info-label--numeric` modifier class 
 
 ### List with Byline  [#4687](https://github.com/SAP/fundamental-styles/pull/4687)
 - Unread `fd-list__item` requires `fd-list__item--unread` modifier class to make the title bold
