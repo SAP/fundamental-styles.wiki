@@ -1,4 +1,36 @@
 # 0.30.0
+### Notifications [#4723](https://github.com/SAP/fundamental-styles/pull/4723)
+- removed `fd-notification__body--message` modifier class
+- added `fd-notification__message-container` applied on a div element that wraps the Message Strip in the Notification
+
+Before:
+```
+<div class="fd-notification">
+    <div class="fd-message-strip fd-message-strip--warning fd-message-strip--dismissible">
+        .....
+    </div>
+    <div class="fd-notification__body fd-notification__body--message">
+      .....
+    </div>
+</div>
+```
+
+
+After:
+```
+<div class="fd-notification">
+    <div class="fd-notification__message-container">
+        <div class="fd-message-strip fd-message-strip--warning fd-message-strip--dismissible">
+             .....
+        </div>
+    </div>
+    <div class="fd-notification__body">
+      .....
+    </div>
+</div>
+```
+
+
 ### Info Label (BTP)  [#4707](https://github.com/SAP/fundamental-styles/pull/4707)
 - removed `fd-info-label--icon` modifier class 
 - removed `fd-info-label--numeric` modifier class 
