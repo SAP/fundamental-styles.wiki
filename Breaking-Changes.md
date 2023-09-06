@@ -1,4 +1,80 @@
 # 0.30.0
+### Tool Header (BTP) [#4812](https://github.com/SAP/fundamental-styles/pull/4812)
+- new modifier classes for `fd-tool-header__group`: `fd-tool-header__group--center`, `fd-tool-header__group--actions`, `fd-tool-header__group--menu`, `fd-tool-header__group--hidden`
+- new modifier class for `fd-tool-header__element`: `fd-tool-header__element--hidden`
+- deleted classes (and elements): `fd-tool-header__icon`, `fd-tool-header__object-status`, `fd-tool-header__input-group`, `fd-tool-header--responsive-paddings`, `fd-tool-header__button`
+- new classes: `fd-tool-header__separator`, `fd-tool-header__product-name`, `fd-tool-header__second-title`
+
+
+Before:
+```
+<div class="fd-tool-header__element">
+    <button class="fd-button fd-button--transparent fd-tool-header__button" aria-label="menu">
+        <i class="sap-icon--menu2"></i>
+    </button>
+</div>
+...
+<div class="fd-tool-header__element">
+    <h4 class="fd-title fd-title--h5 fd-tool-header__title">Product Name</h4>
+</div>
+...
+<div class="fd-tool-header__element">
+    <label class="fd-form-label fd-tool-header__label" for="input-1">Second Title</label>
+</div>
+
+```
+After:
+```
+<div class="fd-tool-header__element">
+    <button class="fd-button fd-button--tool-header" aria-label="Action 4" title="Action 4">
+        <i class="sap-icon--bell" role="presentation"></i>
+    </button>
+</div>
+...
+<div class="fd-tool-header__element fd-tool-header__element--hidden">
+    <div class="fd-tool-header__product-name">Product Name</div>
+</div>
+...
+<div class="fd-tool-header__element fd-tool-header__element--hidden">
+    <div class="fd-tool-header__second-title">Second Title</div>
+</div>
+...
+```
+
+Before:
+```
+<div class="fd-tool-header">
+    <div class="fd-tool-header__group">
+        <div class="fd-tool-header__element">...</div>
+    </div>
+    <div class="fd-tool-header__group">
+        <div class="fd-tool-header__element">...</div>
+    </div>
+</div>
+```
+
+After:
+```
+<div class="fd-tool-header fd-tool-header--menu">
+    <div class="fd-tool-header__group fd-tool-header__group--menu">
+        <div class="fd-tool-header__element">...</div>
+    </div>
+    <div class="fd-tool-header__group">
+        <div class="fd-tool-header__element">...</div>
+    </div>
+    <div class="fd-tool-header__group fd-tool-header__group--hidden">
+        <div class="fd-tool-header__element fd-tool-header__element--hidden">...</div>
+    </div>
+    <div class="fd-tool-header__group fd-tool-header__group--center">
+        <div class="fd-tool-header__element">...</div>
+    </div>
+    <div class="fd-tool-header__group fd-tool-header__group--actions">
+        <div class="fd-tool-header__element">...</div>
+    </div>
+</div>
+```
+
+
 ### Notifications [#4723](https://github.com/SAP/fundamental-styles/pull/4723)
 - removed `fd-notification__body--message` modifier class
 - added `fd-notification__message-container` applied on a div element that wraps the Message Strip in the Notification
