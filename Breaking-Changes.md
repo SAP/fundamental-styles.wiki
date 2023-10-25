@@ -1,5 +1,6 @@
 # 0.31.0
-### package `@fundamental-styles/common-css` moved to `@sap-ui/common-css`
+### Common CSS Package changed
+package `@fundamental-styles/common-css` moved to `@sap-ui/common-css`
 
 # 0.30.0
 ### Tool Header (BTP) [#4812](https://github.com/SAP/fundamental-styles/pull/4812)
