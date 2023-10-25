@@ -1,3 +1,6 @@
+# 0.31.0
+### package `@fundamental-styles/common-css` moved to `@sap-ui/common-css`
+
 # 0.30.0
 ### Tool Header (BTP) [#4812](https://github.com/SAP/fundamental-styles/pull/4812)
 - new modifier classes for `fd-tool-header__group`: `fd-tool-header__group--center`, `fd-tool-header__group--actions`, `fd-tool-header__group--menu`, `fd-tool-header__group--hidden`
