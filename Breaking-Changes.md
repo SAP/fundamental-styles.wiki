@@ -1,3 +1,69 @@
+# 0.32.0
+### Switch [#4967](https://github.com/SAP/fundamental-styles/pull/4967)
+1. Basic/Default Switch now has icons:
+
+Before:
+```
+<label class="fd-switch">
+    <span class="fd-switch__control">
+        <input class="fd-switch__input" type="checkbox" name="" value="" aria-labelledby="label1" id="y21YO3251">
+        <div class="fd-switch__slider">
+             <div class="fd-switch__track">
+                  <span class="fd-switch__handle" role="presentation"></span>
+              </div>
+        </div>
+    </span>
+</label>
+```
+
+After:
+```
+<label class="fd-switch">
+    <span class="fd-switch__control">
+         <input class="fd-switch__input" type="checkbox" name="" value="" aria-labelledby="label1" id="y21YO3251">
+         <div class="fd-switch__slider">
+              <div class="fd-switch__track">
+                   <i role="presentation" class="fd-switch__icon fd-switch__icon--on sap-icon--accept"></i>
+                   <span class="fd-switch__handle" role="presentation"></span>
+                   <i role="presentation" class="fd-switch__icon fd-switch__icon--off sap-icon--less"></i>
+              </div>
+          </div>
+    </span>
+</label>
+```
+
+2. Text Switch has the text inside
+Before:
+```
+<label class="fd-switch">
+    <span class="fd-switch__text">Off</span>
+    <span class="fd-switch__control">
+        <input class="fd-switch__input" type="checkbox" name="" aria-labelledby="label3" value="" id="y21Y677251">
+        <div class="fd-switch__slider">
+            <div class="fd-switch__track">
+                <span class="fd-switch__handle" role="presentation"></span>
+            </div>
+           </div>
+       </span>
+</label>
+```
+
+After:
+```
+<label class="fd-switch fd-switch--text">
+    <span class="fd-switch__control">
+        <input class="fd-switch__input" type="checkbox" name="" aria-labelledby="label3" value="" id="y21Y677251">
+        <div class="fd-switch__slider">
+            <div class="fd-switch__track">
+                <span class="fd-switch__text fd-switch__text--on">on</span>
+                <span class="fd-switch__handle" role="presentation"></span>
+                <span class="fd-switch__text fd-switch__text--off">off</span>
+            </div>
+        </div>
+    </span>
+</label>
+```
+
 # 0.31.0
 ### Common CSS Package changed
 package `@fundamental-styles/common-css` moved to `@sap-ui/common-css`
