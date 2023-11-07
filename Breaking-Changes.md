@@ -1,4 +1,26 @@
 # 0.32.0
+
+### Title Bar [#4969](https://github.com/SAP/fundamental-styles/pull/4969)
+- uses Nested button instead of transparent, wrapped in a container with a new classname `fd-title-bar__container`
+
+Before:
+```
+ <div class="fd-title-bar__container">
+    <button class="fd-button fd-button--compact fd-button--transparent" aria-label="Back">
+        <i class="sap-icon--navigation-left-arrow" role="presentation"></i>
+    </button>
+</div>
+```
+
+After:
+```
+<div class="fd-title-bar__button-container">
+    <button class="fd-button fd-button--compact fd-button--nested" aria-label="Back">
+        <i class="sap-icon--navigation-left-arrow" role="presentation"></i>
+    </button>
+</div>
+```
+
 ### Switch [#4967](https://github.com/SAP/fundamental-styles/pull/4967)
 1. Basic/Default Switch now has icons:
 
