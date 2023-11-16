@@ -27,6 +27,39 @@
 </div>
 ```
 
+
+- The Pagination Bar is part of the Split Pane
+**Before:**
+```
+<div class='fd-splitter__pane-container fd-splitter__pane-container--horizontal'>
+    <div class='fd-splitter__split-pane'>Content</div>
+    <div class='fd-splitter__pagination'>
+        <button class="fd-button fd-button--transparent fd-splitter__pagination-item fd-splitter__pagination-item--active">
+            <span class="fd-splitter__pagination-item-dot"></span>
+        </button>
+        <button class="fd-button fd-button--transparent fd-splitter__pagination-item">
+            <span class="fd-splitter__pagination-item-dot"></span>
+        </button>
+    </div>
+</div>
+```
+
+**After:**
+```
+<div class='fd-splitter__split-pane fd-splitter__split-pane--solid'>
+    <div style="height: 100%;"></div>
+    <div class='fd-splitter__pagination'>
+        <button class="fd-button fd-button--nested fd-splitter__pagination-item">
+            <span class="fd-splitter__pagination-item-dot"></span>
+        </button>
+        
+        <button class="fd-button fd-button--nested fd-splitter__pagination-item fd-splitter__pagination-item--active">
+            <span class="fd-splitter__pagination-item-dot"></span>
+        </button>
+    </div>
+</div>
+```
+
 ### Title Bar [#4969](https://github.com/SAP/fundamental-styles/pull/4969)
 - uses Nested button instead of transparent, wrapped in a container with a new classname `fd-title-bar__container`
 
