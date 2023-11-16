@@ -1,5 +1,32 @@
 # 0.32.0
 
+### Splitter [#4985](https://github.com/SAP/fundamental-styles/pull/4985)
+- new classes: `fd-splitter__split-pane--translucent`, `fd-splitter__split-pane--solid` and `fd-splitter__resizer--solid`
+- deleted class: `fd-splitter__resizer--transparent`
+- change in the order of the elements inside `fd-splitter__resizer`
+
+**Before:**
+```
+<div tabindex='0' class="fd-splitter__resizer" role="separator" aria-orienration="vertical">
+    <span class='fd-splitter__resizer-decoration-before'></span>
+    <button class='fd-button fd-button--transparent fd-splitter__resizer-grip' tabindex="-1">
+        <i class="sap-icon--vertical-grip fd-splitter__resizer-grip-icon"></i>
+    </button>
+    <span class='fd-splitter__resizer-decoration-after'></span>
+</div>
+```
+
+**After:**
+```
+<div tabindex='0' class="fd-splitter__resizer" role="separator" aria-orienration="vertical">
+    <button class='fd-button fd-button--nested fd-splitter__resizer-grip' tabindex="-1">
+        <i class="sap-icon--vertical-grip fd-splitter__resizer-grip-icon"></i>
+    </button>
+    <span class='fd-splitter__resizer-decoration-before'></span>
+    <span class='fd-splitter__resizer-decoration-after'></span>
+</div>
+```
+
 ### Title Bar [#4969](https://github.com/SAP/fundamental-styles/pull/4969)
 - uses Nested button instead of transparent, wrapped in a container with a new classname `fd-title-bar__container`
 
