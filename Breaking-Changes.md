@@ -1,4 +1,7 @@
 # 0.32.0
+### Variant Management [#5017](https://github.com/SAP/fundamental-styles/pull/5017)
+- added new modifier classes: `.fd-variant-management__title--object-header`, `.fd-variant-management__title--snapped-object-header` and `.fd-variant-management__title--title` to the `.fd-variant-management__title` base class.
+
 
 ### Splitter [#4985](https://github.com/SAP/fundamental-styles/pull/4985)
 - new classes: `fd-splitter__split-pane--translucent`, `fd-splitter__split-pane--solid` and `fd-splitter__resizer--solid`
