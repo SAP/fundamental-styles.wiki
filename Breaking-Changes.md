@@ -1,5 +1,17 @@
 # 0.33.2
-### Facets - facet title now uses `div` elements and the developer is expected to provide `role="heading"` and the appropriate `aria-level`
+### Facets - [#5180](https://github.com/SAP/fundamental-styles/pull/5180)
+facet title now uses `div` elements and the developer is expected to provide `role="heading"` and the appropriate `aria-level`
+
+**Before:**
+```
+<h1 class="fd-title fd-title--h5 fd-margin-bottom--sm" id="formFacetTitle1">Technical Data</h1>
+```
+
+**After:**
+```
+<div role="heading" aria-level="3" class="fd-title fd-margin-bottom--sm" id="formFacetTitle1">Technical Data</div>
+```
+
 
 # 0.32.0
 ### Variant Management [#5017](https://github.com/SAP/fundamental-styles/pull/5017)
