@@ -1,3 +1,6 @@
+# 0.33.2
+### Facets - facet title now uses `div` elements and the developer is expected to provide `role="heading"` and the appropriate `aria-level`
+
 # 0.32.0
 ### Variant Management [#5017](https://github.com/SAP/fundamental-styles/pull/5017)
 - added new modifier classes: `.fd-variant-management__title--object-header`, `.fd-variant-management__title--snapped-object-header` and `.fd-variant-management__title--title` to the `.fd-variant-management__title` base class.
