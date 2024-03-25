@@ -1,3 +1,67 @@
+# 0.34.0
+### Cards - [#5261](https://github.com/SAP/fundamental-styles/pull/5261)
+- new modifier classes: `fd-card__content--with-spacing` for the `fd-card__content`
+- added main, extended and numeric headers
+- updated aria roles
+    - the card title with class `fd-card__title` now has aria-role="heading" and aria-level as well as id to label the card header
+    - the card header has a role="group", aria-roledescription="Card Header" and aria-labelledby
+- removed `fd-card__header-non-interactive` class. It's now applied to the main header as only it can be interactive. 
+- new markup for the header with new elements and classes
+- the div element with class `fd-card__header` is now a container for the main, extended and numeric header. The `fd-card__header-non-interactive` is deleted and applied now to the main header.
+- `fd-card__header-main` - container element for the main header
+    - `fd-card__header-main-container`
+    - `fd-card__header-main-actions`
+- `fd-card__header-extended` - container element for the extended header with modifier class `fd-card__header-extended--top-aligned` and `fd-card__header-extended--bottom-aligned`
+    - `fd-card__header-column` with modifier class fd-card__header-column--right-aligned`
+    - `fd-card__header-row`
+- `fd-card__header-numeric` - container element for the numeric header
+    - `fd-card__indicator`
+    - `fd-card__numeric-container`
+    - `fd-card__indicator-title`
+    - `fd-card__indicator-value`
+
+
+Before:
+```
+<div class="fd-card" role="region" aria-label="Card Anatomy Example 1">
+            <a class="fd-card__header" tabindex="0">
+                <div class="fd-card__header-text">
+                    <div class="fd-card__title-area">
+                        <div class="fd-card__title">Card Title</div>
+                        <span class="fd-object-status fd-card__counter">Counter</span>
+                    </div>
+                    <div class="fd-card__subtitle-area">
+                        <div class="fd-card__subtitle">Card Subtitle</div>
+                    </div>
+                </div>
+            </a>
+            <div class="fd-card__content" role="group" aria-label="Card Content"></div>
+</div>
+```
+After:
+```
+<div class="fd-card" role="region" aria-label="Card Example 6">
+            <div class="fd-card__header" role="group" aria-roledescription="Card Header" aria-labelledby="card-title-6">
+                <div class="fd-card__header-main" tabindex="0">
+                    <div class="fd-card__header-main-container">
+                        <div class="fd-card__header-text">
+                            <div class="fd-card__title-area">
+                                <div class="fd-card__title" id="card-title-6" role="heading" aria-level="3">Card Title</div>
+                            </div>
+                            <div class="fd-card__subtitle-area">
+                                <div class="fd-card__subtitle">Card Subtitle</div>
+                            </div>
+                        </div>
+                    </div>       
+                    <div class="fd-card__header-main-actions">
+                        <span class="fd-object-status fd-card__counter">1 of 3</span>
+                    </div>
+                </div>
+            </div>
+            <div class="fd-card__content" role="group" aria-roledescription="Card content"></div>
+        </div>
+```
+
 # 0.33.2
 ### Facets - [#5180](https://github.com/SAP/fundamental-styles/pull/5180)
 facet title now uses `div` elements and the developer is expected to provide `role="heading"` and the appropriate `aria-level`
