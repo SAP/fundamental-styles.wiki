@@ -1,4 +1,4 @@
-# 0.34.0
+# 0.35.0
 ### Cards - [#5261](https://github.com/SAP/fundamental-styles/pull/5261)
 - new modifier classes: `fd-card__content--with-spacing` for the `fd-card__content`
 - added main, extended and numeric headers
