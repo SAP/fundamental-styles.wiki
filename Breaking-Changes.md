@@ -42,8 +42,8 @@ After:
 ```
 <div class="fd-card" role="region" aria-label="Card Example 6">
             <div class="fd-card__header" role="group" aria-roledescription="Card Header" aria-labelledby="card-title-6">
-                <div class="fd-card__header-main" tabindex="0">
-                    <div class="fd-card__header-main-container">
+                <div class="fd-card__header-main">
+                    <div class="fd-card__header-main-container" tabindex="0" role="button">
                         <div class="fd-card__header-text">
                             <div class="fd-card__title-area">
                                 <div class="fd-card__title" id="card-title-6" role="heading" aria-level="3">Card Title</div>
