@@ -3,9 +3,9 @@
 - new modifier classes: `fd-card__content--with-spacing` for the `fd-card__content`
 - added main, extended and numeric headers
 - updated aria roles
-    - the card title with class `fd-card__title` now has aria-role="heading" and aria-level as well as id to label the card header
-    - the card header has a role="group", aria-roledescription="Card Header" and aria-labelledby
-    - the element with class `fd-card__header-main` no longer has tabindex="0". The interactive element is the element within, with class `fd-card__header-main-container`. On it is applied `role="button" tabindex="0"`
+    - the card title with class `fd-card__title` now has `aria-role="heading"` and `aria-level` as well as `id` to label the card header
+    - the card header has a `role="group"`, `aria-roledescription="Card Header"` and `aria-labelledby`
+    - the element with class `fd-card__header-main` no longer has `tabindex="0"`. The interactive element is the element within, with class `fd-card__header-main-container`. On it is applied `role="button" tabindex="0"`
 - removed `fd-card__header-non-interactive` class. It's now applied to the main header as only it can be interactive. 
 - new markup for the header with new elements and classes
 - the div element with class `fd-card__header` is now a container for the main, extended and numeric header. The `fd-card__header-non-interactive` is deleted and applied now to the main header.
