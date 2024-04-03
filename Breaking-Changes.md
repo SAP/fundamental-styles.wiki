@@ -1,10 +1,10 @@
 # 0.35.1
 ### Dynamic Page - [#5279](https://github.com/SAP/fundamental-styles/pull/5279)
 - dynamic page container is now `article` not `section` with `aria-roledescription`
-- the `fd-dynamic-page__title-area` element has a new sibling, a button that receives the focus and once it's focussed applies a visual outline to the container
-- dynamic page title is not an `<h1>` element, but a div with role="heading" and aria-level="2". The level in ngx should be exposed as an input property and for this reason we are not using h1, h2, h3, etc
+- the `fd-dynamic-page__title-area` element has a new sibling, a `button` that receives the focus and once it's focussed applies a visual outline to the container
+- dynamic page title is not an `<h1>` element, but a `div` with `role="heading"` and `aria-level="2"`. The level in ngx should be exposed as an input property and for this reason we are not using h1, h2, h3, etc
 - the element with class `fd-dynamic-page__collapsible-header` is now a `section` not a `div`
-- Facets headings have been updated to div elements with role="heading" and aria-level="2"
+- Facets headings have been updated to `div` elements with `role="heading"` and `aria-level="2"`
 
 
 Before:
