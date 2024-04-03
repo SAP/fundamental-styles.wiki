@@ -1,3 +1,85 @@
+# 0.35.1
+### Dynamic Page - [#5279](https://github.com/SAP/fundamental-styles/pull/5279)
+- dynamic page container is now `article` not `section` with `aria-roledescription`
+- the `fd-dynamic-page__title-area` element has a new sibling, a button that receives the focus and once it's focussed applies a visual outline to the container
+- dynamic page title is not an `<h1>` element, but a div with role="heading" and aria-level="2". The level in ngx should be exposed as an input property and for this reason we are not using h1, h2, h3, etc
+- the element with class `fd-dynamic-page__collapsible-header` is now a `section` not a `div`
+- Facets headings have been updated to div elements with role="heading" and aria-level="2"
+
+
+Before:
+```
+<section class="fd-dynamic-page" aria-label="Dynamic Page Collapsed Example">...</section>
+```
+
+After:
+```
+<article class="fd-dynamic-page" aria-roledescription="Dynamic Page">
+```
+
+Before:
+```
+<h1 class="fd-title fd-dynamic-page__title" title="...."> ... </h1>
+```
+
+After:
+```
+<div class="fd-title fd-dynamic-page__title" title="...." id="" aria-level="2" role="heading" > ... </h1>
+```
+
+
+Before:
+```
+<div class="fd-dynamic-page__collapsible-header" role="region" aria-label="Collapsed header">
+```
+
+After:
+```
+<section class="fd-dynamic-page__collapsible-header" role="region" aria-hidden="true" aria-label="Collapsed header">
+```
+
+
+Before:
+```
+<div class="fd-facet fd-facet--key-value " role="group" aria-labelledby="kvFacetTitle13">
+    <h1 class="fd-title fd-title--h5" id="kvFacetTitle13">...</h1>
+</div>
+```
+
+After:
+```
+<div class="fd-facet fd-facet--key-value " role="group" aria-labelledby="kvFacetTitle13">
+    <div aria-level="3" role="heading" class="fd-title fd-title--h5" id="kvFacetTitle13">...</div>
+</div>
+```
+
+
+Before:
+```
+<header class="fd-dynamic-page__header">
+    <div class="fd-dynamic-page__title-area  fd-dynamic-page__title-area--collapsed" tabindex="0">
+         ...
+    </div>
+</header>
+```
+
+After:
+```
+<header class="fd-dynamic-page__header">
+    <span 
+        role="button" 
+        aria-expanded="true" 
+        aria-labelledby="..." 
+        aria-label="Toggle header" 
+        tabindex="0"
+        class="fd-dynamic-page__header-button">
+    </span>
+    <div class="fd-dynamic-page__title-area  fd-dynamic-page__title-area--collapsed" tabindex="0">
+         ...
+    </div>
+</header>
+```
+
 # 0.35.0
 ### Cards - [#5261](https://github.com/SAP/fundamental-styles/pull/5261)
 - new modifier classes: `fd-card__content--with-spacing` for the `fd-card__content`
