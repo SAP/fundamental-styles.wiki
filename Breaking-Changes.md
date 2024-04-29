@@ -1,4 +1,32 @@
 # 0.35.1
+### Card - [#5354](https://github.com/SAP/fundamental-styles/pull/5354)
+- Interactive header needs a modifier class `fd-card__header--interactive`
+
+Before:
+```
+<div class="fd-card__header" role="group" aria-roledescription="Card Header"></div>
+```
+
+After:
+```
+<div class="fd-card__header fd-card__header--interactive" role="group" aria-roledescription="Card Header"></div>
+```
+
+- Card badge is now using Inverted Object status
+
+Before:
+```
+<div class="fd-badge">Badge</div>
+```
+
+After:
+```
+<span class="fd-object-status fd-object-status--inverted fd-object-status--indication-1b fd-card__badge">
+    <i class="fd-object-status__icon sap-icon--example" role="presentation"></i>
+    <span class="fd-object-status__text">badge</span>
+</span>
+```
+
 ### Dynamic Page - [#5279](https://github.com/SAP/fundamental-styles/pull/5279)
 - dynamic page container is now `article` not `section` with `aria-roledescription`
 - the `fd-dynamic-page__title-area` element has a new sibling, a `button` that receives the focus and once it's focussed applies a visual outline to the container
