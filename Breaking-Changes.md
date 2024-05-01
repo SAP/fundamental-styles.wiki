@@ -1,5 +1,17 @@
 # 0.35.1
 ### Card - [#5354](https://github.com/SAP/fundamental-styles/pull/5354)
+- a11y properties have been updated: aria-label, aria-roledescription, etc.
+- removed class `fd-card__header-main--non-interactive` as it's no longer needed. The default header is non-interactive
+Before:
+```
+<div class="fd-card__header-main fd-card__header-main--non-interactive"></div>
+```
+
+After:
+```
+<div class="fd-card__header-main"></div>
+```
+
 - Interactive header needs a modifier class `fd-card__header--interactive`
 
 Before:
