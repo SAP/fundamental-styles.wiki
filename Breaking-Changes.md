@@ -1,3 +1,26 @@
+# 0.36.
+### Card - [#5440](https://github.com/SAP/fundamental-styles/pull/5440)
+- badges are wrapped in an element with class `fd-card__badge-container`
+
+Before:
+```
+<span class="fd-object-status fd-object-status--inverted fd-object-status--indication-5b fd-card__badge">
+    <i class="fd-object-status__icon sap-icon--example" role="presentation"></i>
+    <span class="fd-object-status__text">badge</span>
+</span>
+
+```
+
+After:
+```
+<div class="fd-card__badge-container">
+    <span class="fd-object-status fd-object-status--inverted fd-object-status--indication-5b fd-card__badge">
+        <i class="fd-object-status__icon sap-icon--example" role="presentation"></i>
+        <span class="fd-object-status__text">badge</span>
+    </span>
+ </div>
+```
+
 # 0.35.1
 ### Card - [#5354](https://github.com/SAP/fundamental-styles/pull/5354)
 - a11y properties have been updated: aria-label, aria-roledescription, etc.
