@@ -1,4 +1,4 @@
-# 0.37.
+# 0.38.
 ### Shell Bar - [#5675](https://github.com/SAP/fundamental-styles/pull/5675)
 - updates in the markup
 - Search field is in `fd-shellbar__group--actions` group
@@ -20,6 +20,7 @@
 
 - The logo and the product (title+subtitle) are wrapped in a new container with class `fd-shellbar__branding`
 
+# 0.37.
 
 ### Notifications - [#5616](https://github.com/SAP/fundamental-styles/pull/5616)
 1. the status indicator is now using a normal icon with status color
