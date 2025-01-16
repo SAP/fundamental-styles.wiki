@@ -1,3 +1,31 @@
+# 0.39.0
+### Notifications - [#5892](https://github.com/SAP/fundamental-styles/pull/5892)
+- removed class `fd-notification--banner`
+- added a container with class `fd-notification-banner` to wrap banner notifications
+
+### Before:
+```
+<div class="fd-notification fd-notification--banner" tabindex="0">
+    <div class="fd-notification__body">...</div>
+    ......
+</div>
+```
+
+### After:
+
+```
+<div class="fd-notification-banner">
+    <div class="fd-notification" tabindex="0">
+        <div class="fd-notification__body">...</div>
+        ......
+    </div>
+    <div class="fd-notification" tabindex="0">
+        <div class="fd-notification__body">...</div>
+        ......
+    </div>
+</div>
+```
+
 # 0.38.
 ### Shell Bar - [#5675](https://github.com/SAP/fundamental-styles/pull/5675)
 - updates in the markup
