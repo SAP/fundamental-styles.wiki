@@ -1,4 +1,4 @@
-# 0.39.0
+# 0.39.
 ### User Menu - [#5952](https://github.com/SAP/fundamental-styles/pull/5952)
 - User Menu is now using Menu, not Navigation List
 - User Menu is wrapped in `.fd-popover__wrapper` element
