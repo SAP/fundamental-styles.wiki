@@ -1,4 +1,10 @@
 # 0.39.0
+### User Menu - [#5952](https://github.com/SAP/fundamental-styles/pull/5952)
+- User Menu is now using Menu, not Navigation List
+- User Menu is wrapped in `.fd-popover__wrapper` element
+- New classes: `.fd-user-menu__menu` and `.fd-user-menu__menu-list`
+
+
 ### Notifications - [#5892](https://github.com/SAP/fundamental-styles/pull/5892)
 - removed class `fd-notification--banner`
 - added a container with class `fd-notification-banner` to wrap banner notifications
