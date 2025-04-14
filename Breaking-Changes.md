@@ -1,4 +1,31 @@
 # 0.39.
+### Action Sheet - [#6028](https://github.com/SAP/fundamental-styles/pull/6028)
+
+Action Sheet Title is now in a Bar component.
+
+Before:
+```
+<div class="fd-action-sheet__wrapper fd-action-sheet__wrapper--active" id="actionSheetPhone">
+    <h6 class="fd-action-sheet__title">Press cancel to hide action sheet</h6>
+    <ul class="fd-action-sheet fd-action-sheet--mobile">...</ul>
+</div>
+```
+
+After:
+```
+<div class="fd-action-sheet__wrapper fd-action-sheet__wrapper--active" id="actionSheetPhone">
+    <div class="fd-bar fd-action-sheet__bar" role="toolbar" aria-label="Bar">
+        <div class="fd-bar__left">
+            <div class="fd-bar__element">
+                <h6 class="fd-action-sheet__title">Control Title</h6>
+            </div>
+         </div>
+    </div>
+    <ul class="fd-action-sheet fd-action-sheet--mobile">...</ul>
+</div>
+```
+
+
 ### Breadcrumb - [#6026](https://github.com/SAP/fundamental-styles/pull/6026)
 
 The last item (current), the text should be wrapped in a span with the necessary aria attributes.
