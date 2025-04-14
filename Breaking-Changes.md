@@ -25,6 +25,18 @@ After:
 </div>
 ```
 
+### Busy Indicator - [#6027](https://github.com/SAP/fundamental-styles/pull/6027)
+new a11y role and aria attributes
+
+Before:
+```
+<div class="fd-busy-indicator fd-busy-indicator--l" aria-hidden="false" aria-label="Loading">...</div>
+```
+
+After:
+```
+<div class="fd-busy-indicator fd-busy-indicator--l" aria-hidden="false" tabindex="0" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuetext="Busy" title="Please wait">...</div>
+```
 
 ### Breadcrumb - [#6026](https://github.com/SAP/fundamental-styles/pull/6026)
 
@@ -41,22 +53,6 @@ After:
     <span role="link" aria-current="page" aria-label="Current page 7 of 7">Laptop</span>
 </li>
 ```
-
-
-### Busy Indicator - [#6027](https://github.com/SAP/fundamental-styles/pull/6027)
-new a11y role and aria attributes
-
-Before:
-```
-<div class="fd-busy-indicator fd-busy-indicator--l" aria-hidden="false" aria-label="Loading">...</div>
-```
-
-After:
-```
-<div class="fd-busy-indicator fd-busy-indicator--l" aria-hidden="false" tabindex="0" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuetext="Busy" title="Please wait">...</div>
-```
-
-
 
 ### User Menu - [#5952](https://github.com/SAP/fundamental-styles/pull/5952)
 - User Menu is now using Menu, not Navigation List
