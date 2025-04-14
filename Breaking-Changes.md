@@ -1,4 +1,36 @@
 # 0.39.
+### Breadcrumb - [#6026](https://github.com/SAP/fundamental-styles/pull/6026)
+
+The last item (current), the text should be wrapped in a span with the necessary aria attributes.
+
+Before:
+```
+<li aria-current="page" class="fd-breadcrumb__item">Laptop</li>
+```
+
+After:
+```
+<li class="fd-breadcrumb__item">
+    <span role="link" aria-current="page" aria-label="Current page 7 of 7">Laptop</span>
+</li>
+```
+
+
+### Busy Indicator - [#6027](https://github.com/SAP/fundamental-styles/pull/6027)
+new a11y role and aria attributes
+
+Before:
+```
+<div class="fd-busy-indicator fd-busy-indicator--l" aria-hidden="false" aria-label="Loading">...</div>
+```
+
+After:
+```
+<div class="fd-busy-indicator fd-busy-indicator--l" aria-hidden="false" tabindex="0" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuetext="Busy" title="Please wait">...</div>
+```
+
+
+
 ### User Menu - [#5952](https://github.com/SAP/fundamental-styles/pull/5952)
 - User Menu is now using Menu, not Navigation List
 - User Menu is wrapped in `.fd-popover__wrapper` element
