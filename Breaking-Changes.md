@@ -1,4 +1,9 @@
 # 0.39.
+
+### Button Controls - [#6029](https://github.com/SAP/fundamental-styles/pull/6029)
+Segmented button has different role and attributes
+
+
 ### Action Sheet - [#6028](https://github.com/SAP/fundamental-styles/pull/6028)
 
 Action Sheet Title is now in a Bar component.
