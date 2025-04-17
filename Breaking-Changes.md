@@ -1,4 +1,94 @@
 # 0.39.
+### Carousel - [#6033](https://github.com/SAP/fundamental-styles/pull/6033)
+Segmented button has different role and attributes
+
+updated markup with proper roles and aria-attributes, page indicator is no longer an ordered list
+
+Before:
+```
+<div class="fd-carousel is-focus" data-ride="carousel">
+        <div class="fd-carousel__content">
+            <div class="fd-carousel__slides">
+                <div class="fd-carousel__item fd-carousel__item--active">
+                    <img src="https://placehold.co/320x200" alt="first image" />
+                </div>
+            </div>
+        </div>
+
+        <div class="fd-carousel__page-indicator-container">
+            <button
+                class="fd-button fd-carousel__button fd-carousel__button--left"
+                data-slide="prev"
+                aria-label="Go to previous item"
+            >
+                <i class="sap-icon--slim-arrow-left"></i>
+            </button>
+
+            <ol class="fd-carousel__page-indicators">
+                <li data-slide-to="1" class="fd-carousel__page-indicator"></li>
+                <li data-slide-to="2" class="fd-carousel__page-indicator"></li>
+                ...
+            </ol>
+
+            <button
+                class="fd-button fd-carousel__button fd-carousel__button--right"
+                data-slide="next"
+                aria-label="Go to next item"
+            >
+                <i class="sap-icon--slim-arrow-right"></i>
+            </button>
+        </div>
+    </div>
+```
+
+After:
+```
+<section 
+        class="fd-carousel is-focus" 
+        role="listbox"
+        aria-roledescription="Carousel"
+        aria-activedescendant="carousel-item-1"
+        style="margin-bottom: 3rem; max-width: 20rem; max-height: 15.5rem">
+        <div class="fd-carousel__content">
+            <div class="fd-carousel__slides">
+                <div 
+                    role="option"
+                    aria-setsize="1"
+                    aria-posinset="1"
+                    aria-selected="true"
+                    aria-hidden="false"
+                    id="carousel-item-1"
+                    class="fd-carousel__item fd-carousel__item--active">
+                    <img src="https://placehold.co/320x200" alt="Example picture" aria-label="Example picture" />
+                </div>
+            </div>
+        </div>
+
+        <div class="fd-carousel__page-indicator-container">
+            <button
+                role="button"
+                class="fd-button fd-carousel__button fd-carousel__button--left"
+                title="Previous Page"
+            >
+                <i class="sap-icon--slim-arrow-left" role="presentation" aria-hidden="true"></i>
+            </button>
+
+            <div class="fd-carousel__page-indicators">
+                <span role="img" aria-label="Item 1 of 7 displayed" class="fd-carousel__page-indicator"></span>
+                <span role="img" aria-label="Item 2 of 7 displayed" class="fd-carousel__page-indicator"></span>
+                ...
+            </div>
+
+            <button
+                role="button"
+                class="fd-button fd-carousel__button fd-carousel__button--right"
+                title="Next Page"
+            >
+                <i class="sap-icon--slim-arrow-right" role="presentation" aria-hidden="true"></i>
+            </button>
+        </div>
+    </section>
+```
 
 ### Button Controls - [#6029](https://github.com/SAP/fundamental-styles/pull/6029)
 Segmented button has different role and attributes
