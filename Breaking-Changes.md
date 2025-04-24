@@ -1,4 +1,50 @@
 # 0.40.
+
+### Message Bix - [#6038](https://github.com/SAP/fundamental-styles/pull/6038)
+updated markup and aria
+
+
+Before:
+```
+<div 
+    class="fd-message-box-docs-static fd-message-box fd-message-box--active" 
+    role="alertdialog" 
+    aria-modal="true" 
+    aria-labelledby="fd-message-box-title-1 fd-message-box-text-1">
+    <section class="fd-message-box__content">
+        <header class="fd-bar fd-bar--header fd-message-box__header">
+           ... 
+          <h1 class="fd-title fd-title--h5" id="fd-message-box-title-1">Title</h1>
+        </header>
+        <div class="fd-message-box__body" id="fd-message-box-text-1">...</div>
+        <footer class="fd-bar fd-bar--footer fd-message-box__footer">
+          ...
+        </footer>
+    </section>
+</div>
+```
+
+After:
+```
+<div 
+    class="fd-message-box-docs-static fd-message-box fd-message-box--active" 
+    role="alertdialog" 
+    aria-modal="true" 
+    aria-labelledby="fd-message-box-title-1" 
+    aria-describedby="fd-message-box-text-1">
+    <div class="fd-message-box__content">
+        <header class="fd-bar fd-bar--header fd-message-box__header">
+           ... 
+          <h1 class="fd-title fd-title--h5" id="fd-message-box-title-1">Title</h1>
+        </header>
+        <section class="fd-message-box__body" id="fd-message-box-text-1">...</section>
+        <footer class="fd-bar fd-bar--footer fd-message-box__footer">
+          ...
+        </footer>
+    </div>
+</div>
+```
+
 ### Dialog - [#6036](https://github.com/SAP/fundamental-styles/pull/6036)
 updated markup and aria
 
