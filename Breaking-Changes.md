@@ -1,3 +1,46 @@
+# 0.40.
+### Dialog - [#6036](https://github.com/SAP/fundamental-styles/pull/6036)
+updated markup and aria
+
+Before:
+```
+<section class="fd-dialog">
+    <div class="fd-dialog__content" role="dialog" aria-modal="true" aria-labelledby="dialog-title-1">
+        <header class="fd-dialog__header fd-bar fd-bar--header">
+            ...
+           <h2 class="fd-title fd-title--h5" id="dialog-title-1">...</h2>
+            ...
+        </header>
+        <div class="fd-dialog__body">
+           ....
+        </div>
+        <footer class="fd-dialog__footer fd-bar fd-bar--footer">
+           ...
+        </footer>
+    </div>
+</section>
+```
+
+After:
+```
+<div class="fd-dialog">
+    <div class="fd-dialog__content" role="dialog" aria-modal="true" aria-labelledby="dialog-title-2" aria-describedby="dialog-title-2">
+        <header class="fd-dialog__header fd-bar fd-bar--header">
+            ...
+           <h2 class="fd-title fd-title--h5" id="dialog-title-2">...</h2>
+            ...
+        </header>
+        <section class="fd-dialog__body" id="dialog-body-2">
+           ....
+        </div>
+        <footer class="fd-dialog__footer fd-bar fd-bar--footer">
+           ...
+        </footer>
+    </div>
+</section>
+```
+
+
 # 0.39.
 ### Carousel - [#6033](https://github.com/SAP/fundamental-styles/pull/6033)
 Segmented button has different role and attributes
