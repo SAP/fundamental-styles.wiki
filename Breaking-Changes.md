@@ -1,6 +1,31 @@
 # 0.40.
 
-### Message Bix - [#6038](https://github.com/SAP/fundamental-styles/pull/6038)
+### Resize Handle - [#6039](https://github.com/SAP/fundamental-styles/pull/6039)
+BREAKING CHANGE:
+In Popover component the resize handle is outside of the wrapping container.
+
+Before:
+```
+<div class="fd-popover__body fd-popover__body--resizable" >
+    <div class="fd-popover__wrapper">
+        <span class="fd-popover__resize-handle" role="presentation" aria-hidden="true"></span>
+       .....
+    </div>
+</div>
+```
+
+After:
+```
+<div class="fd-popover__body fd-popover__body--resizable" >
+    <div class="fd-popover__wrapper">
+       .....
+    </div>
+    <span class="fd-popover__resize-handle" role="presentation" aria-hidden="true"></span>
+</div>
+```
+
+
+### Message Box - [#6038](https://github.com/SAP/fundamental-styles/pull/6038)
 updated markup and aria
 
 
