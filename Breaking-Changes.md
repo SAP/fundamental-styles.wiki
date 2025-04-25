@@ -1,8 +1,7 @@
 # 0.40.
 
-### Resize Handle - [#6039](https://github.com/SAP/fundamental-styles/pull/6039)
-BREAKING CHANGE:
-In Popover component the resize handle is outside of the wrapping container.
+### Popover (Resize Handle) - [#6039](https://github.com/SAP/fundamental-styles/pull/6039)
+The resize handle is outside of the wrapping container.
 
 Before:
 ```
