@@ -1,4 +1,30 @@
 # 0.40.
+### Feed Input - [#6040](https://github.com/SAP/fundamental-styles/pull/6040)
+an additional div element with class `fd-feed-input__container` is added, aria attributes and roles are updated.
+
+Before:
+```
+<div class="fd-feed-input" role="region" aria-label="Feed input disabled example">
+    <div class="fd-avatar" role="img" aria-label="John Doe" title="John Doe"></div>
+    <textarea class="fd-textarea fd-feed-input__textarea" placeholder="Post something here" aria-label="Feed message">...</textarea>
+    <button class="fd-button fd-feed-input__submit-button" aria-label="Send" aria-disabled="true" title="Send">
+       <i role="presentation" class="sap-icon--feeder-arrow"></i>
+    </button>
+</div>
+```
+
+After:
+```
+<div class="fd-feed-input" role="group" aria-label="Feed input disabled example">
+    <div class="fd-feed-input__container">
+        <div class="fd-avatar" role="img" aria-label="John Doe"></div>
+        <textarea class="fd-textarea fd-feed-input__textarea" placeholder="Post something here">...</textarea>
+        <button class="fd-button fd-feed-input__submit-button" role="button" aria-label="Submit" title="Submit">
+            <i role="presentation" aria-hidden="true" class="sap-icon--feeder-arrow"></i>
+        </button>
+    </div>
+ </div>
+```
 
 ### Popover (Resize Handle) - [#6039](https://github.com/SAP/fundamental-styles/pull/6039)
 The resize handle is outside of the wrapping container.
