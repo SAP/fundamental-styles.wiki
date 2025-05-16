@@ -1,4 +1,36 @@
 # 0.40.
+### Generic Tag - [#6060](https://github.com/SAP/fundamental-styles/pull/6060)
+Markup changes: two new visually hidden <span> elements are now required for screen reader support.
+
+Before: 
+```
+<div 
+    class="fd-generic-tag" 
+    role="button" 
+    tabindex="0" 
+    aria-roledescription="Object Tag">
+    <span class="fd-generic-tag__name" id="generic-tag-name-1">Product Cost</span>
+    <span class="fd-generic-tag__value" id="generic-tag-value-1">3.5M EUR</span>
+</div>
+```
+
+After:
+```
+<div 
+    class="fd-generic-tag" 
+    role="button" 
+    tabindex="0" 
+    aria-disabled="false"
+    aria-roledescription="Object Tag"
+    aria-labelledby="generic-tag-decorator-1 generic-tag-name-1 generic-tag-value-1"
+    aria-describedby="generic-tag-instructions-1">
+    <span class="fd-generic-tag__sr-only" id="generic-tag-decorator-1">Value State: Neutral</span>
+    <span class="fd-generic-tag__name" id="generic-tag-name-1">Product Cost</span>
+    <span class="fd-generic-tag__value" id="generic-tag-value-1">3.5M EUR</span>
+    <span class="fd-generic-tag__sr-only" id="generic-tag-instructions-1">Activate for details</span>
+</div>
+```
+
 ### Feed Input - [#6040](https://github.com/SAP/fundamental-styles/pull/6040)
 an additional div element with class `fd-feed-input__container` is added, aria attributes and roles are updated.
 
