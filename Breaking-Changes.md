@@ -1,4 +1,24 @@
 # 0.40.
+
+### Info Label - [#6061](https://github.com/SAP/fundamental-styles/pull/6061)
+Markup changes: a new visually hidden <span> element is now required for screen reader support.
+
+Before:
+```
+<span class="fd-info-label fd-info-label--accent-color-1">
+    <span class="fd-info-label__text">color 1</span>
+</span>
+```
+
+After:
+```
+<span class="fd-info-label fd-info-label--accent-color-1">
+    <span class="fd-info-label__sr-only">Info Label</span>
+    <span class="fd-info-label__text">color 1</span>
+</span>
+```
+
+
 ### Generic Tag - [#6060](https://github.com/SAP/fundamental-styles/pull/6060)
 Markup changes: two new visually hidden <span> elements are now required for screen reader support.
 
