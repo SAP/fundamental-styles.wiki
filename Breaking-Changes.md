@@ -1,5 +1,40 @@
 # 0.40.
 
+### Link - [#6063](https://github.com/SAP/fundamental-styles/pull/6063)
+added a visually hidden span element to describe emphasized and subtle links
+
+
+Before:
+```
+<a href="#" class="fd-link fd-link--emphasized" tabindex="0" aria-disabled="false">
+    <span class="fd-link__content">Emphasized Link</span>
+</a>
+```
+
+After:
+```
+<a href="#" class="fd-link fd-link--emphasized" tabindex="0" aria-disabled="false">
+    <span class="fd-link__content">Emphasized Link</span>
+    <span class="fd-link__sr-only">Emphasized</span>
+</a>
+```
+
+Before:
+```
+<a href="#" class="fd-link is-focus" tabindex="0" aria-disabled="false">
+    <span class="sap-icon--delete sap-icon--s"></span>
+    <span class="fd-link__content">Left Icon Link</span>
+</a>
+```
+
+After:
+```
+<a href="#" class="fd-link is-focus" tabindex="0" aria-disabled="false">
+    <span class="sap-icon--delete sap-icon--s" role="presentation" aria-hidden="true"></span>
+    <span class="fd-link__content">Left Icon Link</span>
+</a>
+```
+
 ### Info Label - [#6061](https://github.com/SAP/fundamental-styles/pull/6061)
 Markup changes: a new visually hidden <span> element is now required for screen reader support.
 
