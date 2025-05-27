@@ -1,5 +1,30 @@
 # 0.40.
 
+### Message Strip - [#6065](https://github.com/SAP/fundamental-styles/pull/6065)
+added a visually hidden span to add description to the message strip
+
+Before:
+```
+<div class="fd-message-strip fd-message-strip--no-icon" role="note" aria-live="assertive" id="message-strip-1" aria-labelledby="message-strip-1">
+  <p class="fd-message-strip__text">
+    Vivamus sagittis diam in vehicula lobortis sapien arcu mattis erat vel aliquet sem urna et.
+  </p>
+</div>
+```
+
+After:
+```
+<div 
+  class="fd-message-strip fd-message-strip--no-icon" 
+  role="note"
+  aria-labelledby="message-strip-hidden-text-1 message-strip-text-1">
+  <span class="fd-message-strip__sr-only" id="message-strip-hidden-text-1">Information Bar</span>
+  <p class="fd-message-strip__text" id="message-strip-text-1">
+    This is a message.
+  </p>
+</div>
+```
+
 ### Link - [#6063](https://github.com/SAP/fundamental-styles/pull/6063)
 added a visually hidden span element to describe emphasized and subtle links
 
