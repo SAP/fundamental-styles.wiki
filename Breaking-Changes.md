@@ -1,5 +1,59 @@
 # 0.40.
 
+### Object Status - [#6066](https://github.com/SAP/fundamental-styles/pull/6066)
+added 2 visually hidden span elements serving the role of `aria-roledescription` and `aria-describedby`.
+The links now are div elements with `role="button"` and `aria-roledescription`. `aria-describedby` is acheived by a visually hidden span element.
+
+Before:
+```
+<span class="fd-object-status fd-object-status--indication-1">
+    <span class="fd-object-status__text">Dark Red</span>
+</span>
+```
+
+After:
+```
+<span class="fd-object-status fd-object-status--indication-1">
+    <span class="fd-object-status__text">Dark Red</span>
+    <span class="fd-object-status__sr-only">Object Status</span>
+    <span class="fd-object-status__sr-only">Indication Color 1</span>
+</span>
+```
+
+Clickable elements
+Before:
+```
+<span class="fd-object-status fd-object-status--inverted fd-object-status--link fd-object-status--indication-3b" tabindex="0">
+    <span class="fd-object-status__text">Indication3</span>
+</span>
+```
+
+After:
+```
+<div role="button" tabindex="0" aria-roledescription="Object Status Button" class="fd-object-status fd-object-status--inverted fd-object-status--link fd-object-status--indication-3b" >
+    <span class="fd-object-status__text">Indication3b</span>
+    <span class="fd-object-status__sr-only">Indication Color 3b</span>
+</div>
+```
+
+Before:
+```
+<a href="#"  class="fd-object-status fd-object-status--negative fd-object-status--link">
+    <i class="fd-object-status__icon sap-icon--error" role="presentation"></i>
+    <span class="fd-object-status__text">Negative</span>
+</a>
+```
+
+After:
+```
+<div role="button" tabindex="0" aria-roledescription="Object Status Button" class="fd-object-status fd-object-status--negative fd-object-status--link">
+    <i class="fd-object-status__icon sap-icon--error" role="presentation" aria-hidden="true"></i>
+    <span class="fd-object-status__text">Negative</span>
+    <span class="fd-object-status__sr-only">Invalid Entry</span>
+</div>
+```
+
+
 ### Message Strip - [#6065](https://github.com/SAP/fundamental-styles/pull/6065)
 added a visually hidden span to add description to the message strip
 
