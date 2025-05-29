@@ -1,5 +1,40 @@
 # 0.40.
 
+### Object Marker - [#6068](https://github.com/SAP/fundamental-styles/pull/6068)
+added a visually hidden element for aria-labelledby, new role for icon only obj marker
+
+Before:
+```
+<a href="#" class="fd-object-marker fd-object-marker--link">
+    <i class="fd-object-marker__icon sap-icon--private" role="presentation"></i>
+    <span class="fd-object-marker__text">Locked</span>
+</a>
+```
+
+After:
+```
+<a href="#" tabindex="0" aria-labelledby="fd-object-marker-status fd-object-marker-text-1" class="fd-object-marker fd-object-marker--link">
+    <i class="fd-object-marker__icon sap-icon--private" role="presentation" aria-hidden="true"></i>
+    <span class="fd-object-marker__text" id="fd-object-marker-text-1">Locked</span>
+</a>
+```
+
+Before:
+```
+<div class="fd-object-marker">
+    <i class="fd-object-marker__icon sap-icon--request" aria-label="icon for request"></i>
+</div>
+```
+
+After:
+```
+<div class="fd-object-marker" role="img" aria-labelledby="status fd-object-marker__desc-1">
+    <i class="fd-object-marker__icon sap-icon--request" title="Request" aria-hidden="true"></i>
+    <span class="fd-object-marker__sr-only" id="fd-object-marker__desc-1" aria-hidden="true">Request</span>
+</div>
+```
+
+
 ### Object Identifier - [#6067](https://github.com/SAP/fundamental-styles/pull/6067)
 markup update to announce the role of the element
 
