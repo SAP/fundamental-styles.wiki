@@ -1,5 +1,49 @@
 # 0.40.
 
+### Object Identifier - [#6067](https://github.com/SAP/fundamental-styles/pull/6067)
+markup update to announce the role of the element
+
+Before:
+```
+<div class="fd-object-identifier">
+    <p class="fd-object-identifier__title fd-object-identifier__title--bold">NoteBook Basic 15</p>\
+</div>
+```
+
+After:
+```
+<div class="fd-object-identifier">
+    <p class="fd-object-identifier__title fd-object-identifier__title--bold">NoteBook Basic 15</p>
+    <span class="fd-object-identifier__sr-only">Object Identifier</span>
+</div>
+```
+
+Before:
+```
+<div class="fd-object-identifier">
+    <p class="fd-object-identifier__title fd-object-identifier__title--bold">
+        <a href="#" class="fd-link fd-object-identifier__link">
+            <span class="fd-link__content">...</span>
+        </a>
+    </p>
+    <p class="fd-object-identifier__text">...</p>
+</div>
+```
+
+After:
+```
+<div class="fd-object-identifier">
+    <p class="fd-object-identifier__title fd-object-identifier__title--bold">
+        <a href="#" tabindex="0" class="fd-link fd-object-identifier__link" aria-describedby="fd-object-identifier-desc-2 fd-object-identifier-text-2">
+            <span class="fd-link__content">...</span>
+        </a>
+    </p>
+    <span class="fd-object-identifier__sr-only" aria-hidden="true" id="fd-object-identifier-desc-2">Object Identifier</span>
+    <p class="fd-object-identifier__text" id="fd-object-identifier-text-2">...</p>
+</div>
+```
+
+
 ### Object Status - [#6066](https://github.com/SAP/fundamental-styles/pull/6066)
 added 2 visually hidden span elements serving the role of `aria-roledescription` and `aria-describedby`.
 The links now are div elements with `role="button"` and `aria-roledescription`. `aria-describedby` is acheived by a visually hidden span element.
