@@ -1,5 +1,23 @@
 # 0.40.
 
+### Object Number - [#6082](https://github.com/SAP/fundamental-styles/pull/6082)
+new modifier classes, new class to visually hide the additional context
+
+Before:
+```
+<span class="fd-object-number fd-object-number--negative">
+    <span class="fd-object-number__text fd-object-number__text--bold">-2,000.00</span><span class="fd-object-number__unit">EUR</span>
+</span>
+```
+
+After:
+```
+<span class="fd-object-number fd-object-number--negative">
+    <span class="fd-object-number__text fd-object-number__text--bold">-2,000.00</span><span class="fd-object-number__unit">EUR</span>
+    <span class="fd-object-number__sr-only">Emphasized, Value State Error</span>
+</span>
+```
+
 ### Object Marker - [#6068](https://github.com/SAP/fundamental-styles/pull/6068)
 added a visually hidden element for aria-labelledby, new role for icon only obj marker
 
