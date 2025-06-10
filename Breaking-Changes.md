@@ -1,5 +1,8 @@
 # 0.40.
 
+### Calendar - [#6088](https://github.com/SAP/fundamental-styles/pull/6088)
+updated markup for Calendar days, months, years and legend. Added proper aria labels, roles, etc.
+
 ### Object Number - [#6082](https://github.com/SAP/fundamental-styles/pull/6082)
 new modifier classes, new class to visually hide the additional context
 
