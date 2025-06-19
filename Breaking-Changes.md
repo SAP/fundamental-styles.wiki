@@ -1,5 +1,41 @@
 # 0.40.
 
+### Input - [#6099](https://github.com/SAP/fundamental-styles/pull/6099)
+added a new visually hidden element to describe input states with class fd-input__sr-only
+
+### Checkbox - [#6095](https://github.com/SAP/fundamental-styles/pull/6095)
+markup updates and additional aria attributes are added
+
+1. Label nesting: it's not recommended to use block elements such as `div` inside labels. 
+
+Before:
+```
+<div class="fd-checkbox__label-container">
+    <span class="fd-checkbox__text">Normal State</span>
+</div>
+```
+
+After:
+```
+<span class="fd-checkbox__label-container">
+    <span class="fd-checkbox__text">Normal State</span>
+</span>
+```
+
+2. Required checkboxes should have `aria-required="true"`
+3. `disabled` attributed should be accompanied by `aria-disabled="true"`
+4. `readonly` attribute is not relevant to non-textual input elements, such as checkbox. Needs additional way to communicate to the used the checkbox is readonly: added aria-description
+
+Before:
+```
+<input type="checkbox" class="fd-checkbox" readonly>
+```
+
+After:
+```
+<input type="checkbox" class="fd-checkbox is-readonly" aria-readonly="true" aria-description="This checkbox is read-only and cannot be changed." onclick="return false;">
+```
+
 ### Calendar - [#6088](https://github.com/SAP/fundamental-styles/pull/6088)
 updated markup for Calendar days, months, years and legend. Added proper aria labels, roles, etc.
 
