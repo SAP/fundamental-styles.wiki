@@ -1,5 +1,8 @@
 # 0.40.
 
+### Textarea - [#6102](https://github.com/SAP/fundamental-styles/pull/6102)
+added a new visually hidden element to describe input states with class fd-textarea__sr-only
+
 ### Input - [#6099](https://github.com/SAP/fundamental-styles/pull/6099)
 added a new visually hidden element to describe input states with class fd-input__sr-only
 
