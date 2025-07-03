@@ -1,5 +1,8 @@
 # 0.40.
 
+### Input Group - [#6113](https://github.com/SAP/fundamental-styles/pull/6113)
+added a new visually hidden element to describe states with class fd-input-group__sr-only
+
 ### Textarea - [#6102](https://github.com/SAP/fundamental-styles/pull/6102)
 added a new visually hidden element to describe input states with class fd-textarea__sr-only
 
