@@ -1,3 +1,11 @@
+# 0.41.
+
+### Illustrated Messages - [#6140](https://github.com/SAP/fundamental-styles/pull/6140)
+1. The section element now has `role="region"`, `aria-label="Illustrated message"` and `aria-describedby` pointing to the title (element with role heading).
+2. The `svg` has `role="img"` and `aria-label` with defined alt text for the illustration.
+
+
+
 # 0.40.
 
 ### Input Group - [#6113](https://github.com/SAP/fundamental-styles/pull/6113)
