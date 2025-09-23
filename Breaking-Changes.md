@@ -1,5 +1,9 @@
 # 0.41.
 
+### Select - [#6169](https://github.com/SAP/fundamental-styles/pull/6169)
+- updated markup for grouping list items
+- new aria-roles and attributes for the select control and list
+
 ### Illustrated Messages - [#6140](https://github.com/SAP/fundamental-styles/pull/6140)
 1. The section element now has `role="region"`, `aria-label="Illustrated message"` and `aria-describedby` pointing to the title (element with role heading).
 2. The `svg` has `role="img"` and `aria-label` with defined alt text for the illustration.
