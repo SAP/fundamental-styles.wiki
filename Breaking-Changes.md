@@ -1,5 +1,9 @@
 # 0.41.
 
+### User menu - [#6172](https://github.com/SAP/fundamental-styles/pull/6172)
+Titles and sublines no longer truncate by default, need modifier classes: `.fd-list__subline--truncate`, `.fd-user-menu__user-name--truncate`, `.fd-list__subline--truncate`.
+
+
 ### Select - [#6169](https://github.com/SAP/fundamental-styles/pull/6169)
 - updated markup for grouping list items
 - new aria-roles and attributes for the select control and list
