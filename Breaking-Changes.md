@@ -1,4 +1,26 @@
 # 0.41.
+### Breadcrumb - [#6232](https://github.com/SAP/fundamental-styles/pull/6232)
+An additional span element with class `fd-breadcrumb__separator` and `aria-hidden="true"`  is added to the Breadcrumb item.
+
+Before:
+```
+<li class="fd-breadcrumb__item">
+    <a class="fd-link" tabindex="0" href="#" aria-current="false" aria-label="Root Page 1 of 7">
+        <span class="fd-link__content">Products</span>
+    </a>
+</li>
+```
+
+After:
+```
+<li class="fd-breadcrumb__item">
+    <a class="fd-link" tabindex="0" href="#" aria-current="false" aria-label="Root Page 1 of 7">
+        <span class="fd-link__content">Products</span>
+    </a>
+    <span class="fd-breadcrumb__separator" aria-hidden="true"></span>
+</li>
+```
+
 
 ### User menu - [#6172](https://github.com/SAP/fundamental-styles/pull/6172)
 Titles and sublines no longer truncate by default, need modifier classes: `.fd-list__subline--truncate`, `.fd-user-menu__user-name--truncate`, `.fd-list__subline--truncate`.
